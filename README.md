@@ -96,9 +96,38 @@ Prizes: extra internet minutes (10–60), money for the piggy bank (0.50 – 5 �
 
 Extra lessons, tests and videos live in `js/pack_*.js` files. `tools/PACK_GUIDE.md` explains the format; `node tools/validate.js` checks every test, lesson and help text.
 
+## 🌍 Lernen – subject worlds instead of lists
+
+The **Lernen** tab opens a grid of **subject worlds**. Each world is a small animated scene that plays on hover and on entering: the Informatik laptop opens and the view zooms into its screen, Russisch is a turning globe in the colours of the Russian and Ukrainian flags, Mathematik spins its shapes, Erdkunde orbits a planet, and so on. A ring on every world shows how much of it is done.
+
+- **Only his current class is shown.** The class chip (e.g. *Klasse 5*) opens the other classes when he taps it.
+- **Inside a world: a timeline (Lernpfad).** Every lesson is a card that **fills with colour as far as it is done** — one third for reading the lesson, one third for the workbook (by its best score), one third for the best test on that topic. Half done = half filled.
+- **Tests** of the world sit on a second tab; each card fills up to his best score.
+- A **"Weiter lernen"** card on top always jumps to the next unfinished lesson.
+
+## 🕹️ Spielhalle – games he has to earn
+
+Five original mini games in the 🕹️ tab. They **open only after a good learning day**: daily mission finished, at least 1 test, daily average ≥ 70 % → **20 minutes** of play (+10 bonus minutes from a 90 % average). The clock only runs while a game is actually running; when the time is used up the hall closes until tomorrow.
+
+| Game | What it is |
+|---|---|
+| Namensbrecher | bat-and-ball: the brick walls spell TIMUR, MILA, ALI, MARINA and the friends |
+| Turbo-Timur | pseudo-3D race, overtake cars carrying the family's and friends' names |
+| Himmelsflitzer | plane shooter; Mila drops a shield, Ali a double shot, Marina a heart |
+| Kometenjagd | tap the comets before they are gone, name balloons give bonus points |
+| Kristallturm | falling blocks, clear the rows |
+
+The hall's entrance is a **3D galaxy** you can turn with a finger: TIMUR is the sun, Mila, Ali and Marina orbit closest, the 15 friends on the outer rings.
+
+**Admin → 🕹️ Spielhalle** sets every rule (on/off, mission needed, tests, average, minutes, bonus), shows today's earned/played/left minutes and the records, and can **gift play time for today**.
+
+## ⌨️ Tipp-Trainer – ten-finger typing
+
+Always open (it is learning, not play time). **20 stages** on the German QWERTZ layout: home row first, two new keys per stage, then capitals (with all the family names), umlauts, numbers, German and English sentences. An on-screen keyboard shows which finger to use; the wrong key does not advance. Stars for accuracy and speed, XP for every stage passed. **Wortregen** is the game mode: words fall, typing them clears them. Needs a real keyboard.
+
 ## Three modes
 
-**📚 Freies Training (start page)** — browse by grade (1 → 10) and subject, pick any test directly.
+**📚 Freies Training** — the Tests tab inside every subject world; pick any test directly.
 
 **🎓 Lektionen** — **304 lessons** from Klasse 1 to Klasse 10. **Every single lesson has both a full written explanation (German + Russian + English) and at least one real explainer video** — 469 videos in total, each checked to exist and to play embedded. Videos play **inside the site only**; there is deliberately no link to YouTube anywhere, so he cannot drift off into the YouTube feed. Each lesson also has an **Übungsheft** (workbook: practice questions that never count towards grades, repeat as often as he likes) and links to the real tests on that topic. Where a topic has no dedicated video of its own, the closest related lesson's video is shown and clearly marked as such.
 
@@ -138,6 +167,7 @@ Admin panel → **📈 Fortschritt** shows at a glance: lessons read, tests take
 |---|---|
 | ☀️ Heute | The day in one view: minutes practised, gadget time earned, tests of today, mission status, reward requests waiting for you, last 7 days |
 | 🎁 Belohnungen | Confirm or cancel reward requests, piggy bank, gift a spin, rules and prize table |
+| 🕹️ Spielhalle | Rules for the games, today's play time, gift minutes, records, typing progress |
 | 🧩 Klassen & Fächer | Switch classes 1–10 and subjects on/off, set his current class |
 | 📊 Ergebnisse | Every attempt: score, time, help used — click a row to see **his answer vs. the correct solution** per question |
 | 🔓 Versuche | Grant +1 attempt or reset attempts per test |

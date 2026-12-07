@@ -1,0 +1,124 @@
+/* ============ Admin: the control deck ============
+   Same night-indigo world as the child's side: glass panels, sun-yellow active tab,
+   glowing numbers. Everything is scoped to .admin-wrap so the child views are untouched.
+   Loaded last. */
+.admin-wrap{--a-line:rgba(255,255,255,.12);--a-soft:rgba(255,255,255,.07);--a-text:#eceeff;--a-mute:#aab0e6;
+  position:relative;color:var(--a-text);padding:22px;margin-top:14px;border-radius:26px;overflow:hidden;
+  background:linear-gradient(170deg,rgba(40,45,104,.9),rgba(21,25,56,.94) 46%,rgba(24,22,62,.96));
+  box-shadow:inset 0 0 0 1px var(--a-line),0 18px 50px rgba(4,6,30,.5)}
+.admin-wrap::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;
+  background:linear-gradient(90deg,var(--plasma),var(--sun),var(--mint),var(--cyan),var(--volt))}
+
+/* head */
+.admin-head{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;margin-bottom:16px}
+.ah-mark{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:1.6rem;
+  background:linear-gradient(135deg,var(--volt),var(--plasma));box-shadow:0 8px 22px rgba(109,92,255,.45)}
+.admin-wrap .admin-head h2{font-family:var(--display);color:#fff!important;font-size:1.3rem;margin:2px 0 0;line-height:1.15}
+.ah-chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.ah-chip{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:999px;font-size:.76rem;font-weight:700;
+  background:var(--a-soft);box-shadow:inset 0 0 0 1px var(--a-line);color:var(--a-text)}
+.ah-chip.hot{background:rgba(255,201,60,.16);box-shadow:inset 0 0 0 1px rgba(255,201,60,.5);color:var(--sun)}
+.ah-chip.ok{background:rgba(47,209,154,.14);box-shadow:inset 0 0 0 1px rgba(47,209,154,.45);color:#7df0c6}
+.ah-out{border:none;cursor:pointer;padding:9px 14px;border-radius:12px;font-weight:800;font-size:.84rem;
+  background:rgba(232,65,92,.16);color:#ff9bab;box-shadow:inset 0 0 0 1px rgba(232,65,92,.45);
+  transition:background-color .15s ease,transform .14s var(--ease-out)}
+.ah-out:active{transform:scale(.97)}
+
+/* tabs: one rail, sun-yellow marker like the child's tab bar */
+.admin-wrap .admin-tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px;padding:6px;border-radius:18px;
+  background:rgba(8,10,40,.45);box-shadow:inset 0 0 0 1px var(--a-line)}
+.admin-wrap .atab{border:none;cursor:pointer;padding:8px 12px;border-radius:12px;font-size:.84rem;font-weight:700;
+  background:transparent;color:var(--a-mute);
+  transition:background-color .15s ease,color .15s ease,transform .14s var(--ease-out)}
+.admin-wrap .atab.active{background:var(--sun);color:#1a1640;box-shadow:0 6px 16px rgba(255,201,60,.3)}
+.admin-wrap .atab:active{transform:scale(.97)}
+@media (hover:hover) and (pointer:fine){
+  .admin-wrap .atab:not(.active):hover{background:var(--a-soft);color:#fff}
+  .ah-out:hover{background:rgba(232,65,92,.28)}
+  .admin-wrap .res-table tr.clickable:hover{background:rgba(255,255,255,.06)}
+  .admin-wrap .sw:hover{border-color:rgba(255,255,255,.4)}
+}
+
+/* section titles */
+.admin-wrap .admin-section h3{display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:#fff;font-size:1rem;font-weight:700;margin:10px 0}
+.admin-wrap .admin-section h3::before{content:"";width:4px;height:1.05em;border-radius:4px;background:linear-gradient(180deg,var(--plasma),var(--volt));flex:none}
+.admin-wrap .admin-section h3 small{color:var(--a-mute)!important}
+.admin-wrap .admin-section h4{color:#fff}
+.admin-wrap .hint,.admin-wrap .soft-note{color:var(--a-mute)}
+.admin-wrap a{color:var(--cyan)}
+
+/* number tiles */
+.admin-wrap .stat-grid{gap:10px}
+.admin-wrap .stat-box{background:var(--a-soft);border:none;box-shadow:inset 0 0 0 1px var(--a-line);border-radius:18px;padding:14px 10px}
+.admin-wrap .sb-val{font-family:var(--display);font-size:1.3rem;color:var(--cyan);line-height:1.2;margin-top:2px}
+.admin-wrap .stat-box:nth-child(5n+2) .sb-val{color:var(--sun)}
+.admin-wrap .stat-box:nth-child(5n+3) .sb-val{color:#5fe6b5}
+.admin-wrap .stat-box:nth-child(5n+4) .sb-val{color:#ff86b0}
+.admin-wrap .stat-box:nth-child(5n+5) .sb-val{color:#b3a9ff}
+.admin-wrap .sb-lab{color:var(--a-mute);font-weight:600}
+.admin-wrap .balance-big{font-family:var(--display);color:var(--sun)}
+
+/* rows and lists */
+.admin-wrap .rq-row,.admin-wrap .user-row,.admin-wrap .sol-q{background:var(--a-soft);box-shadow:inset 0 0 0 1px var(--a-line);border:none;color:var(--a-text)}
+.admin-wrap .user-row.active{background:rgba(47,209,154,.12);box-shadow:inset 0 0 0 1.5px rgba(47,209,154,.6)}
+.admin-wrap .rq-txt small,.admin-wrap .ur-main small{color:var(--a-mute)}
+.admin-wrap .att-row{border-bottom:1px solid var(--a-line)}
+.admin-wrap .sol-q .sol-a{color:#5fe6b5} .admin-wrap .sol-q .wrong{color:#ff8ea0}
+
+/* tables */
+.admin-wrap .res-table th{background:rgba(255,255,255,.09);color:#cfd3ff}
+.admin-wrap .res-table th:first-child{border-radius:10px 0 0 10px} .admin-wrap .res-table th:last-child{border-radius:0 10px 10px 0}
+.admin-wrap .res-table td{border-bottom:1px solid var(--a-line)}
+.admin-wrap .res-table tr.clickable{transition:background-color .15s ease}
+.admin-wrap .table-scroll{overflow-x:auto}
+
+/* form controls */
+.admin-wrap input[type=text],.admin-wrap input[type=number],.admin-wrap input[type=password],.admin-wrap input[type=date],.admin-wrap input:not([type]),
+.admin-wrap select,.admin-wrap textarea,.admin-wrap .rule-grid input[type=number],.admin-wrap .prize-table input,.admin-wrap .adj-form input,.admin-wrap select.sel-test,.admin-wrap .pw-inp,.admin-wrap .sync-box{
+  background:#0e1233;color:#fff;border:1.5px solid rgba(255,255,255,.2);border-radius:10px;
+  transition:border-color .15s ease,box-shadow .15s ease}
+.admin-wrap input:focus,.admin-wrap select:focus,.admin-wrap textarea:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 0 3px rgba(25,195,240,.22)}
+.admin-wrap input::placeholder,.admin-wrap textarea::placeholder{color:#7e85bd}
+.admin-wrap select option{background:#161a3a;color:#fff}
+.admin-wrap input[type=checkbox]{accent-color:var(--mint);width:18px;height:18px;vertical-align:-3px;margin-right:4px}
+.admin-wrap .rule-grid label{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 12px;border-radius:14px;background:var(--a-soft);box-shadow:inset 0 0 0 1px var(--a-line);font-weight:600}
+.admin-wrap .rule-grid label input[type=number]{margin-left:auto}
+
+/* buttons */
+.admin-wrap .mini-btn{background:linear-gradient(135deg,var(--volt),#8a5cff);transition:transform .14s var(--ease-out),filter .15s ease}
+.admin-wrap .mini-btn:active{transform:scale(.97)}
+.admin-wrap .mini-btn.gray{background:rgba(255,255,255,.14);color:#e3e5ff;box-shadow:inset 0 0 0 1px var(--a-line)}
+
+/* switches (Klassen & Fächer) */
+.admin-wrap .sw{background:var(--a-soft);border:2px solid var(--a-line);color:var(--a-text)}
+.admin-wrap .sw small{color:var(--a-mute)}
+.admin-wrap .sw.on{border-color:var(--mint)} .admin-wrap .sw.on .sw-state{background:rgba(47,209,154,.2);color:#7df0c6}
+.admin-wrap .sw.off{background:rgba(0,0,0,.2);opacity:.7} .admin-wrap .sw.off .sw-state{background:rgba(232,65,92,.22);color:#ff9bab}
+
+/* charts */
+.admin-wrap .wkb-bar,.admin-wrap .pr-bar{background:rgba(255,255,255,.1)}
+.admin-wrap .wkb small,.admin-wrap .spark-col span{color:var(--a-mute)}
+.admin-wrap .pr-bar>div{background:linear-gradient(90deg,var(--volt),var(--cyan))}
+.admin-wrap .sql-box{background:#090c26;color:#cfe9ff;box-shadow:inset 0 0 0 1px var(--a-line)}
+.admin-wrap .att-badge{background:rgba(109,92,255,.25);color:#cfc9ff}
+.admin-wrap .att-badge.locked{background:rgba(232,65,92,.2);color:#ff9bab}
+
+@media(max-width:720px){
+  .admin-wrap{padding:16px 14px;border-radius:22px}
+  .admin-head{grid-template-columns:auto 1fr}
+  .ah-out{grid-column:1/-1;justify-self:start}
+  .admin-wrap .admin-tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+  .admin-wrap .admin-tabs::-webkit-scrollbar{display:none}
+  .admin-wrap .atab{white-space:nowrap;flex:none;scroll-snap-align:center}
+  .admin-wrap .res-table{font-size:.8rem} .admin-wrap .res-table td,.admin-wrap .res-table th{padding:8px 6px}
+}
+@media (prefers-reduced-motion: reduce){
+  .admin-wrap .atab:active,.admin-wrap .mini-btn:active,.ah-out:active{transform:none}
+}
+
+/* result pills: tinted chips read better on the dark deck than white-on-green */
+.admin-wrap .pill{font-weight:800}
+.admin-wrap .pill.g{background:rgba(47,209,154,.2);color:#7df0c6;box-shadow:inset 0 0 0 1px rgba(47,209,154,.4)}
+.admin-wrap .pill.o{background:rgba(255,138,61,.2);color:#ffb783;box-shadow:inset 0 0 0 1px rgba(255,138,61,.4)}
+.admin-wrap .pill.r{background:rgba(232,65,92,.22);color:#ff9bab;box-shadow:inset 0 0 0 1px rgba(232,65,92,.45)}
+.admin-wrap .mini-btn[style*="--teal"],.admin-wrap .mini-btn[style*="--orange"]{color:#10142e}

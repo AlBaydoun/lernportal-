@@ -92,6 +92,20 @@ function mergeProgress(a, b){
   out.blitz = {best: Math.max((a.blitz||{}).best||0, (b.blitz||{}).best||0)};
   out.streakPaid = Object.assign({}, a.streakPaid||{}, b.streakPaid||{});
   if(a.champShown || b.champShown) out.champShown = true;
+  /* --- learning-path fill, arcade time, typing trainer --- */
+  out.wb = maxMap(a.wb, b.wb);
+  const aa = a.arcade||{}, ba = b.arcade||{}, ad = aa.days||{}, bd = ba.days||{};
+  out.arcade = {days:{}, best:maxMap(aa.best, ba.best)};
+  [...new Set([...Object.keys(ad), ...Object.keys(bd)])].sort().slice(-14).forEach(k=>{
+    const x = ad[k]||{}, y = bd[k]||{};
+    out.arcade.days[k] = {used:Math.max(x.used||0, y.used||0), gift:Math.max(x.gift||0, y.gift||0)};
+  });
+  const at = a.typing||{}, bt = b.typing||{}, adn = at.done||{}, bdn = bt.done||{};
+  out.typing = {done:{}, rain:Math.max(at.rain||0, bt.rain||0)};
+  new Set([...Object.keys(adn), ...Object.keys(bdn)]).forEach(k=>{
+    const x = adn[k], y = bdn[k];
+    out.typing.done[k] = !x ? y : !y ? x : (y.stars>x.stars || (y.stars===x.stars && (y.wpm||0)>(x.wpm||0))) ? y : x;
+  });
   return out;
 }
 function mergeRoot(local, remote){

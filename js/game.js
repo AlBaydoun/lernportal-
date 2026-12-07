@@ -166,6 +166,11 @@ function sfx(name){
     else if(name==='tap'){ tone(520,0,.05,'triangle',.05); }
     else if(name==='tick'){ tone(880,0,.03,'square',.03); }
     else if(name==='win'){ [523,659,784,1047].forEach((f,i)=>tone(f,i*.11,.22,'triangle')); }
+    else if(name==='whoosh'){ const o = AC.createOscillator(), g = AC.createGain(); o.type='sine'; o.frequency.setValueAtTime(180, AC.currentTime); o.frequency.exponentialRampToValueAtTime(900, AC.currentTime+.5);
+      g.gain.setValueAtTime(.0001, AC.currentTime); g.gain.exponentialRampToValueAtTime(.07, AC.currentTime+.2); g.gain.exponentialRampToValueAtTime(.0001, AC.currentTime+.6); o.connect(g); g.connect(AC.destination); o.start(); o.stop(AC.currentTime+.65); }
+    else if(name==='shot'){ tone(880,0,.05,'square',.04); tone(440,.03,.07,'square',.03); }
+    else if(name==='boom'){ tone(110,0,.18,'sawtooth',.07); tone(70,.05,.22,'sawtooth',.06); }
+    else if(name==='coin'){ tone(988,0,.06,'square',.04); tone(1319,.06,.14,'square',.04); }
     else if(name==='level'){ [392,523,659,784,1047,1319].forEach((f,i)=>tone(f,i*.09,.25,'triangle')); }
   }catch(e){}
 }
@@ -621,6 +626,8 @@ function updateTabbar(){
   if(!show) return;
   const mode = S.mode || 'today';
   const cur = (mode==='lessons' || mode==='training') ? 'training' : mode;
+  const arcBtn = bar.querySelector('[data-mode="arcade"]');
+  if(arcBtn && typeof arcadeState==='function'){ const on = arcadeCfg().enabled; arcBtn.hidden = !on; if(on) arcBtn.classList.toggle('tb-locked', !arcadeState().open); }
   bar.querySelectorAll('button').forEach(b=>{
     const on = VIEW.name==='home' && b.dataset.mode===cur;
     b.classList.toggle('active', on);
@@ -631,7 +638,11 @@ function updateTabbar(){
 }
 function navTo(mode){
   sfx('tap');
-  if(mode==='training' && S.mode==='lessons' && VIEW.name==='home') mode = 'lessons';   // stay on the lessons side
+  if(mode==='training'){
+    if(VIEW.name==='home' && (S.mode==='lessons' || S.mode==='training')) LEARN.subj = null;   // second tap: back to all worlds
+    mode = LEARN.tab;
+  }
+  if(typeof arcadeStop==='function') arcadeStop();
   VIEW = {name:'home', grade:VIEW.grade, lgrade:VIEW.lgrade}; SES = null;
   setMode(mode);
 }
@@ -708,6 +719,8 @@ function onLessonOpened(key, firstTime){
 function onWorkbookDone(key, pts, max){
   const pct = max ? Math.round(pts/max*100) : 0;
   const xp = addXP(pts*3);
+  if(!S.wb) S.wb = {};
+  S.wb[key] = Math.max(S.wb[key]||0, pct);                 // best workbook score fills the lesson card
   missionEvent('wb', key, pct);
   return xp;
 }

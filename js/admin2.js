@@ -113,7 +113,7 @@ function adminToday(){
   ${rs.length ? `<table class="res-table"><tbody>${rs.slice().reverse().map(r=>`<tr class="clickable" onclick="showResultDetail(${r.id})">
       <td>${esc(r.testTitle)}</td><td><span class="pill ${r.pct>=80?'g':r.pct>=50?'o':'r'}">${r.pct}%</span></td>
       <td>${r.pts}/${r.max}</td><td>${fmtTime(r.durationSec)}</td></tr>`).join('')}</tbody></table>` : `<p class="hint">${t('ad_nothingToday')}</p>`}
-  <h3 style="margin-top:18px">📅 ${t('ad_week')} <small style="font-weight:600;color:#888">(${t('min')} · ${t('tests')})</small></h3>
+  <h3 style="margin-top:18px">📅 ${t('ad_week')} <small style="font-weight:600;color:var(--a-mute,#888)">(${t('min')} · ${t('tests')})</small></h3>
   <div class="wkb-row">${week}</div>`;
 }
 
@@ -183,7 +183,7 @@ function adminContent(){
     <button class="mini-btn" onclick="setGradesOff([1,2,3,4])">${t('ad_off14')}</button>
     <button class="mini-btn gray" onclick="allContentOn()">${t('ad_allOn')}</button>
   </div>
-  <h3>${t('ad_grades')} <small style="font-weight:600;color:#888">(${t('ad_counts')})</small></h3>
+  <h3>${t('ad_grades')} <small style="font-weight:600;color:var(--a-mute,#888)">(${t('ad_counts')})</small></h3>
   <div class="sw-grid">${GRADES.map(g=>sw(gradeOn(g), GRADE_ICON[g]+' '+t('gradeShort')+' '+g, cnt(x=>x.grade===g), `toggleGrade(${g})`)).join('')}</div>
   <h3 style="margin-top:18px">${t('ad_subjects')}</h3>
   <div class="sw-grid">${subjects.map(sj=>sw(subjOn(sj), SUBJECT_ICON[sj]+' '+t('subj_'+sj), cnt(x=>x.subject===sj), `toggleSubject('${sj}')`)).join('')}</div>
@@ -206,3 +206,75 @@ function setGradesOff(list){
 }
 function allContentOn(){ const s = settings(); s.disabledGrades = []; s.disabledSubjects = []; touchSettings(); renderAdmin(); }
 function setHomeGrade(v){ const g = Number(v); if(GRADES.includes(g)){ settings().homeGrade = g; touchSettings(); renderAdmin(); } }
+
+/* ---------- 🕹️ Spielhalle: rules, today's play time, records ---------- */
+Object.assign(I18N, {
+  ad_deck:{de:'Leitstand',ru:'Пульт управления',en:'Control deck'},
+  tab_arcade:{de:'🕹️ Spielhalle',ru:'🕹️ Игровой зал',en:'🕹️ Arcade'},
+  aa_today:{de:'Spielhalle heute',ru:'Игровой зал сегодня',en:'Arcade today'},
+  aa_state_open:{de:'offen',ru:'открыт',en:'open'}, aa_state_locked:{de:'gesperrt',ru:'закрыт',en:'locked'},
+  aa_state_used:{de:'Zeit aufgebraucht',ru:'время вышло',en:'time used up'}, aa_state_off:{de:'ausgeschaltet',ru:'выключен',en:'switched off'},
+  aa_earned:{de:'Min verdient',ru:'мин заработано',en:'min earned'},
+  aa_played:{de:'Min gespielt',ru:'мин сыграно',en:'min played'},
+  aa_left:{de:'Min übrig',ru:'мин осталось',en:'min left'},
+  aa_gift:{de:'Spielzeit schenken (nur heute)',ru:'Подарить время игры (только сегодня)',en:'Gift play time (today only)'},
+  aa_giftNote:{de:'Geschenkte Minuten gelten auch, wenn die Bedingungen heute nicht erfüllt sind.',ru:'Подаренные минуты действуют, даже если условия сегодня не выполнены.',en:'Gifted minutes count even if today’s conditions are not met.'},
+  aa_giftNow:{de:'heute geschenkt',ru:'подарено сегодня',en:'gifted today'},
+  aa_enabled:{de:'Spielhalle aktiv',ru:'Игровой зал включён',en:'Arcade active'},
+  aa_needMission:{de:'Tagesmission muss geschafft sein',ru:'Миссия дня должна быть выполнена',en:'Daily mission must be finished'},
+  aa_minTests:{de:'Mindestens so viele Tests am Tag',ru:'Минимум тестов в день',en:'At least this many tests a day'},
+  aa_minAvg:{de:'Mindest-Tagesschnitt (%)',ru:'Минимальный средний результат (%)',en:'Minimum daily average (%)'},
+  aa_minutes:{de:'Spielzeit pro Tag (Min)',ru:'Время игры в день (мин)',en:'Play time per day (min)'},
+  aa_bonusAt:{de:'Bonus ab Tagesschnitt (%)',ru:'Бонус при среднем от (%)',en:'Bonus from a daily average of (%)'},
+  aa_bonusMin:{de:'Bonus-Minuten',ru:'Бонусные минуты',en:'Bonus minutes'},
+  aa_records:{de:'Rekorde',ru:'Рекорды',en:'Records'},
+  aa_typing:{de:'Tipp-Trainer',ru:'Тренажёр печати',en:'Typing trainer'},
+  aa_stages:{de:'Stufen geschafft',ru:'ступеней пройдено',en:'stages passed'},
+  aa_wpm:{de:'Wörter/Min (Bestwert)',ru:'слов/мин (рекорд)',en:'words/min (best)'},
+  aa_rain:{de:'Wortregen-Rekord',ru:'рекорд «Дождя слов»',en:'word rain record'},
+  aa_note:{de:'Die Zeit läuft nur, während ein Spiel wirklich läuft. Der Tipp-Trainer ist immer offen und kostet keine Spielzeit.',ru:'Время идёт только пока игра действительно запущена. Тренажёр печати открыт всегда и не тратит игровое время.',en:'Time only runs while a game is actually running. The typing trainer is always open and costs no play time.'},
+});
+function adminArcade(){
+  const c = arcadeCfg(), st = arcadeState(), d = arcadeDay(), best = arcadeData().best;
+  const ty = (S.typing||{}), done = Object.values(ty.done||{}).filter(x=>x && x.stars>0);
+  const state = !c.enabled ? ['r', t('aa_state_off')] : st.open ? ['g', t('aa_state_open')] : st.budget>0 ? ['o', t('aa_state_used')] : ['r', t('aa_state_locked')];
+  const num = (k, min, max, step)=>`<label>${t('aa_'+k)} <input type="number" min="${min}" max="${max}" step="${step||1}" value="${c[k]}" onchange="setArcadeRule('${k}', this.value)"></label>`;
+  return `<h3>${t('aa_today')} · ${esc(currentUserName())} <span class="pill ${state[0]}">${state[1]}</span></h3>
+  <div class="stat-grid">
+    ${statBox('🎟️', Math.round(st.budget/60), t('aa_earned'))}
+    ${statBox('🕹️', Math.round(st.used/60), t('aa_played'))}
+    ${statBox('⏳', Math.ceil(st.left/60), t('aa_left'))}
+  </div>
+  ${st.checks.map(x=>`<div class="rq-row"><span class="rw-ico">${x.ok?'✅':'⬜'}</span><div class="rq-txt"><b>${esc(x.label)}</b><small>${esc(x.now)}</small></div></div>`).join('')}
+  <h3 style="margin-top:18px">🎁 ${t('aa_gift')}</h3>
+  <div class="sw-row">
+    ${[5,10,20,30].map(n=>`<button class="mini-btn" onclick="giftArcade(${n})">+ ${n} ${t('min')}</button>`).join('')}
+    ${d.gift ? `<span class="pill g" style="align-self:center">${d.gift} ${t('min')} ${t('aa_giftNow')}</span>` : ''}
+  </div>
+  <p class="hint">${t('aa_giftNote')}</p>
+  <h3 style="margin-top:18px">${t('ad_rules')}</h3>
+  <div class="rule-grid">
+    <label><input type="checkbox" ${c.enabled?'checked':''} onchange="setArcadeRule('enabled', this.checked)"> ${t('aa_enabled')}</label>
+    <label><input type="checkbox" ${c.needMission?'checked':''} onchange="setArcadeRule('needMission', this.checked)"> ${t('aa_needMission')}</label>
+    ${num('minTests',0,10)}${num('minAvg',0,100,5)}${num('minutes',0,120,5)}${num('bonusAt',0,100,5)}${num('bonusMin',0,60,5)}
+  </div>
+  <p class="hint">${t('aa_note')}</p>
+  <h3 style="margin-top:18px">🏆 ${t('aa_records')}</h3>
+  <table class="res-table"><tbody>${['bricks','race','sky','hunt','blocks'].map(g=>`<tr><td>${t('g_'+g)}</td><td><b>${best[g]||0}</b> ${t('arc_points')}</td></tr>`).join('')}</tbody></table>
+  <h3 style="margin-top:18px">⌨️ ${t('aa_typing')}</h3>
+  <div class="stat-grid">
+    ${statBox('⭐', done.length+' / 20', t('aa_stages'))}
+    ${statBox('⚡', Math.max(0, ...done.map(x=>x.wpm||0)), t('aa_wpm'))}
+    ${statBox('🌧️', ty.rain||0, t('aa_rain'))}
+  </div>`;
+}
+function setArcadeRule(k, v){
+  const c = arcadeCfg();
+  if(k==='enabled' || k==='needMission') c[k] = !!v;
+  else { const n = Math.round(Number(v)); if(!isFinite(n) || n<0) return; c[k] = Math.min(k==='minTests' ? 10 : k==='minutes' ? 120 : k==='bonusMin' ? 60 : 100, n); }
+  touchSettings(); renderAdmin();
+}
+function giftArcade(n){
+  const d = arcadeDay(); d.gift = Math.min(180, (d.gift||0) + n);
+  save(); renderAdmin();
+}

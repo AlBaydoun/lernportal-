@@ -32,16 +32,23 @@ function adminLogout(){ ADMIN_OK=false; if(LOGGED_IN) goHome(); else renderLogin
 
 function renderAdmin(){
   updateChip();
-  const tabs = [['today',t('tab_today')],['rewards',t('tab_rewards')+(pendingRewards().length?' ('+pendingRewards().length+')':'')],['content',t('tab_content')],['progress',t('tab_progress')],['days',t('tab_days')],['results',t('tab_results')],['attempts',t('tab_attempts')],['credits',t('tab_gadget')],['solutions',t('tab_solutions')],['users',t('tab_users')],['cloud',t('tab_cloud')],['settings',t('tab_settings')]];
+  const tabs = [['today',t('tab_today')],['rewards',t('tab_rewards')+(pendingRewards().length?' ('+pendingRewards().length+')':'')],['arcade',t('tab_arcade')],['content',t('tab_content')],['progress',t('tab_progress')],['days',t('tab_days')],['results',t('tab_results')],['attempts',t('tab_attempts')],['credits',t('tab_gadget')],['solutions',t('tab_solutions')],['users',t('tab_users')],['cloud',t('tab_cloud')],['settings',t('tab_settings')]];
+  const pendN = pendingRewards().length, arc = arcadeState();
   let html = `<button class="back-link" onclick="goHome()">${t('backHome')}</button>
   <div class="admin-wrap">
-    <h2 style="color:var(--purple-d);margin-bottom:12px">🛠️ ${t('adminPanel')}</h2>
-    <div class="admin-tabs">${tabs.map(x=>`<button class="atab ${ATAB===x[0]?'active':''}" onclick="ATAB='${x[0]}';renderAdmin()">${x[1]}</button>`).join('')}
-      <button class="atab" style="margin-left:auto;background:#ffe3e6;color:var(--red)" onclick="adminLogout()">🚪 ${t('logout')}</button>
-    </div>
+    <header class="admin-head">
+      <div class="ah-mark" aria-hidden="true">🛠️</div>
+      <div><p class="eyebrow">${t('ad_deck')}</p><h2>${t('adminPanel')}</h2>
+        <div class="ah-chips"><span class="ah-chip">👤 ${esc(currentUserName())}</span>
+          ${pendN ? `<span class="ah-chip hot">🎁 ${pendN} · ${t('ad_pending')}</span>` : ''}
+          <span class="ah-chip ${arc.open?'ok':''}">🕹️ ${arc.open ? fmtClock(arc.left) : '🔒'}</span></div></div>
+      <button class="ah-out" onclick="adminLogout()">🚪 ${t('logout')}</button>
+    </header>
+    <nav class="admin-tabs">${tabs.map(x=>`<button class="atab ${ATAB===x[0]?'active':''}" onclick="ATAB='${x[0]}';renderAdmin()">${x[1]}</button>`).join('')}</nav>
     <div class="admin-section">`;
   if(ATAB==='today') html += adminToday();
   else if(ATAB==='rewards') html += adminRewards();
+  else if(ATAB==='arcade') html += adminArcade();
   else if(ATAB==='content') html += adminContent();
   else if(ATAB==='cloud') html += adminCloud();
   else if(ATAB==='users') html += adminUsers();
@@ -248,7 +255,7 @@ function progressBarRow(label, done, total, extra){
 }
 function adminProgress(){
   if(!S.results.length && !Object.keys(lessonsDone()).length)
-    return `<h3>${t('progTitle')}</h3><p style="font-weight:700;color:#888">${t('progNone')}</p>`;
+    return `<h3>${t('progTitle')}</h3><p style="font-weight:700;color:var(--a-mute,#888)">${t('progNone')}</p>`;
   const seen = Object.keys(lessonsDone()).length;
   const totalLessons = Object.keys(LESSONS).length;
   const doneTests = new Set(S.results.map(r=>r.testId)).size;
@@ -276,7 +283,7 @@ function adminProgress(){
     const m = gadgetMinutesFor(k);
     const h = Math.max(3, Math.round(m/DAILY_CAP*70));
     return `<div class="spark-col" title="${fmtDayLabel(k)}: ${m} Min">
-      <div class="spark-bar" style="height:${h}px;background:${m>=60?'var(--green)':m>0?'var(--orange)':'#ddd'}"></div>
+      <div class="spark-bar" style="height:${h}px;background:${m>=60?'var(--green)':m>0?'var(--orange)':'rgba(255,255,255,.18)'}"></div>
       <span>${k.slice(8)}</span></div>`;
   }).join('');
   // strengths / weaknesses by lesson topic
@@ -327,7 +334,7 @@ function adminDays(){
   const keys = new Set(Object.keys(S.days||{}));
   S.results.forEach(r=>keys.add(resultDay(r)));
   const days = [...keys].sort().reverse();
-  if(!days.length) return `<h3>${t('tab_days')}</h3><p style="font-weight:700;color:#888">${t('noDays')}</p>`;
+  if(!days.length) return `<h3>${t('tab_days')}</h3><p style="font-weight:700;color:var(--a-mute,#888)">${t('noDays')}</p>`;
   const rows = days.map(k=>{
     const rs = dayResults(k);
     const mins = Math.round((S.days[k]||0)/60);
@@ -355,9 +362,9 @@ function showDayDetail(k){
     const cls = r.pct>=80?'g':r.pct>=50?'o':'r';
     const test = testById(r.testId);
     return `<div class="att-row"><span>${test?test.icon+' ':''}<b>${esc(r.testTitle)}</b>
-      <small style="color:#aaa">(${t('attemptShort')} ${r.attempt} · ⏱ ${fmtTime(r.durationSec)} · 💡${r.helpUsed})</small></span>
+      <small style="color:var(--a-mute,#aaa)">(${t('attemptShort')} ${r.attempt} · ⏱ ${fmtTime(r.durationSec)} · 💡${r.helpUsed})</small></span>
       <span class="pill ${cls}">${r.pct}%</span></div>`;
-  }).join('') : `<p style="font-weight:700;color:#888">${t('noTestsDay')}</p>`;
+  }).join('') : `<p style="font-weight:700;color:var(--a-mute,#888)">${t('noTestsDay')}</p>`;
   // wins
   const wins = rs.filter(r=>r.pct>=80).map(r=>esc(r.testTitle)).join(', ');
   // weak topics: lost points per help-topic across all details of the day
@@ -380,7 +387,7 @@ function showDayDetail(k){
 
 /* ---- results tab ---- */
 function adminResults(){
-  if(!S.results.length) return `<p style="font-weight:700;color:#888">${t('noResults')}</p>`;
+  if(!S.results.length) return `<p style="font-weight:700;color:var(--a-mute,#888)">${t('noResults')}</p>`;
   const rows = [...S.results].reverse().map(r=>{
     const cls = r.pct>=80?'g': r.pct>=50?'o':'r';
     return `<tr class="clickable" onclick="showResultDetail(${r.id})">
@@ -415,11 +422,11 @@ function adminAttempts(){
   const rows = ALL_TESTS.map(test=>{
     const used = attemptsUsed(test.id), allowed = attemptsAllowed(test.id);
     if(!used && !S.extra[test.id]) {
-      return `<div class="att-row"><span>${test.icon} ${esc(test.title.de)} <small style="color:#aaa">(Kl. ${test.grade})</small></span>
-        <span><small style="color:#aaa">0/${allowed}</small>
+      return `<div class="att-row"><span>${test.icon} ${esc(test.title.de)} <small style="color:var(--a-mute,#aaa)">(Kl. ${test.grade})</small></span>
+        <span><small style="color:var(--a-mute,#aaa)">0/${allowed}</small>
         <button class="mini-btn" onclick="grantAttempt('${test.id}')">${t('extraGrant')}</button></span></div>`;
     }
-    return `<div class="att-row"><span>${test.icon} <b>${esc(test.title.de)}</b> <small style="color:#aaa">(Kl. ${test.grade})</small></span>
+    return `<div class="att-row"><span>${test.icon} <b>${esc(test.title.de)}</b> <small style="color:var(--a-mute,#aaa)">(Kl. ${test.grade})</small></span>
       <span><b>${used}/${allowed}</b> ${t('attemptsUsed')}
       <button class="mini-btn" onclick="grantAttempt('${test.id}')">${t('extraGrant')}</button>
       <button class="mini-btn gray" onclick="resetAttempts('${test.id}')">${t('resetAttempts')}</button></span></div>`;
@@ -442,7 +449,7 @@ function adminCredits(){
     ${last7.map(k=>`<tr><td>${fmtDayLabel(k)}</td><td><b>${gadgetMinutesFor(k)} ${t('min')}</b></td><td>${dayResults(k).length}</td></tr>`).join('')}
   </table></div>`:''}
   <h3 style="margin-top:18px">${t('tab_credits')}</h3>
-  <p style="font-weight:700;color:#666">${t('totalEarned')} (${t('allGrades')}): ${totalEarned()} ${t('min')} · ${t('balance')}: ${balance()} ${t('min')}</p>
+  <p style="font-weight:700;color:var(--a-mute,#666)">${t('totalEarned')} (${t('allGrades')}): ${totalEarned()} ${t('min')} · ${t('balance')}: ${balance()} ${t('min')}</p>
   <h3 style="margin-top:18px">${t('adjustments')}</h3>
   <div class="adj-form">
     <input type="number" id="adjMin" placeholder="${t('minutes')}" style="width:130px">
@@ -500,7 +507,7 @@ function adminSettings(){
     const d = new Date(b.t);
     return `<div class="att-row">
       <span>💾 <b>${d.toLocaleString('de-DE',{dateStyle:'short',timeStyle:'short'})}</b>
-        <small style="color:#aaa"> · ${st.users} 👤 · ${st.results} 📝 · ${esc(b.r||'')}</small></span>
+        <small style="color:var(--a-mute,#aaa)"> · ${st.users} 👤 · ${st.results} 📝 · ${esc(b.r||'')}</small></span>
       <button class="mini-btn" onclick="restoreBackup(${list.length-1-i})">${t('restore')}</button></div>`;
   }).join('');
   return `<h3>🛡️ ${t('dataSafety')}</h3>

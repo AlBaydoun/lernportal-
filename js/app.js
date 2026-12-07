@@ -306,11 +306,12 @@ function rerender(){
   else if(VIEW.name==='test') renderQuestion();
   else if(VIEW.name==='result') renderResult(VIEW.res);
   else if(VIEW.name==='admin') renderAdmin();
+  else if(VIEW.name==='typing') openTyping();
 }
 function goHome(){ VIEW={name:'home', grade:VIEW.grade, lgrade:VIEW.lgrade}; SES=null; renderHome(); }
 
 /* ---------- HOME ---------- */
-const MODES = ['today','training','lessons','map','rewards'];
+const MODES = ['today','training','lessons','map','rewards','arcade'];
 const GRADE_ICON = {1:'🐣',2:'🐥',3:'🦉',4:'🎒',5:'🚀',6:'🌟',7:'⚡',8:'🔥',9:'💎',10:'🎓'};
 function setMode(m){ S.mode = m; save(); renderHome(); }
 function pickGrade(field){
@@ -332,7 +333,7 @@ function jumpSubject(s){
   const el = document.getElementById('sb-'+s);
   if(el) el.scrollIntoView({behavior: reducedMotion() ? 'auto' : 'smooth', block:'start'});
 }
-function renderHome(){
+function renderHome(keepScroll){
   if(!LOGGED_IN && !ADMIN_OK){ renderLogin(); return; }
   updateChip(); applyLang();
   const mode = MODES.includes(S.mode) ? S.mode : 'today';
@@ -341,15 +342,13 @@ function renderHome(){
   if(mode==='today') html = renderToday();
   else if(mode==='rewards') html = renderRewards();
   else if(mode==='map') html = renderMap();
-  else html = `<div class="learn-head"><h1 class="page-title">${t('nav_learn')}</h1>
-      <div class="seg">
-        <button class="seg-btn ${mode==='training'?'active':''}" onclick="setMode('training')">🎯 ${t('learnTests')}</button>
-        <button class="seg-btn ${mode==='lessons'?'active':''}" onclick="setMode('lessons')">📖 ${t('learnLessons')}</button>
-      </div></div>` + (mode==='lessons' ? renderLessons() : renderTraining());
-  $('#app').innerHTML = `<div class="view view-${mode}">${html}</div>`;
+  else if(mode==='arcade') html = renderArcade();
+  else { LEARN.tab = mode; html = renderLearn(); }
+  $('#app').innerHTML = `<div class="view view-${mode}${keepScroll===true?' still':''}">${html}</div>`;
+  if(mode==='arcade') arcadeMount();
   updateGadgetChip(); updateTabbar();
   if(mode==='map' && allLevelsDone() && !S.champShown){ S.champShown = true; save(); confettiBurst(); }
-  window.scrollTo(0,0);
+  if(keepScroll!==true) window.scrollTo(0,0);
   setTimeout(showPendingCelebrations, 350);
 }
 
@@ -465,11 +464,7 @@ function openLesson(key){
   $('#app').innerHTML = `<div class="view view-lesson">
     <button class="back-link" onclick="goHome()">${t('backHome')}</button>
     <div class="lesson-view">
-      <div class="lesson-head">
-        <span class="s-ico big">${SUBJECT_ICON[l.subject]}</span>
-        <div><h2>${esc(lessonTitle(key))}</h2>
-        <small>${t('subj_'+l.subject)} · ${t('gradeShort')} ${l.grade}${inMission?' · ⚛️ '+t('missionTitle'):''}</small></div>
-      </div>
+      ${lessonHeadHTML(key, inMission)}
       <div class="lesson-theory">${nl(helpText(key))}</div>
       ${videoHTML(key)}
       <div class="lesson-actions">
