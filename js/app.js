@@ -1,10 +1,10 @@
 /* ============ Lernportal core app ============ */
 const LS_KEY = 'lernportal_v1';
 const ALL_TESTS = [...TESTS_G1_3, ...TESTS_MATH, ...TESTS_GERMAN, ...TESTS_ENGLISH, ...TESTS_OTHER, ...TESTS_INFO,
-                   ...TESTS_CORE_HIGH, ...TESTS_SUBJ_HIGH, ...TESTS_LANG, ...LEVEL_TESTS];
-const SUBJECT_ORDER = ['math','german','english','franz','spanisch','russisch','info','sach','bio','physik','chemie','geo','geschichte','politik'];
+                   ...TESTS_CORE_HIGH, ...TESTS_SUBJ_HIGH, ...TESTS_LANG, ...EXTRA_TESTS, ...LEVEL_TESTS];
+const SUBJECT_ORDER = ['math','german','english','franz','spanisch','russisch','info','sach','bio','physik','chemie','geo','geschichte','politik','musik','kunst'];
 const SUBJECT_ICON = {math:'🔢',german:'📖',english:'🇬🇧',franz:'🇫🇷',spanisch:'🇪🇸',russisch:'🇷🇺',info:'💻',sach:'🔬',bio:'🌿',
-                      physik:'🔭',chemie:'🧪',geo:'🌍',geschichte:'🏛️',politik:'🗳️'};
+                      physik:'🔭',chemie:'🧪',geo:'🌍',geschichte:'🏛️',politik:'🗳️',musik:'🎵',kunst:'🎨'};
 const GRADES = [1,2,3,4,5,6,7,8,9,10];
 const DAILY_CAP = 120;   // maximum gadget minutes per day
 const MAX_ATTEMPTS = 2;
@@ -22,7 +22,7 @@ const DEFAULT_ADMIN_HASH = '1l1tjj0-15t02w';   // the admin password you already
 const TIMUR_HASH        = '1adovjh-d2nwan';   // Timur's password
 
 function blankProgress(){
-  return { results:[], attempts:{}, extra:{}, adj:[], days:{}, levels:{}, lessonsSeen:{}, mode:'training' };
+  return { results:[], attempts:{}, extra:{}, adj:[], days:{}, levels:{}, lessonsSeen:{}, mode:'today' };
 }
 function defaultRoot(){
   return { v:2, lang:'de', adminPw:DEFAULT_ADMIN_HASH, activeUser:'timur',
@@ -106,7 +106,7 @@ function userData(id){
   const d = u.data;
   ['results','adj'].forEach(k=>{ if(!Array.isArray(d[k])) d[k]=[]; });
   ['attempts','extra','days','levels','lessonsSeen'].forEach(k=>{ if(!d[k]) d[k]={}; });
-  if(!d.mode) d.mode='training';
+  if(!d.mode) d.mode='today';
   return d;
 }
 S = userData(ROOT.activeUser);
@@ -148,8 +148,9 @@ function loginAs(id){
   ROOT.activeUser = id;
   S = userData(id);
   LOGGED_IN = true;
+  S.mode = 'today';                       // every day starts on the hub
   save();
-  VIEW = {name:'home', grade:VIEW.grade||4};
+  VIEW = {name:'home'};
   document.getElementById('topbar').style.display = '';
   renderHome();
   if(typeof cloudSync==='function') cloudSync('login').then(()=>{ if(VIEW.name==='home') renderHome(); });
@@ -161,10 +162,11 @@ function logoutUser(){
 }
 function renderLogin(err){
   document.getElementById('topbar').style.display = 'none';
+  VIEW = {name:'login'}; updateTabbar();
   const users = Object.entries(ROOT.users);
   $('#app').innerHTML = `<div class="login-wrap">
     <div class="login-card">
-      <div class="login-logo">🎓</div>
+      <div class="login-logo">${ATOM_MARK}</div>
       <h1>${t('appTitle')}</h1>
       <p class="login-sub">${t('loginSub')}</p>
       <div class="user-pick">
@@ -273,89 +275,110 @@ document.querySelectorAll('.lbtn').forEach(b=> b.addEventListener('click', ()=>{
 }));
 
 /* ---------- routing ---------- */
-let VIEW = {name:'home', grade:4};
+let VIEW = {name:'home'};
 let SES = null;   // current test session
 function rerender(){
   if(!LOGGED_IN && !ADMIN_OK){ renderLogin(); return; }
   if(VIEW.name==='home') renderHome();
+  else if(VIEW.name==='lesson') openLesson(VIEW.key);
   else if(VIEW.name==='test') renderQuestion();
   else if(VIEW.name==='result') renderResult(VIEW.res);
   else if(VIEW.name==='admin') renderAdmin();
 }
-function goHome(){ VIEW={name:'home', grade:VIEW.grade||4}; SES=null; renderHome(); }
+function goHome(){ VIEW={name:'home', grade:VIEW.grade, lgrade:VIEW.lgrade}; SES=null; renderHome(); }
 
 /* ---------- HOME ---------- */
+const MODES = ['today','training','lessons','map','rewards'];
+const GRADE_ICON = {1:'🐣',2:'🐥',3:'🦉',4:'🎒',5:'🚀',6:'🌟',7:'⚡',8:'🔥',9:'💎',10:'🎓'};
 function setMode(m){ S.mode = m; save(); renderHome(); }
+function pickGrade(field){
+  let g = VIEW[field];
+  if(g===undefined || (g!==0 && !gradeOn(g))) g = VIEW[field] = homeGrade();
+  return g;
+}
+function gradeTabs(field){
+  const grade = pickGrade(field);
+  return `<div class="grade-tabs sub">` +
+    activeGrades().map(g=>`<button class="gtab ${grade===g?'active':''}" onclick="VIEW.${field}=${g};renderHome()">${GRADE_ICON[g]} ${t('gradeShort')} ${g}</button>`).join('') +
+    `<button class="gtab ${grade===0?'active':''}" onclick="VIEW.${field}=0;renderHome()">✨ ${t('allGrades')}</button></div>`;
+}
+function subjectJump(subjs){
+  if(subjs.length<3) return '';
+  return `<div class="subj-jump">${subjs.map(s=>`<button class="sj-chip" onclick="jumpSubject('${s}')">${SUBJECT_ICON[s]} ${t('subj_'+s)}</button>`).join('')}</div>`;
+}
+function jumpSubject(s){
+  const el = document.getElementById('sb-'+s);
+  if(el) el.scrollIntoView({behavior: reducedMotion() ? 'auto' : 'smooth', block:'start'});
+}
 function renderHome(){
+  if(!LOGGED_IN && !ADMIN_OK){ renderLogin(); return; }
   updateChip(); applyLang();
-  const mode = S.mode || 'training';
-  let html = `<div class="hero"><h1>${t('heroTitle')}</h1><p>${t('heroSub')}</p></div>
-  <div class="gadget-panel">
-    <div class="gadget-head">🎮 ${t('gadgetToday')}: <b><span id="gadgetVal">0/${DAILY_CAP}</span> ${t('min')}</b></div>
-    <div class="gadget-bar"><div id="gadgetBar" style="width:0%"></div></div>
-    <div class="gadget-hint">${t('gadgetHint')}</div>
-  </div>
-  <div class="grade-tabs">
-    <button class="gtab ${mode==='training'?'active':''}" onclick="setMode('training')">${t('mode_training')}</button>
-    <button class="gtab ${mode==='lessons'?'active':''}" onclick="setMode('lessons')">${t('mode_lessons')}</button>
-    <button class="gtab ${mode==='map'?'active':''}" onclick="setMode('map')">${t('mode_map')}</button>
-  </div>`;
-  html += mode==='map' ? renderMap() : mode==='lessons' ? renderLessons() : renderTraining();
-  $('#app').innerHTML = html;
-  updateGadgetChip();          // panel exists only after innerHTML is set
+  const mode = MODES.includes(S.mode) ? S.mode : 'today';
+  VIEW.name = 'home';
+  let html;
+  if(mode==='today') html = renderToday();
+  else if(mode==='rewards') html = renderRewards();
+  else if(mode==='map') html = renderMap();
+  else html = `<div class="learn-head"><h1 class="page-title">${t('nav_learn')}</h1>
+      <div class="seg">
+        <button class="seg-btn ${mode==='training'?'active':''}" onclick="setMode('training')">🎯 ${t('learnTests')}</button>
+        <button class="seg-btn ${mode==='lessons'?'active':''}" onclick="setMode('lessons')">📖 ${t('learnLessons')}</button>
+      </div></div>` + (mode==='lessons' ? renderLessons() : renderTraining());
+  $('#app').innerHTML = `<div class="view view-${mode}">${html}</div>`;
+  updateGadgetChip(); updateTabbar();
   if(mode==='map' && allLevelsDone() && !S.champShown){ S.champShown = true; save(); confettiBurst(); }
   window.scrollTo(0,0);
+  setTimeout(showPendingCelebrations, 350);
 }
 
 /* ---------- adventure map ---------- */
+function levelOn(L){ return L.pool.some(id=>testOn(testById(id))); }
 function levelBest(id){ return S.levels[id]||0; }
 function levelPassed(i){ return levelBest(LEVELS[i].id) >= LEVEL_PASS; }
+function prevLevel(i){ for(let j=i-1;j>=0;j--) if(levelOn(LEVELS[j])) return j; return -1; }
 function levelState(i){
   if(levelPassed(i)) return 'done';
-  return (i===0 || levelPassed(i-1)) ? 'current' : 'locked';
+  const p = prevLevel(i);
+  return (p<0 || levelPassed(p)) ? 'current' : 'locked';
 }
-function allLevelsDone(){ return LEVELS.every((_,i)=>levelPassed(i)); }
+function visibleLevels(){ return LEVELS.map((L,i)=>i).filter(i=>levelOn(LEVELS[i])); }
+function allLevelsDone(){ const v = visibleLevels(); return v.length>0 && v.every(levelPassed); }
 function renderMap(){
-  const done = LEVELS.filter((_,i)=>levelPassed(i)).length;
+  const vis = visibleLevels();
+  const done = vis.filter(levelPassed).length;
   let html = `<div class="map-head">
-    <h2>${t('yourPath')}</h2>
-    <div class="pbar map-pbar"><div style="width:${done/LEVELS.length*100}%"></div></div>
-    <p class="map-progress">${done} / ${LEVELS.length} ${t('levelsDone')} · ${t('passInfo')}</p>
+    <h1 class="page-title">${t('yourPath')}</h1>
+    <div class="pbar map-pbar"><div style="width:${vis.length?done/vis.length*100:0}%"></div></div>
+    <p class="map-progress">${done} / ${vis.length} ${t('levelsDone')} · ${t('passInfo')}</p>
     ${allLevelsDone()?`<div class="champ-banner">${t('championTitle')}<br><small>${t('championSub')}</small></div>`:''}
   </div><div class="map-wrap">`;
   const offsets = [0,-78,0,78];
   let lastTier = null;
-  LEVELS.forEach((L,i)=>{
+  vis.forEach((i,n)=>{
+    const L = LEVELS[i];
     if(L.tier!==lastTier){ lastTier = L.tier; html += `<div class="tier-banner tb-${L.tier}">${t('tier_'+L.tier)}</div>`; }
     const st = levelState(i), best = levelBest(L.id);
-    const inner = st==='done' ? '✓' : (L.final ? '👑' : (i+1));
-    html += `<div class="lvl-row" style="transform:translateX(${offsets[i%4]}px)">
+    const inner = st==='done' ? '✓' : (L.final ? '👑' : (n+1));
+    html += `<div class="lvl-row" style="transform:translateX(${offsets[n%4]}px)">
       <div class="lvl-cell">
-        <button class="lvl-node ${st} ${L.final?'final':''}" onclick="startLevel(${i})">
+        <button class="lvl-node ${st} ${L.final?'final':''}" onclick="startLevel(${i})" aria-label="${t('levelWord')} ${n+1}">
           ${st==='locked' ? '🔒' : inner}
         </button>
-        <div class="lvl-label">${t('levelWord')} ${i+1}${st==='done'?`<br><span class="lvl-stars">${starsFor(best)}</span>`:''}</div>
+        <div class="lvl-label">${t('levelWord')} ${n+1}${st==='done'?`<br><span class="lvl-stars">${starsFor(best)}</span>`:''}</div>
       </div></div>`;
   });
   return html + '</div>';
 }
+function infoModal(icon, title, text){
+  showModal(`<button class="close-x" onclick="closeModal()">✕</button>
+    <div class="celebrate"><div class="celeb-ico">${icon}</div><h3>${title}</h3><p>${text}</p>
+    <div class="wheel-actions"><button class="btn primary" onclick="closeModal()">${t('ok')}</button></div></div>`);
+}
 function startLevel(i){
   const L = LEVELS[i];
-  if(levelState(i)==='locked'){
-    showModal(`<button class="close-x" onclick="closeModal()">✕</button>
-      <span class="locked-emoji">🔒</span><h3 style="text-align:center">${t('levelWord')} ${i+1}</h3>
-      <p style="text-align:center;font-weight:700;line-height:1.6">${t('lockedLevel')}</p>
-      <div style="text-align:center;margin-top:16px"><button class="btn primary" onclick="closeModal()">${t('ok')}</button></div>`);
-    return;
-  }
-  const avail = L.pool.filter(id=> testById(id) && attemptsLeft(id)>0);
-  if(!avail.length){
-    showModal(`<button class="close-x" onclick="closeModal()">✕</button>
-      <span class="locked-emoji">🔒</span><h3 style="text-align:center">${t('lockedTitle')}</h3>
-      <p style="text-align:center;font-weight:700;line-height:1.6">${t('noAttempts')}</p>
-      <div style="text-align:center;margin-top:16px"><button class="btn primary" onclick="closeModal()">${t('ok')}</button></div>`);
-    return;
-  }
+  if(levelState(i)==='locked'){ infoModal('🔒', t('levelWord')+' '+(visibleLevels().indexOf(i)+1), t('lockedLevel')); return; }
+  const avail = L.pool.filter(id=> testOn(testById(id)) && attemptsLeft(id)>0);
+  if(!avail.length){ infoModal('🔒', t('lockedTitle'), t('noAttempts')); return; }
   startTest(pick(avail), L.id);
 }
 
@@ -374,23 +397,24 @@ function workbookFor(key){
 }
 function lessonsDone(){ return S.lessonsSeen || (S.lessonsSeen = {}); }
 function renderLessons(){
-  const grade = VIEW.lgrade===undefined ? 4 : VIEW.lgrade;
-  const gicon = {1:'🐣',2:'🐥',3:'🦉',4:'🎒',5:'🚀',6:'🌟',7:'⚡',8:'🔥',9:'💎',10:'🎓'};
-  let html = `<div class="grade-tabs sub">` +
-    GRADES.map(g=>`<button class="gtab ${grade===g?'active':''}" onclick="VIEW.lgrade=${g};renderHome()">${gicon[g]} ${t('gradeShort')} ${g}</button>`).join('') +
-    `<button class="gtab ${grade===0?'active':''}" onclick="VIEW.lgrade=0;renderHome()">✨ ${t('allGrades')}</button></div>`;
+  const grade = pickGrade('lgrade');
+  let html = gradeTabs('lgrade');
   const seen = lessonsDone();
-  let any = false;
+  const blocks = [];
   for(const subj of SUBJECT_ORDER){
-    const ls = Object.values(LESSONS).filter(l=>l.subject===subj && (grade===0 || l.grade===grade));
-    if(!ls.length) continue;
-    any = true;
-    html += `<div class="subject-block">
+    if(!subjOn(subj)) continue;
+    const ls = Object.values(LESSONS).filter(l=>l.subject===subj && gradeOn(l.grade) && (grade===0 || l.grade===grade));
+    if(ls.length) blocks.push({subj, ls});
+  }
+  html += subjectJump(blocks.map(b=>b.subj));
+  blocks.forEach(({subj, ls})=>{
+    const doneN = ls.filter(l=>seen[l.key]).length;
+    html += `<div class="subject-block" id="sb-${subj}">
       <div class="subject-head"><span class="s-ico">${SUBJECT_ICON[subj]}</span><h2>${t('subj_'+subj)}</h2>
-      <span class="cnt">${ls.length} ${t('lessonsWord')}</span></div><div class="tests-grid">`;
+      <span class="cnt">${doneN} / ${ls.length} ${t('lessonsWord')}</span></div><div class="tests-grid">`;
     ls.forEach(l=>{
-      const hasVid = !!VIDEOS[l.key];
-      html += `<div class="tcard"><div class="tcard-in lesson-card" onclick="openLesson('${l.key}')">
+      const hasVid = !!videosForLesson(l.key);
+      html += `<div class="tcard"><div class="tcard-in lesson-card ${seen[l.key]?'seen':''}" onclick="openLesson('${l.key}')">
         ${seen[l.key] ? `<div class="gen-badge done">✓ ${t('lessonDone')}</div>`:''}
         <div class="big-ico">${SUBJECT_ICON[subj]}</div>
         <h3>${esc(lessonTitle(l.key))}</h3>
@@ -399,27 +423,30 @@ function renderLessons(){
       </div></div>`;
     });
     html += `</div></div>`;
-  }
-  if(!any) html += `<p style="text-align:center;font-weight:700;color:#fff">${t('noLessons')}</p>`;
+  });
+  if(!blocks.length) html += `<p class="soft-note">${t('noLessons')}</p>`;
   return html;
 }
 function openLesson(key){
   const l = LESSONS[key]; if(!l) return;
+  const first = !lessonsDone()[key];
   lessonsDone()[key] = true; save();
+  onLessonOpened(key, first);
   const tests = ALL_TESTS.filter(test=>{
-    if(test.levelOnly) return false;
-    try { const qs = test.genTest ? test.gen() : test.qs; return qs.some(q=>q.h===key); }
-    catch(e){ return false; }
+    if(test.levelOnly || !testOn(test)) return false;
+    try { return topicsFor(test).includes(key); } catch(e){ return false; }
   }).slice(0,6);
-  VIEW = {name:'lesson', key};
+  VIEW = {name:'lesson', key, grade:VIEW.grade, lgrade:VIEW.lgrade};
   const wb = workbookFor(key);
-  $('#app').innerHTML = `
+  const m = (S.missions||{})[todayKey()];
+  const inMission = m && m.lesson===key && !m.paid;
+  $('#app').innerHTML = `<div class="view view-lesson">
     <button class="back-link" onclick="goHome()">${t('backHome')}</button>
     <div class="lesson-view">
       <div class="lesson-head">
         <span class="s-ico big">${SUBJECT_ICON[l.subject]}</span>
         <div><h2>${esc(lessonTitle(key))}</h2>
-        <small>${t('subj_'+l.subject)} · ${t('gradeShort')} ${l.grade}</small></div>
+        <small>${t('subj_'+l.subject)} · ${t('gradeShort')} ${l.grade}${inMission?' · ⚛️ '+t('missionTitle'):''}</small></div>
       </div>
       <div class="lesson-theory">${nl(helpText(key))}</div>
       ${videoHTML(key)}
@@ -434,8 +461,10 @@ function openLesson(key){
             <h3>${esc(test.title[LANG]||test.title.de)}</h3>
             <div class="tcard-meta"><span class="att-badge ${left<=0?'locked':''}">${left<=0?'🔒':left+' × '+t('attemptsLeft')}</span></div>
           </div></div>`;}).join('')}</div>`:''}
-    </div>`;
+    </div></div>`;
+  updateTabbar();
   window.scrollTo(0,0);
+  setTimeout(showPendingCelebrations, 350);
 }
 function startWorkbook(key){
   const qs = JSON.parse(JSON.stringify(workbookFor(key)));
@@ -450,21 +479,24 @@ function startWorkbook(key){
 
 /* ---------- training mode (subject browser) ---------- */
 function renderTraining(){
-  const grade = VIEW.grade===undefined ? 4 : VIEW.grade;
-  const gicon = {4:'🎒',5:'🚀',6:'🌟',7:'⚡',8:'🔥',9:'💎',10:'🎓'};
-  let html = `<div class="grade-tabs sub">` +
-    GRADES.map(g=>`<button class="gtab ${grade===g?'active':''}" onclick="VIEW.grade=${g};renderHome()">${gicon[g]} ${t('gradeShort')} ${g}</button>`).join('') +
-    `<button class="gtab ${grade===0?'active':''}" onclick="VIEW.grade=0;renderHome()">✨ ${t('allGrades')}</button></div>`;
+  const grade = pickGrade('grade');
+  let html = gradeTabs('grade');
+  const blocks = [];
   for(const subj of SUBJECT_ORDER){
-    const tests = ALL_TESTS.filter(x=> x.subject===subj && !x.levelOnly && (grade===0 || x.grade===grade));
-    if(!tests.length) continue;
-    html += `<div class="subject-block">
+    if(!subjOn(subj)) continue;
+    const tests = ALL_TESTS.filter(x=> x.subject===subj && !x.levelOnly && gradeOn(x.grade) && (grade===0 || x.grade===grade));
+    if(tests.length) blocks.push({subj, tests});
+  }
+  html += subjectJump(blocks.map(b=>b.subj));
+  blocks.forEach(({subj, tests})=>{
+    const doneN = tests.filter(x=>bestPct(x.id)!==null).length;
+    html += `<div class="subject-block" id="sb-${subj}">
       <div class="subject-head"><span class="s-ico">${SUBJECT_ICON[subj]}</span><h2>${t('subj_'+subj)}</h2>
-      <span class="cnt">${tests.length} ${t('tests')}</span></div><div class="tests-grid">`;
+      <span class="cnt">${doneN} / ${tests.length} ${t('tests')}</span></div><div class="tests-grid">`;
     for(const test of tests){
       const left = attemptsLeft(test.id), best = bestPct(test.id);
       const locked = left<=0;
-      html += `<div class="tcard"><div class="tcard-in" onclick="startTest('${test.id}')">
+      html += `<div class="tcard"><div class="tcard-in ${best!==null && best>=90?'top':''}" onclick="startTest('${test.id}')">
         ${test.genTest ? `<div class="gen-badge">🎲 ${t('newTest')}</div>`:''}
         <div class="big-ico">${test.icon}</div>
         <h3>${esc(test.title[LANG]||test.title.de)}</h3>
@@ -478,21 +510,25 @@ function renderTraining(){
       </div></div>`;
     }
     html += `</div></div>`;
-  }
+  });
+  if(!blocks.length) html += `<p class="soft-note">${t('gradeOff')}</p>`;
   return html;
 }
 
 /* ---------- TEST ---------- */
+function lockedModal(id){
+  const jok = jokersOpen().length;
+  showModal(`<button class="close-x" onclick="closeModal()">✕</button>
+    <div class="celebrate"><div class="celeb-ico">🔒</div><h3>${t('lockedTitle')}</h3><p>${t('noAttempts')}</p>
+    <div class="wheel-actions">
+      ${jok ? `<button class="btn spin-btn" onclick="useJoker('${id}')">🃏 ${t('jokerUse')} (${jok})</button>` : ''}
+      <button class="btn ${jok?'ghost':'primary'}" onclick="closeModal()">${t('ok')}</button></div></div>`);
+}
 function startTest(id, levelId){
   const test = testById(id);
   if(!test) return;
-  if(attemptsLeft(id)<=0){
-    showModal(`<button class="close-x" onclick="closeModal()">✕</button>
-      <span class="locked-emoji">🔒</span><h3 style="text-align:center">${t('lockedTitle')}</h3>
-      <p style="text-align:center;font-weight:700;line-height:1.6">${t('noAttempts')}</p>
-      <div style="text-align:center;margin-top:16px"><button class="btn primary" onclick="closeModal()">${t('ok')}</button></div>`);
-    return;
-  }
+  if(!testOn(test)){ infoModal('🚧', esc(test.title[LANG]||test.title.de), t('gradeOff')); return; }
+  if(attemptsLeft(id)<=0){ lockedModal(id); return; }
   const qs = test.genTest ? test.gen() : JSON.parse(JSON.stringify(test.qs));
   qs.forEach(q=>{                       // shuffle MC options so the right answer isn't always "A"
     if(q.t==='mc' && !q.noshuffle){
@@ -546,6 +582,8 @@ function renderQuestion(){
   <div style="text-align:center"><button class="back-link" onclick="cancelTest()">✕ ${t('cancelTest')}</button></div>
   </div>`;
   $('#app').innerHTML = html;
+  updateTabbar();
+  paintInteractive(q);
   restoreAnswer(q, SES.answers[idx]);
   if(chk) lockAnswers();
   if(SES.showTr) toggleTr(true);
@@ -597,7 +635,7 @@ function checkAnswer(){
   const g = gradeQ(q, given);
   SES.checked[SES.idx] = {pts:g.pts, max:g.max};
   renderQuestion();
-  if(g.pts===g.max) clapBurst(); else shakeCard();
+  if(g.pts===g.max){ clapBurst(); sfx('ok'); } else { shakeCard(); sfx('bad'); }
 }
 let timerInt = null;
 function startTimer(){
@@ -625,13 +663,66 @@ function answerHTML(q){
     <button class="tf-btn true" data-v="true" onclick="selTF(this)">${t('trueW')}</button>
     <button class="tf-btn false" data-v="false" onclick="selTF(this)">${t('falseW')}</button></div>`;
   if(q.t==='match'){
-    const rights = shuf(q.pairs.map(p=>p[1]));
-    return q.pairs.map((p,i)=>`<div class="match-row"><span class="ml">${esc(p[0])}</span> ➜
-      <select data-i="${i}" class="match-sel"><option value="">${t('choose')}</option>
-      ${rights.map(r=>`<option value="${esc(r)}">${esc(r)}</option>`).join('')}</select></div>`).join('');
+    if(!q._rights) q._rights = shuf(q.pairs.map(p=>p[1]));
+    return `<p class="tap-hint">${t('pairHint')}</p><div class="pairs">
+      <div class="pair-col">${q.pairs.map((p,i)=>`<button class="pair-btn pl" data-i="${i}" onclick="pairLeft(${i})">${esc(p[0])}</button>`).join('')}</div>
+      <div class="pair-col">${q._rights.map((r,j)=>`<button class="pair-btn pr" data-j="${j}" onclick="pairRight(${j})">${esc(r)}</button>`).join('')}</div></div>`;
+  }
+  if(q.t==='order'){
+    if(!q._pool){ let p = shuf(q.items), n = 0; while(p.every((x,i)=>x===q.items[i]) && n++<8) p = shuf(q.items); q._pool = p; }
+    return `<p class="tap-hint">${t('orderHint')}</p>
+      <div class="ord-line" id="ordLine"></div>
+      <div class="ord-pool" id="ordPool"></div>
+      <button class="mini-btn gray ord-reset" onclick="ordReset()">↺ ${t('orderReset')}</button>`;
   }
   return '';
 }
+/* tap-to-pair and tap-to-order: state lives here, the DOM is repainted from it */
+let PAIR = {sel:null, map:{}}, ORD = [];
+function curQ(){ return SES.qs[SES.idx]; }
+function paintInteractive(q){
+  if(q.t==='match'){ PAIR = {sel:0, map:{}}; paintPairs(); }
+  else if(q.t==='order'){ ORD = []; paintOrder(); }
+}
+function pairLeft(i){
+  sfx('tap');
+  if(PAIR.map[i]!==undefined){ delete PAIR.map[i]; PAIR.sel = i; }
+  else PAIR.sel = i;
+  paintPairs();
+}
+function pairRight(j){
+  const q = curQ();
+  const used = Object.keys(PAIR.map).find(k=>PAIR.map[k]===j);
+  if(PAIR.sel===null){ if(used!==undefined){ delete PAIR.map[used]; PAIR.sel = Number(used); sfx('tap'); paintPairs(); } return; }
+  if(used!==undefined) delete PAIR.map[used];
+  PAIR.map[PAIR.sel] = j;
+  const next = q.pairs.findIndex((_,i)=>PAIR.map[i]===undefined);
+  PAIR.sel = next<0 ? null : next;
+  sfx('tap'); paintPairs();
+}
+function paintPairs(){
+  document.querySelectorAll('.pair-btn.pl').forEach(b=>{
+    const i = +b.dataset.i, on = PAIR.map[i]!==undefined;
+    b.className = 'pair-btn pl' + (on ? ' linked c'+(i%5) : '') + (PAIR.sel===i ? ' sel' : '');
+    b.dataset.n = on ? i+1 : '';
+  });
+  document.querySelectorAll('.pair-btn.pr').forEach(b=>{
+    const j = +b.dataset.j;
+    const k = Object.keys(PAIR.map).find(x=>PAIR.map[x]===j);
+    b.className = 'pair-btn pr' + (k!==undefined ? ' linked c'+(k%5) : '');
+    b.dataset.n = k!==undefined ? Number(k)+1 : '';
+  });
+}
+function paintOrder(){
+  const q = curQ(), line = $('#ordLine'), pool = $('#ordPool'); if(!line || !pool) return;
+  line.innerHTML = ORD.length
+    ? ORD.map((idx,n)=>`<button class="ord-chip placed" onclick="ordTake(${n})"><i>${n+1}</i>${esc(q._pool[idx])}</button>`).join('')
+    : `<span class="ord-empty">1 · 2 · 3 …</span>`;
+  pool.innerHTML = q._pool.map((s,idx)=> ORD.includes(idx) ? '' : `<button class="ord-chip" onclick="ordPut(${idx})">${esc(s)}</button>`).join('');
+}
+function ordPut(idx){ if(!ORD.includes(idx)){ ORD.push(idx); sfx('tap'); paintOrder(); } }
+function ordTake(n){ ORD.splice(n,1); sfx('tap'); paintOrder(); }
+function ordReset(){ ORD = []; paintOrder(); }
 function selOpt(btn){ document.querySelectorAll('.opt').forEach(o=>o.classList.remove('sel')); btn.classList.add('sel'); }
 function selTF(btn){ document.querySelectorAll('.tf-btn').forEach(o=>o.classList.remove('sel')); btn.classList.add('sel'); }
 
@@ -646,9 +737,10 @@ function collectAnswer(){
   if(q.t==='mc'){ const sel=$('.opt.sel'); return sel?Number(sel.dataset.i):null; }
   if(q.t==='tf'){ const sel=$('.tf-btn.sel'); return sel?(sel.dataset.v==='true'):null; }
   if(q.t==='match'){
-    const sels=[...document.querySelectorAll('.match-sel')].map(s=>s.value);
-    return sels.every(v=>v==='')?null:sels;
+    const vals = q.pairs.map((_,i)=> PAIR.map[i]===undefined ? '' : q._rights[PAIR.map[i]]);
+    return vals.every(v=>v==='') ? null : vals;
   }
+  if(q.t==='order') return ORD.length ? ORD.map(i=>q._pool[i]) : null;
   return null;
 }
 function restoreAnswer(q, saved){
@@ -658,7 +750,14 @@ function restoreAnswer(q, saved){
   else if(q.t==='div'){ $('#inpQ').value=saved.q; $('#inpR').value=saved.r; }
   else if(q.t==='mc'){ const b=document.querySelector(`.opt[data-i="${saved}"]`); if(b) b.classList.add('sel'); }
   else if(q.t==='tf'){ const b=document.querySelector(`.tf-btn[data-v="${saved}"]`); if(b) b.classList.add('sel'); }
-  else if(q.t==='match'){ document.querySelectorAll('.match-sel').forEach((s,i)=>{ s.value=saved[i]||''; }); }
+  else if(q.t==='match'){
+    PAIR = {sel:null, map:{}};
+    saved.forEach((v,i)=>{ const j = q._rights.indexOf(v); if(v!=='' && j>=0) PAIR.map[i] = j; });
+    const next = q.pairs.findIndex((_,i)=>PAIR.map[i]===undefined);
+    PAIR.sel = next<0 ? null : next;
+    paintPairs();
+  }
+  else if(q.t==='order'){ ORD = saved.map(s=>q._pool.indexOf(s)).filter(i=>i>=0); paintOrder(); }
 }
 function nextQ(){ if(!SES.checked[SES.idx]) SES.answers[SES.idx]=collectAnswer(); SES.showTr=false; SES.idx++; renderQuestion(); }
 function prevQ(){ if(!SES.checked[SES.idx]) SES.answers[SES.idx]=collectAnswer(); SES.showTr=false; SES.idx--; renderQuestion(); }
@@ -709,7 +808,7 @@ function openTopicInfo(testId){
 /* ---------- grading ---------- */
 function normNum(v){
   if(typeof v!=='string') v=String(v);
-  v = v.trim().replace(/\s/g,'');
+  v = v.trim().replace(/\s/g,'').replace(/[−–—]/g,'-');          // typed minus signs of every kind
   if(/^\d{1,3}(\.\d{3})+(,\d+)?$/.test(v)) v = v.replace(/\./g,'').replace(',','.');  // 4.320 or 4.320,5 → thousands dots
   else v = v.replace(',','.');                                                        // 3,5 or 3.5 → decimal
   const n = parseFloat(v);
@@ -743,6 +842,12 @@ function gradeQ(q, given){
       givenDisp = q.pairs.map((p,i)=>`${p[0]} → ${given[i]||'—'}`).join(' · ');
       q.pairs.forEach((p,i)=>{ if(given[i]===p[1]) pts++; });
     }
+  } else if(q.t==='order'){
+    correctDisp = q.items.join(' → ');
+    if(given!==null){
+      givenDisp = given.join(' → ');
+      if(given.length===q.items.length && given.every((x,i)=>x===q.items[i])) pts = max;
+    }
   }
   return {pts, max, givenDisp, correctDisp};
 }
@@ -757,15 +862,21 @@ function finishTest(){
     const key = SES.lessonKey;
     const pct = Math.round(pts/max*100);
     SES = null;
-    showModal(`<button class="close-x" onclick="closeModal()">✕</button>
-      <h3>📝 ${t('workbookDone')}</h3>
-      <p style="font-size:1.4rem;font-weight:800;text-align:center">${pts} / ${max} ${t('points')} (${pct}%)</p>
-      <p class="hint" style="text-align:center">${t('workbookNote')}</p>
-      <div style="text-align:center;margin-top:14px">
-        <button class="btn primary" onclick="closeModal();startWorkbook('${key}')">🔄 ${t('retry')}</button>
-        <button class="btn ghost" onclick="closeModal();openLesson('${key}')">📖 ${t('backToLesson')}</button>
-      </div>`);
-    if(pct>=80) clapBurst();
+    const xp = onWorkbookDone(key, pts, max);
+    const m = (S.missions||{})[todayKey()];
+    const next = (m && m.lesson===key && m.done.w && !m.done.t) ? m.test : null;
+    openLesson(key);
+    showModal(`<button class="close-x" onclick="closeModal();showPendingCelebrations()">✕</button>
+      <div class="celebrate"><div class="celeb-ico">📝</div><h3>${t('workbookDone')}</h3>
+      <p class="celeb-big">${pts} / ${max} ${t('points')} · ${pct}%</p>
+      <p class="celeb-spin">⚡ +${xp} XP</p>
+      <p class="hint">${t('workbookNote')}</p>
+      <div class="wheel-actions">
+        ${next ? `<button class="btn go" onclick="closeModal();startTest('${next}')">${t('ms_test')} ▸</button>` : ''}
+        <button class="btn ${next?'ghost':'primary'}" onclick="closeModal();startWorkbook('${key}')">🔄 ${t('retry')}</button>
+        <button class="btn ghost" onclick="closeModal();showPendingCelebrations()">📖 ${t('backToLesson')}</button>
+      </div></div>`);
+    if(pct>=80){ clapBurst(); sfx('win'); }
     return;
   }
   const details = SES.qs.map((q,i)=>{
@@ -787,11 +898,14 @@ function finishTest(){
     details
   };
   if(SES.levelId && pct > (S.levels[SES.levelId]||0)) S.levels[SES.levelId] = pct;
-  S.results.push(res); save(); backupNow('test');
+  S.results.push(res);
+  const gain = onTestDone(res); res.xp = gain.xp; res.spin = gain.spin;
+  save(); backupNow('test');
   SES = null;
   VIEW = {name:'result', res};
   renderResult(res);
-  if(pct>=80) confettiBurst();
+  if(pct>=80){ confettiBurst(); sfx('win'); }
+  setTimeout(showPendingCelebrations, 1300);
 }
 
 /* ---------- RESULT ---------- */
@@ -811,31 +925,43 @@ function reviewList(res){
   </div>`;
 }
 function renderResult(res){
-  updateChip();
-  const color = res.pct>=80?'linear-gradient(135deg,#26de81,#20bf6b)': res.pct>=50?'linear-gradient(135deg,#fdcb6e,#e17055)':'linear-gradient(135deg,#fc5c65,#eb3b5a)';
+  updateChip(); updateTabbar();
+  const tone = res.pct>=80 ? 'good' : res.pct>=50 ? 'mid' : 'low';
   const msg = res.pct>=95?t('perfect') : res.pct>=80?t('great') : res.pct>=60?t('good') : res.pct>=50?t('okay') : t('tryagain');
   const credits = creditsFor(res.pct);
   const left = attemptsLeft(res.testId);
+  const C = 2*Math.PI*84;
   const dots = res.details.map((d,i)=>{
     const cls = d.pts===d.max?'ok': d.pts>0?'half':'bad';
-    return `<div class="qdot ${cls}" title="${t('q_short')}${i+1}">${i+1}</div>`;
+    return `<div class="qdot ${cls}" style="--i:${i}" title="${t('q_short')}${i+1}">${i+1}</div>`;
   }).join('');
   const lvlBanner = res.level
     ? (res.pct>=LEVEL_PASS
         ? `<div class="fb-banner ok" style="display:inline-block">${t('levelDone')}</div>`
         : `<div class="fb-banner half" style="display:inline-block">${t('levelFail')}</div>`)
     : '';
-  $('#app').innerHTML = `<div class="result-wrap">
-    <h1 style="color:#fff;text-shadow:0 3px 12px rgba(76,60,180,.45)">${t('resultTitle')}</h1>
-    <div class="score-circle" style="background:${color}"><b>${res.pct}%</b><span>${res.pts} / ${res.max} ${t('points')}</span></div>
+  $('#app').innerHTML = `<div class="view result-wrap ${tone}">
+    <p class="eyebrow">${esc(res.testTitle||'')}</p>
+    <h1 class="page-title">${t('resultTitle')}</h1>
+    <div class="score-ring">
+      <svg viewBox="0 0 200 200" aria-hidden="true">
+        <circle cx="100" cy="100" r="84" class="sr-track"/>
+        <circle cx="100" cy="100" r="84" class="sr-val" id="srVal" stroke-dasharray="${C.toFixed(1)}" stroke-dashoffset="${C.toFixed(1)}" transform="rotate(-90 100 100)"/>
+      </svg>
+      <div class="sr-in"><b id="srNum">${res.pct}%</b><span>${res.pts} / ${res.max} ${t('points')}</span></div>
+    </div>
     <div class="big-stars">${starsFor(res.pct)}</div>
     ${lvlBanner}
-    <div><span class="credit-earn"><span class="coin">🪙</span> +${credits} ${t('min')} ${t('earned')}</span></div>
+    <div class="gain-row">
+      <span class="gain g-time">🎮 +${credits} ${t('min')}</span>
+      ${res.xp ? `<span class="gain g-xp">⚡ +${res.xp} XP</span>` : ''}
+      ${res.spin && spinsOpen().length ? `<button class="gain g-spin" onclick="openWheel()">🎡 ${t('tier_'+res.spin+'W')} ▸</button>` : ''}
+    </div>
     <p class="res-note">${msg}</p>
     <div class="qdots">${dots}</div>
     ${reviewList(res)}
-    <p class="res-note" style="font-size:.8rem">⏱ ${fmtTime(res.durationSec)} · 💡 ${res.helpUsed}× ${t('helpUsed')}</p>
-    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:14px">
+    <p class="res-note small">⏱ ${fmtTime(res.durationSec)} · 💡 ${res.helpUsed}× ${t('helpUsed')}</p>
+    <div class="wheel-actions">
       <button class="btn ghost" onclick="goHome()">${res.level ? t('backToMap') : t('home')}</button>
       ${left>0 && !(res.level && res.pct>=LEVEL_PASS)
         ? `<button class="btn primary" onclick="startTest('${res.testId}'${res.level?`,'${res.level}'`:''})">${t('retry')} (${left})</button>`
@@ -844,6 +970,17 @@ function renderResult(res){
     </div>
   </div>`;
   window.scrollTo(0,0);
+  // ring fill + count-up (skipped for reduced motion)
+  const ring = $('#srVal'), num = $('#srNum');
+  const off = C*(1-res.pct/100);
+  if(reducedMotion()){ ring.style.strokeDashoffset = off; return; }
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{ ring.style.strokeDashoffset = off; }));
+  const t0 = performance.now(), dur = 900;
+  (function step(now){
+    const k = Math.min(1, (now-t0)/dur), e = 1-Math.pow(1-k,3);
+    if(num.isConnected) num.textContent = Math.round(res.pct*e)+'%';
+    if(k<1 && num.isConnected) requestAnimationFrame(step);
+  })(t0);
 }
 
 /* ---------- modal ---------- */
@@ -863,7 +1000,8 @@ $('#modalWrap').addEventListener('click', e=>{ if(e.target.id==='modalWrap') clo
 function confettiBurst(){
   const cv = $('#confetti'); const ctx = cv.getContext('2d');
   cv.width = innerWidth; cv.height = innerHeight;
-  const colors = ['#6c5ce7','#fd79a8','#ff9f43','#20bf6b','#45aaf2','#fed330'];
+  if(reducedMotion()) return;
+  const colors = ['#ff4d8d','#6d5cff','#19c3f0','#ffc93c','#2fd19a','#ff8a3d'];
   const parts = Array.from({length:160},()=>({
     x:Math.random()*cv.width, y:-20-Math.random()*cv.height*0.5,
     vx:(Math.random()-0.5)*3, vy:2+Math.random()*4,
@@ -886,6 +1024,10 @@ function confettiBurst(){
 $('#adminBtn').addEventListener('click', ()=>adminGate());
 const userBtn = document.getElementById('userChip');
 if(userBtn) userBtn.addEventListener('click', ()=>logoutUser());
+const soundBtn = document.getElementById('soundBtn');
+if(soundBtn) soundBtn.addEventListener('click', toggleMute);
+document.querySelectorAll('#tabbar button').forEach(b=> b.addEventListener('click', ()=>navTo(b.dataset.mode)));
+updateSoundBtn();
 applyLang();
 renderLogin();
 

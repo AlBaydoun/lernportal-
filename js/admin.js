@@ -1,6 +1,6 @@
 /* ============ Admin panel (password protected) ============ */
 let ADMIN_OK = false;
-let ATAB = 'results';
+let ATAB = 'today';
 
 function adminGate(){
   if(ADMIN_OK){ VIEW={name:'admin'}; renderAdmin(); return; }
@@ -32,7 +32,7 @@ function adminLogout(){ ADMIN_OK=false; if(LOGGED_IN) goHome(); else renderLogin
 
 function renderAdmin(){
   updateChip();
-  const tabs = [['cloud',t('tab_cloud')],['users',t('tab_users')],['progress',t('tab_progress')],['days',t('tab_days')],['results',t('tab_results')],['attempts',t('tab_attempts')],['credits',t('tab_gadget')],['solutions',t('tab_solutions')],['settings',t('tab_settings')]];
+  const tabs = [['today',t('tab_today')],['rewards',t('tab_rewards')+(pendingRewards().length?' ('+pendingRewards().length+')':'')],['content',t('tab_content')],['progress',t('tab_progress')],['days',t('tab_days')],['results',t('tab_results')],['attempts',t('tab_attempts')],['credits',t('tab_gadget')],['solutions',t('tab_solutions')],['users',t('tab_users')],['cloud',t('tab_cloud')],['settings',t('tab_settings')]];
   let html = `<button class="back-link" onclick="goHome()">${t('backHome')}</button>
   <div class="admin-wrap">
     <h2 style="color:var(--purple-d);margin-bottom:12px">🛠️ ${t('adminPanel')}</h2>
@@ -40,7 +40,10 @@ function renderAdmin(){
       <button class="atab" style="margin-left:auto;background:#ffe3e6;color:var(--red)" onclick="adminLogout()">🚪 ${t('logout')}</button>
     </div>
     <div class="admin-section">`;
-  if(ATAB==='cloud') html += adminCloud();
+  if(ATAB==='today') html += adminToday();
+  else if(ATAB==='rewards') html += adminRewards();
+  else if(ATAB==='content') html += adminContent();
+  else if(ATAB==='cloud') html += adminCloud();
   else if(ATAB==='users') html += adminUsers();
   else if(ATAB==='progress') html += adminProgress();
   else if(ATAB==='days') html += adminDays();
@@ -51,6 +54,7 @@ function renderAdmin(){
   else if(ATAB==='settings') html += adminSettings();
   html += `</div></div>`;
   $('#app').innerHTML = html;
+  updateTabbar();
   window.scrollTo(0,0);
 }
 
@@ -476,6 +480,7 @@ function adminSolutions(){
       else if(q.t==='mc') sol = q.opts[q.a];
       else if(q.t==='tf') sol = q.a ? t('trueW') : t('falseW');
       else if(q.t==='match') sol = q.pairs.map(p=>`${p[0]} → ${p[1]}`).join(' · ');
+      else if(q.t==='order') sol = q.items.join(' → ');
       return `<div class="sol-q"><b>${t('q_short')}${i+1}</b> — ${nl(q.q)}<br><span class="sol-a">🔑 ${esc(sol)}</span></div>`;
     }).join('');
   }

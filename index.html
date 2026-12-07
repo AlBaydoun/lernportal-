@@ -3,24 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lernportal – Klasse 4 &amp; 5</title>
+<title>Lernportal – Timurs Lernreaktor</title>
+<meta name="theme-color" content="#151938">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Rubik:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/theme.css">
 </head>
 <body>
-<div class="bg-shapes">
-  <span class="shape s1">➗</span><span class="shape s2">📚</span><span class="shape s3">✏️</span>
-  <span class="shape s4">🔢</span><span class="shape s5">🌍</span><span class="shape s6">⭐</span>
-  <span class="shape s7">🧪</span><span class="shape s8">🏆</span>
-</div>
+<div class="bg-field" aria-hidden="true"></div>
 
 <header id="topbar">
   <div class="brand" onclick="goHome()">
-    <span class="logo3d">🎓</span>
+    <svg class="atom-mark" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke-width="2.4"><ellipse cx="24" cy="24" rx="21" ry="8.5" stroke="#19c3f0"/><ellipse cx="24" cy="24" rx="21" ry="8.5" stroke="#ff4d8d" transform="rotate(60 24 24)"/><ellipse cx="24" cy="24" rx="21" ry="8.5" stroke="#ffc93c" transform="rotate(120 24 24)"/></g><circle cx="24" cy="24" r="5.5" fill="#ffc93c"/></svg>
     <div class="brand-txt">
       <b data-i18n="appTitle">Lernportal</b>
-      <small data-i18n="appSub">Klasse 4 → 5 · Realschule Lise Meitner</small>
+      <small data-i18n="appSub">Realschule Lise Meitner · Paderborn</small>
     </div>
   </div>
   <div class="top-right">
@@ -38,11 +36,19 @@
       <button data-lang="ru" class="lbtn">🇷🇺</button>
       <button data-lang="en" class="lbtn">🇬🇧</button>
     </div>
-    <button class="gear" id="adminBtn" title="Admin">⚙️</button>
+    <button class="gear" id="soundBtn" title="Ton">🔊</button>
+    <button class="gear" id="adminBtn" title="Admin" aria-label="Admin">⚙️</button>
   </div>
 </header>
 
 <main id="app"></main>
+
+<nav id="tabbar" hidden aria-label="Navigation">
+  <button data-mode="today"><span class="tb-ico" aria-hidden="true">⚛️</span><span data-i18n="nav_today">Heute</span></button>
+  <button data-mode="training"><span class="tb-ico" aria-hidden="true">📚</span><span data-i18n="nav_learn">Lernen</span></button>
+  <button data-mode="map"><span class="tb-ico" aria-hidden="true">🗺️</span><span data-i18n="nav_map">Abenteuer</span></button>
+  <button data-mode="rewards"><span class="tb-ico" aria-hidden="true">🎁</span><span data-i18n="nav_rewards">Belohnungen</span><i class="tb-badge" hidden>0</i></button>
+</nav>
 
 <div id="modalWrap" class="modal-wrap hidden">
   <div class="modal" id="modalBox"></div>
@@ -69,9 +75,17 @@
 <script src="js/data_g6to10_core.js"></script>
 <script src="js/data_g6to10_sub.js"></script>
 <script src="js/data_levels.js"></script>
+<script src="js/pack.js"></script>
+<script src="js/pack_math5.js"></script>
+<script src="js/pack_deutsch5.js"></script>
+<script src="js/pack_english5.js"></script>
+<script src="js/pack_nawi5.js"></script>
+<script src="js/pack_gesell5.js"></script>
 <script src="js/cloud-config.js"></script>
+<script src="js/game.js"></script>
 <script src="js/app.js"></script>
 <script src="js/cloud.js"></script>
 <script src="js/admin.js"></script>
+<script src="js/admin2.js"></script>
 </body>
 </html>

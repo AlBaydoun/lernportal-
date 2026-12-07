@@ -60,6 +60,42 @@ Every day he starts at **0 minutes** and earns gadget time by working on the pla
 
 Per test, the **best attempt of that day** counts: ≥90 % → 30 min · ≥80 % → 20 · ≥70 % → 15 · ≥60 % → 10 · ≥50 % → 5 min. **At midnight everything resets to 0** — so gadget time has to be re-earned every single day. The admin panel (🎮 Gadget-Zeit tab) shows today's total plus the last 7 days, and you can add or subtract minutes manually (e.g. `-30` after he used the tablet).
 
+## ⚛️ The daily hub ("Heute") – what Timur sees first
+
+After login he lands on **Heute**. The atom in the middle is the day: the ring in the core is today's gadget time (0 → 120 min), the three electrons are the three steps of the **daily mission**:
+
+1. **Lektion lesen** – the written explanation and the video
+2. **Übungsheft schaffen** – the workbook for that lesson, at least 60 % (as often as he likes)
+3. **Test bestehen** – the matching test, at least 50 % (this is what earns gadget time)
+
+The mission follows the weekday (Mon/Thu maths, Tue/Fri German, Wed/Sat English, Sun the other subjects), prefers his current class and topics he has not mastered yet. Under it are two optional tests from other subjects, the **Blitz-Runde** (60 seconds of mental maths) and his week at a glance. Everything earns **XP**; XP gives levels and ranks (Funke → Flamme → … → Meitner-Meister).
+
+Bottom bar: **Heute · Lernen** (tests and lessons) **· Abenteuer** (level map) **· Belohnungen**.
+
+## 🎡 Rewards – internet time, pocket money, surprises
+
+He earns **spins of the prize wheel**:
+
+| How | Spin |
+|---|---|
+| Daily mission finished | Silver |
+| A test with 90 % or more (max. 3 per day) | Silver |
+| A test with 100 % | **Gold** – bigger prizes |
+| New level | Silver (every 5th level: Gold) |
+| 3 days in a row · 7 / 14 days · 30 / 60 / 100 days | Silver · Gold · **Mega** |
+
+Prizes: extra internet minutes (10–60), money for the piggy bank (0.50 – 5 €), a joker (one extra attempt on a locked test), a surprise from dad, or XP. The prize is saved the moment the wheel starts, so closing the page cannot lose or re-roll it.
+
+**Nothing is paid out automatically.** He presses *Einlösen* / *Auszahlen lassen*, you see it under **Admin → ☀️ Heute** and **🎁 Belohnungen**, and you confirm it with *✓ Erledigt* / *✓ Ausgezahlt* (or cancel it). In 🎁 Belohnungen you can also gift a spin, switch the wheel off, cap the money per week (default 5 €), limit test spins per day, and change every prize and how often it comes up.
+
+## 🧩 Switching classes and subjects on and off
+
+**Admin → 🧩 Klassen & Fächer.** One tap per class or subject; *Klassen 1–4 ausschalten* does the four lower classes at once. Whatever is off disappears from tests, lessons, the daily mission and the adventure map. Results are kept and come back when you switch it on again. *Aktuelle Klasse* tells the daily mission which class he is in (set it to 6 after the summer). The switches sync to his devices with the online sync.
+
+## ➕ Adding more material
+
+Extra lessons, tests and videos live in `js/pack_*.js` files. `tools/PACK_GUIDE.md` explains the format; `node tools/validate.js` checks every test, lesson and help text.
+
 ## Three modes
 
 **📚 Freies Training (start page)** — browse by grade (1 → 10) and subject, pick any test directly.
@@ -100,6 +136,9 @@ Admin panel → **📈 Fortschritt** shows at a glance: lessons read, tests take
 
 | Tab | What it does |
 |---|---|
+| ☀️ Heute | The day in one view: minutes practised, gadget time earned, tests of today, mission status, reward requests waiting for you, last 7 days |
+| 🎁 Belohnungen | Confirm or cancel reward requests, piggy bank, gift a spin, rules and prize table |
+| 🧩 Klassen & Fächer | Switch classes 1–10 and subjects on/off, set his current class |
 | 📊 Ergebnisse | Every attempt: score, time, help used — click a row to see **his answer vs. the correct solution** per question |
 | 🔓 Versuche | Grant +1 attempt or reset attempts per test |
 | 🪙 Credits | Balance, pay out minutes (enter e.g. `-30` + note "Tablet Samstag"), or give bonus minutes |

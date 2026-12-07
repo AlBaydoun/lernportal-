@@ -71,7 +71,27 @@ function mergeProgress(a, b){
   const key = x=>[x.day,x.date,x.min,x.note].join('|');
   const adj = {}; (a.adj||[]).concat(b.adj||[]).forEach(x=>{ adj[key(x)] = x; });
   out.adj = Object.values(adj);
-  out.mode = b.mode || a.mode || 'training';
+  out.mode = b.mode || a.mode || 'today';
+  /* --- game layer: XP, spins, prizes, missions --- */
+  out.xp = Math.max(a.xp||0, b.xp||0);
+  const byId = (x, y, better)=>{ const m = {}; (x||[]).concat(y||[]).forEach(o=>{ if(!o || !o.id) return; m[o.id] = m[o.id] ? better(m[o.id], o) : o; }); return Object.values(m); };
+  out.spinLog = byId(a.spinLog, b.spinLog, (p,q)=> (q.used && !p.used) ? q : p);
+  const RW_RANK = {won:0, claimed:1, done:2, void:3};          // a prize only ever moves forward
+  out.rewards = byId(a.rewards, b.rewards, (p,q)=> (RW_RANK[q.status]||0) > (RW_RANK[p.status]||0) ? q : p).sort((x,y)=>(x.t||0)-(y.t||0));
+  out.missions = {};
+  const am = a.missions||{}, bm = b.missions||{};
+  new Set([...Object.keys(am), ...Object.keys(bm)]).forEach(k=>{
+    const x = am[k], y = bm[k];
+    if(!x || !y){ out.missions[k] = x || y; return; }
+    const score = m => ['l','w','t'].filter(f=>(m.done||{})[f]).length + (m.paid?4:0);
+    const base = JSON.parse(JSON.stringify(score(y) > score(x) ? y : x));
+    if(x.test===y.test) ['l','w','t'].forEach(f=>{ base.done[f] = !!((x.done||{})[f] || (y.done||{})[f]); });
+    base.paid = !!(x.paid || y.paid);
+    out.missions[k] = base;
+  });
+  out.blitz = {best: Math.max((a.blitz||{}).best||0, (b.blitz||{}).best||0)};
+  out.streakPaid = Object.assign({}, a.streakPaid||{}, b.streakPaid||{});
+  if(a.champShown || b.champShown) out.champShown = true;
   return out;
 }
 function mergeRoot(local, remote){
@@ -83,6 +103,9 @@ function mergeRoot(local, remote){
     if(!out.users[id].pw && ru.pw) out.users[id].pw = ru.pw;
   });
   if(remote.adminPw && !local.adminPw) out.adminPw = remote.adminPw;
+  /* admin settings (switched-off grades, reward rules): the newer edit wins */
+  const ls = local.settings, rs = remote.settings;
+  if(rs && (!ls || (rs.updatedAt||0) > (ls.updatedAt||0))) out.settings = JSON.parse(JSON.stringify(rs));
   return out;
 }
 

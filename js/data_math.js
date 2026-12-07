@@ -163,7 +163,8 @@ const TESTS_MATH = [
     const img = svgGridPoints(pts);
     pts.slice(0,3).forEach(p=>{
       const good = `(${p.x} | ${p.y})`;
-      const opts = shuf([good, `(${p.y} | ${p.x})`, `(${p.x+1} | ${p.y})`, `(${p.x} | ${p.y===1?p.y+1:p.y-1})`]);
+      const cand = [good, `(${p.y} | ${p.x})`, `(${p.x+1} | ${p.y})`, `(${p.x} | ${p.y===1?p.y+1:p.y-1})`, `(${p.x+1} | ${p.y+1})`, `(${p.x+2} | ${p.y})`];
+      const opts = shuf([...new Set(cand)].slice(0,4));          // x = y would otherwise give the same option twice
       qs.push({t:'mc', q:`Welche Koordinaten hat der Punkt ${p.n}?`,
         tr:{ru:`Какие координаты у точки ${p.n}?`,en:`What are the coordinates of point ${p.n}?`},
         opts:opts, a:opts.indexOf(good), noshuffle:true, h:'coords', pts:1, svg:img});
