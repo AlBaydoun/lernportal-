@@ -100,21 +100,21 @@ Extra lessons, tests and videos live in `js/pack_*.js` files. `tools/PACK_GUIDE.
 
 **📚 Freies Training (start page)** — browse by grade (1 → 10) and subject, pick any test directly.
 
-**🎓 Lektionen** — **147 lessons** from Klasse 1 to Klasse 10. **Every single lesson has both a full written explanation (German + Russian + English) and at least one real explainer video** — 188 hand-checked videos in total. Videos play **inside the site only**; there is deliberately no link to YouTube anywhere, so he cannot drift off into the YouTube feed. Each lesson also has an **Übungsheft** (workbook: practice questions that never count towards grades, repeat as often as he likes) and links to the real tests on that topic. Where a topic has no dedicated video of its own, the closest related lesson's video is shown and clearly marked as such.
+**🎓 Lektionen** — **304 lessons** from Klasse 1 to Klasse 10. **Every single lesson has both a full written explanation (German + Russian + English) and at least one real explainer video** — 469 videos in total, each checked to exist and to play embedded. Videos play **inside the site only**; there is deliberately no link to YouTube anywhere, so he cannot drift off into the YouTube feed. Each lesson also has an **Übungsheft** (workbook: practice questions that never count towards grades, repeat as often as he likes) and links to the real tests on that topic. Where a topic has no dedicated video of its own, the closest related lesson's video is shown and clearly marked as such.
 
 ## 📈 Seeing his progress
 
 Admin panel → **📈 Fortschritt** shows at a glance: lessons read, tests taken, overall average, **day streak**, total practice time, levels completed, a 14-day bar chart of daily gadget minutes, progress bars per subject and per grade, and automatically computed **💪 strengths** and **📌 topics that need practice** (based on points lost per lesson).
 
-**🗺️ Abenteuer** — a game map with **54 levels** from ⭐ Starter through 👑 Champion (Kl. 5) and on through 🌟 Klasse 6, ⚡ 7, 🔥 8, 💎 9 up to 🎓 Klasse 10 – Abschluss. Each level randomly draws one test from a themed pool (**all 139 tests** are woven into the path). Pass with **≥ 60 %** to unlock the next node; stars show his best score. Videos **play directly in a pop-up player** inside the site.
+**🗺️ Abenteuer** — a game map with **54 levels** from ⭐ Starter through 👑 Champion (Kl. 5) and on through 🌟 Klasse 6, ⚡ 7, 🔥 8, 💎 9 up to 🎓 Klasse 10 – Abschluss. Each level randomly draws one test from a themed pool (the tests of every class, including all content-pack tests, are woven into the path). Pass with **≥ 60 %** to unlock the next node; stars show his best score. Videos **play directly in a pop-up player** inside the site.
 
 ## What's inside
 
-- **167 tests + 147 lessons** covering **Klasse 1 to Klasse 10** (Realschule NRW) — his full school career:
+- **337 tests + 304 lessons** covering **Klasse 1 to Klasse 10** (Realschule NRW) — his full school career:
   - **Klasse 1–3:** Zahlen bis 10/100, Plus & Minus mit Zehnerübergang, das kleine Einmaleins, Uhr lesen, Geld, Formen & Körper, Buchstaben/Silben, richtig schreiben
   - **Sprachen in der Tiefe:** Englisch (27 Tests: bis Reported Speech, Modals, Relative Clauses, Writing), Französisch (6), **Spanisch (4, neu)**, **Russisch (5, neu — Kyrillisch, 6 Fälle, Aspekt)**
   - **Klasse 4:** Mathematik (16, incl. 3 full "Lernzielkontrollen"), Deutsch (12), Englisch (5), Sachunterricht (6)
-  - **Klasse 5:** Mathematik, Deutsch, Englisch, Informatik, Biologie, Erdkunde
+  - **Klasse 5 (his year, the deepest part):** Mathematik (große Zahlen, schriftliches Rechnen, Rechengesetze, Potenzen, Terme, Größen, Maßstab, Geometrie, Flächen, Volumen, Teiler, Brüche, Sachaufgaben), Deutsch, Englisch, Biologie, Erdkunde, Physik, Politik, Geschichte, Informatik, Musik, Kunst
   - **Klasse 6:** Brüche, Dezimalzahlen, Winkel · Satzgefüge, Textsorten · Simple Past, Present Progressive · Zellen & Fotosynthese · Klimazonen · Physik-Grundlagen · **Französisch**, Antike
   - **Klasse 7:** Negative Zahlen, Prozent, Dreisatz, Terme · Aktiv/Passiv, Konjunktiv · Present Perfect, Steigerung · Optik · Stoffe & Trennverfahren · Mittelalter · Demokratie · Tabellen/Präsentationen
   - **Klasse 8:** Lineare Funktionen, Körper, Statistik · Literatur & Stilmittel · If-Sätze · Elektrizität · Atome · Neuzeit · Ökologie · Stadt & Wirtschaft

@@ -2,6 +2,28 @@
 const LS_KEY = 'lernportal_v1';
 const ALL_TESTS = [...TESTS_G1_3, ...TESTS_MATH, ...TESTS_GERMAN, ...TESTS_ENGLISH, ...TESTS_OTHER, ...TESTS_INFO,
                    ...TESTS_CORE_HIGH, ...TESTS_SUBJ_HIGH, ...TESTS_LANG, ...EXTRA_TESTS, ...LEVEL_TESTS];
+/* content-pack tests join the adventure map: each one goes to a level of the same class + subject
+   (level progress is stored per level id, so growing a pool never touches saved progress) */
+(function weavePackTests(){
+  const byId = {}; ALL_TESTS.forEach(x=>{ byId[x.id] = x; });
+  const slots = {}, turn = {}, CORE = ['math','german','english'];
+  const add = (k, L)=>{ if(!slots[k]) slots[k] = []; if(!slots[k].includes(L)) slots[k].push(L); };
+  LEVELS.forEach(L=>{
+    if(L.final || L.tier==='champ') return;
+    L.pool.forEach(id=>{
+      const x = byId[id]; if(!x || x.levelOnly) return;
+      add(x.grade+'|'+x.subject, L);
+      if(!CORE.includes(x.subject)) add(x.grade+'|side', L);   // home for subjects without a level of their own
+    });
+  });
+  EXTRA_TESTS.forEach(x=>{
+    let k = x.grade+'|'+x.subject;
+    if(!slots[k] && !CORE.includes(x.subject)) k = x.grade+'|side';
+    const ls = slots[k]; if(!ls) return;
+    const L = ls[(turn[k] = (turn[k]||0) + 1) % ls.length];
+    if(!L.pool.includes(x.id)) L.pool.push(x.id);
+  });
+})();
 const SUBJECT_ORDER = ['math','german','english','franz','spanisch','russisch','info','sach','bio','physik','chemie','geo','geschichte','politik','musik','kunst'];
 const SUBJECT_ICON = {math:'🔢',german:'📖',english:'🇬🇧',franz:'🇫🇷',spanisch:'🇪🇸',russisch:'🇷🇺',info:'💻',sach:'🔬',bio:'🌿',
                       physik:'🔭',chemie:'🧪',geo:'🌍',geschichte:'🏛️',politik:'🗳️',musik:'🎵',kunst:'🎨'};
