@@ -171,7 +171,7 @@ function setPrize(i, field, v){
 function resetPrizes(){ settings().rewards.prizes = JSON.parse(JSON.stringify(DEFAULT_PRIZES)); touchSettings(); renderAdmin(); }
 
 /* ---------- 🧩 Klassen & Fächer ---------- */
-function adminContent(){
+function adminContentBase(){
   const s = settings();
   const cnt = f => ALL_TESTS.filter(x=>!x.levelOnly && f(x)).length + ' · ' + Object.values(LESSONS).filter(f).length;
   const sw = (on, label, sub, click)=>`<button class="sw ${on?'on':'off'}" onclick="${click}" aria-pressed="${on}">
@@ -278,3 +278,6 @@ function giftArcade(n){
   const d = arcadeDay(); d.gift = Math.min(180, (d.gift||0) + n);
   save(); renderAdmin();
 }
+
+/* Klassen & Fächer also carries the words-of-the-day switches */
+function adminContent(){ return adminContentBase() + (typeof adminVocabBlock==='function' ? adminVocabBlock() : ''); }

@@ -2,6 +2,8 @@
    Extra lessons, tests and videos register themselves here.
    Load order: after data_lessons.js / videos2.js, before app.js. */
 const EXTRA_TESTS = [];
+/* writing practice: lesson key -> glyphs or short words the child traces with a finger */
+const TRACE = {};
 function addLessons(rows){
   rows.forEach(r=>{
     LESSON_ROWS.push(r);

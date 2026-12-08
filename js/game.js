@@ -589,10 +589,13 @@ function renderToday(){
         <span class="tile-ico" aria-hidden="true">⚡</span><b>${t('blitz')}</b><small>${t('blitzBest')}: ${S.blitz.best||0}</small></button>
       <button class="tile tile-piggy" onclick="navTo('rewards')">
         <span class="tile-ico" aria-hidden="true">🐷</span><b>${fmtEuro(piggy)}</b><small>${t('piggy')}</small></button>
+      ${(typeof vocabCfg==='function' && vocabCfg().enabled && VOCAB.length) ? `<button class="tile tile-vocab" onclick="openVocabRound(vocabToday(),0,{today:true})">
+        <span class="tile-ico" aria-hidden="true">🗣️</span><b>${t('vo_today')}</b><small>${vocabToday().length} ${t('vo_words')}${vd0()}</small></button>` : ''}
     </section>
     ${more}
   </div>`;
 }
+function vd0(){ const q = ((S.vocab||{}).quiz||{})[todayKey()]; return q===undefined ? '' : ' · 🎯 '+q+'%'; }
 function showPendingCelebrations(){
   if(!PENDING_CELEB.length || !$('#modalWrap').classList.contains('hidden')) return;
   const c = PENDING_CELEB.shift();

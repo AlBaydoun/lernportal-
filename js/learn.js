@@ -29,7 +29,7 @@ const LEARN = {subj:null, grade:undefined, gopen:false, tab:'lessons'};
 /* colours (a → b gradient) and the point the camera flies into (x%, y% of the tile) */
 const SUBJ_THEME = {
   math:{a:'#5b4bff',b:'#19c3f0'}, german:{a:'#ff4d8d',b:'#ff8a3d'}, english:{a:'#1b2a6b',b:'#3d57c9'},
-  franz:{a:'#2747b8',b:'#7f9cff'}, spanisch:{a:'#c2410c',b:'#f59e0b'}, russisch:{a:'#1e2a78',b:'#0057b7'},
+  franz:{a:'#2747b8',b:'#7f9cff'}, spanisch:{a:'#c2410c',b:'#f59e0b'}, russisch:{a:'#1e2a78',b:'#0057b7'}, ukrainisch:{a:'#0a3d91',b:'#2b8cff'}, arabisch:{a:'#7a0f1e',b:'#e03a3e'},
   info:{a:'#0f172a',b:'#0e7490',z:[50,38]}, sach:{a:'#0d9488',b:'#84cc16'}, bio:{a:'#15803d',b:'#65d46e'},
   physik:{a:'#4338ca',b:'#c026d3'}, chemie:{a:'#6d28d9',b:'#0891b2'}, geo:{a:'#0369a1',b:'#10b981'},
   geschichte:{a:'#92400e',b:'#d97706'}, politik:{a:'#1d4ed8',b:'#e11d48'}, musik:{a:'#be185d',b:'#7c3aed'},
@@ -63,6 +63,15 @@ const SUBJ_SCENE = {
     <circle cx="60" cy="46" r="33" fill="url(#ruSh)"/></g>
     <circle cx="60" cy="46" r="33" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="2"/>
     <g class="an r-orb"><text x="60" y="11" text-anchor="middle">Я</text></g><g class="an r-orb o2"><text x="60" y="11" text-anchor="middle">Ї</text></g><g class="an r-orb o3"><text x="60" y="11" text-anchor="middle">Ж</text></g></svg>`,
+  ukrainisch:`<svg viewBox="0 0 120 90"><g class="an f-fl"><rect x="20" y="22" width="80" height="50" rx="5" fill="#FFD700" stroke="#fff" stroke-width="2"/><path d="M21 47V27a4 4 0 0 1 4-4h70a4 4 0 0 1 4 4v20z" fill="#0057B7"/></g>
+    <path d="M88 84V58" stroke="#2e9e4f" stroke-width="3.5" stroke-linecap="round"/><path d="M88 72c-7-1-10-5-10-9 6 0 9 3 10 9z" fill="#2e9e4f"/>
+    <g class="an u-sun">${Array.from({length:12},(_,i)=>`<ellipse cx="88" cy="42" rx="3.4" ry="7.5" fill="#ffc400" transform="rotate(${i*30} 88 54)"/>`).join('')}</g><circle cx="88" cy="54" r="7" fill="#6b3e12"/>
+    <text class="an g-l l1" x="10" y="16">Ї</text><text class="an g-l l2" x="52" y="14">Є</text><text class="an g-l l3" x="24" y="88">Ґ</text></svg>`,
+  arabisch:`<svg viewBox="0 0 120 90"><g class="an f-fl"><rect x="20" y="20" width="80" height="52" rx="5" fill="#fff" stroke="#fff" stroke-width="2"/>
+    <path d="M21 33V25a4 4 0 0 1 4-4h70a4 4 0 0 1 4 4v8z" fill="#ED1C24"/><path d="M21 59h78v8a4 4 0 0 1-4 4H25a4 4 0 0 1-4-4z" fill="#ED1C24"/>
+    <path class="an a-cedar" fill="#00A651" d="M60 35l-3 3.9h1.8l-5.3 4.3h2.8l-7 4.8h3.8l-8.4 5.2h12.3v2.6h6v-2.6h12.3l-8.4-5.2h3.8l-7-4.8h2.8l-5.3-4.3h1.8z"/></g>
+    <text class="an g-l l1 arl" x="12" y="16">ع</text><text class="an g-l l2 arl" x="104" y="16">ب</text><text class="an g-l l3 arl" x="106" y="88">ش</text></svg>`,
+  vocab:`<div class="vo-deck"><i class="an d1">Wort</i><i class="an d2">слово</i><i class="an d3">word</i><i class="an d4" lang="ar" dir="rtl">كَلِمَة</i></div>`,
   info:`<div class="lap"><div class="lap-lid"><div class="lap-scr"><i></i><i></i><i></i><b>&lt;/&gt;</b></div></div><div class="lap-base"></div></div>`,
   sach:`<svg viewBox="0 0 120 90"><g fill="rgba(255,255,255,.45)"><circle cx="24" cy="24" r="3"/><circle cx="94" cy="20" r="2.500"/><circle cx="100" cy="62" r="3"/><circle cx="22" cy="70" r="2.500"/><circle cx="70" cy="78" r="2"/></g>
     <g class="an sa-m"><circle cx="54" cy="42" r="19" fill="rgba(255,255,255,.22)" stroke="#fff" stroke-width="4"/><path d="M68 56l17 17" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
@@ -206,6 +215,11 @@ function renderWorlds(){
         <span class="portal-bar"><i style="transform:scaleX(${p.toFixed(3)})"></i></span></span>
       <span class="portal-pct">${p>=0.995 ? '✓' : Math.round(p*100)+'%'}</span></button>`;
   });
+  if(typeof openVocab==='function' && vocabCfg().enabled && VOCAB.length){
+    html += `<button class="portal portal-vocab" style="--a:#134e4a;--b:#14b8a6;--i:${subs.length}" onclick="openVocab()" aria-label="${t('vo_title')}">
+      ${subjScene('vocab')}<span class="portal-foot"><b>🗣️ ${t('vo_title')}</b><small>${t('vo_todaySub')}</small>
+      <span class="portal-bar"><i style="transform:scaleX(${vocabProgress().toFixed(3)})"></i></span></span></button>`;
+  }
   if(typeof openTyping==='function'){
     html += `<button class="portal portal-type" style="--a:#111634;--b:#3b2fb3;--i:${subs.length}" onclick="openTyping()" aria-label="${t('typingWorld')}">
       ${subjScene('typing')}<span class="portal-foot"><b>⌨️ ${t('typingWorld')}</b><small>${t('typingWorldSub')}</small>

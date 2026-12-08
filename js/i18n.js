@@ -158,6 +158,8 @@ const I18N = {
   gradeShort:{de:'Kl.',ru:'Кл.',en:'Gr.'},
   subj_spanisch:{de:'Spanisch',ru:'Испанский',en:'Spanish'},
   subj_russisch:{de:'Russisch',ru:'Русский язык',en:'Russian'},
+  subj_ukrainisch:{de:'Ukrainisch',ru:'Украинский язык',en:'Ukrainian'},
+  subj_arabisch:{de:'Arabisch',ru:'Арабский язык',en:'Arabic'},
   mode_lessons:{de:'🎓 Lektionen',ru:'🎓 Уроки',en:'🎓 Lessons'},
   lessonsWord:{de:'Lektionen',ru:'уроков',en:'lessons'},
   openLesson:{de:'Lektion öffnen ›',ru:'Открыть урок ›',en:'Open lesson ›'},

@@ -24,8 +24,16 @@ const ALL_TESTS = [...TESTS_G1_3, ...TESTS_MATH, ...TESTS_GERMAN, ...TESTS_ENGLI
     if(!L.pool.includes(x.id)) L.pool.push(x.id);
   });
 })();
-const SUBJECT_ORDER = ['math','german','english','franz','spanisch','russisch','info','sach','bio','physik','chemie','geo','geschichte','politik','musik','kunst'];
-const SUBJECT_ICON = {math:'🔢',german:'📖',english:'🇬🇧',franz:'🇫🇷',spanisch:'🇪🇸',russisch:'🇷🇺',info:'💻',sach:'🔬',bio:'🌿',
+/* small inline flags: flag emojis do not render on Windows */
+const FLAG = {
+  de:'<svg class="flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="7" fill="#111"/><rect y="6.7" width="30" height="6.7" fill="#DD0000"/><rect y="13.3" width="30" height="6.7" fill="#FFCE00"/></svg>',
+  ru:'<svg class="flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="7" fill="#fff"/><rect y="6.7" width="30" height="6.7" fill="#0039A6"/><rect y="13.3" width="30" height="6.7" fill="#D52B1E"/></svg>',
+  gb:'<svg class="flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#C8102E" stroke-width="1.6"/><path d="M15 0V20M0 10H30" stroke="#fff" stroke-width="6.4"/><path d="M15 0V20M0 10H30" stroke="#C8102E" stroke-width="3.6"/></svg>',
+  ua:'<svg class="flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="10" fill="#0057B7"/><rect y="10" width="30" height="10" fill="#FFD700"/></svg>',
+  lb:'<svg class="flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect width="30" height="5" fill="#ED1C24"/><rect y="15" width="30" height="5" fill="#ED1C24"/><path fill="#00A651" d="M15 5.7l-1.3 1.7h.8l-2.3 1.9h1.2l-3 2.1h1.6l-3.6 2.2h5.3v.9h2.6v-.9h5.3l-3.6-2.2h1.6l-3-2.1h1.2l-2.3-1.9h.8z"/></svg>',
+};
+const SUBJECT_ORDER = ['math','german','english','franz','spanisch','russisch','ukrainisch','arabisch','info','sach','bio','physik','chemie','geo','geschichte','politik','musik','kunst'];
+const SUBJECT_ICON = {math:'🔢',german:'📖',english:'🇬🇧',franz:'🇫🇷',spanisch:'🇪🇸',russisch:'🇷🇺',ukrainisch:FLAG.ua,arabisch:FLAG.lb,info:'💻',sach:'🔬',bio:'🌿',
                       physik:'🔭',chemie:'🧪',geo:'🌍',geschichte:'🏛️',politik:'🗳️',musik:'🎵',kunst:'🎨'};
 const GRADES = [1,2,3,4,5,6,7,8,9,10];
 const DAILY_CAP = 120;   // maximum gadget minutes per day
@@ -176,6 +184,7 @@ function loginAs(id){
   document.getElementById('topbar').style.display = '';
   renderHome();
   if(typeof cloudSync==='function') cloudSync('login').then(()=>{ if(VIEW.name==='home') renderHome(); });
+  setTimeout(()=>{ if(typeof vocabOnEnter==='function') vocabOnEnter(); }, 900);   // words of the day greet him at every login
 }
 function logoutUser(){
   LOGGED_IN = false;
@@ -247,7 +256,11 @@ function updateDayChip(){
 /* ---------- helpers ---------- */
 const $ = sel => document.querySelector(sel);
 function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
-function nl(s){ return esc(s).replace(/\n/g,'<br>'); }
+/* Arabic runs get their own span: right-to-left, a real Arabic font and a larger size (vowel marks stay readable) */
+const AR_RUN = /[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]+(?:[ \u00A0]+[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]+)*/g;
+function arx(html){ return html.replace(AR_RUN, m=>'<span class="ar" lang="ar" dir="rtl">'+m+'</span>'); }
+function escA(s){ return arx(esc(s)); }
+function nl(s){ return arx(esc(s)).replace(/\n/g,'<br>'); }
 function creditsFor(pct){ return pct>=90?30 : pct>=80?20 : pct>=70?15 : pct>=60?10 : pct>=50?5 : 0; }
 function testById(id){ return ALL_TESTS.find(t=>t.id===id); }
 function attemptsUsed(id){ return S.attempts[id]||0; }
@@ -307,6 +320,7 @@ function rerender(){
   else if(VIEW.name==='result') renderResult(VIEW.res);
   else if(VIEW.name==='admin') renderAdmin();
   else if(VIEW.name==='typing') openTyping();
+  else if(VIEW.name==='vocab') openVocab();
 }
 function goHome(){ VIEW={name:'home', grade:VIEW.grade, lgrade:VIEW.lgrade}; SES=null; renderHome(); }
 
@@ -469,6 +483,7 @@ function openLesson(key){
       ${videoHTML(key)}
       <div class="lesson-actions">
         ${wb.length ? `<button class="btn primary" onclick="startWorkbook('${key}')">📝 ${t('workbook')} (${wb.length})</button>`:''}
+        ${(typeof TRACE!=='undefined' && TRACE[key]) ? `<button class="btn ghost" onclick="openTrace('${key}')">✍️ ${t('tr_btn')}</button>`:''}
       </div>
       ${tests.length ? `<h3 class="lesson-sub">${t('relatedTests')}</h3>
         <div class="tests-grid">${tests.map(test=>{
@@ -674,7 +689,7 @@ function answerHTML(q){
   if(q.t==='mc'){
     const letters = 'ABCDEF';
     return `<div class="opt-list">${q.opts.map((o,i)=>
-      `<button class="opt" data-i="${i}" onclick="selOpt(this)"><span class="letter">${letters[i]}</span><span>${esc(o)}</span></button>`).join('')}</div>`;
+      `<button class="opt" data-i="${i}" onclick="selOpt(this)"><span class="letter">${letters[i]}</span><span>${escA(o)}</span></button>`).join('')}</div>`;
   }
   if(q.t==='tf') return `<div class="tf-row">
     <button class="tf-btn true" data-v="true" onclick="selTF(this)">${t('trueW')}</button>
@@ -682,8 +697,8 @@ function answerHTML(q){
   if(q.t==='match'){
     if(!q._rights) q._rights = shuf(q.pairs.map(p=>p[1]));
     return `<p class="tap-hint">${t('pairHint')}</p><div class="pairs">
-      <div class="pair-col">${q.pairs.map((p,i)=>`<button class="pair-btn pl" data-i="${i}" onclick="pairLeft(${i})">${esc(p[0])}</button>`).join('')}</div>
-      <div class="pair-col">${q._rights.map((r,j)=>`<button class="pair-btn pr" data-j="${j}" onclick="pairRight(${j})">${esc(r)}</button>`).join('')}</div></div>`;
+      <div class="pair-col">${q.pairs.map((p,i)=>`<button class="pair-btn pl" data-i="${i}" onclick="pairLeft(${i})">${escA(p[0])}</button>`).join('')}</div>
+      <div class="pair-col">${q._rights.map((r,j)=>`<button class="pair-btn pr" data-j="${j}" onclick="pairRight(${j})">${escA(r)}</button>`).join('')}</div></div>`;
   }
   if(q.t==='order'){
     if(!q._pool){ let p = shuf(q.items), n = 0; while(p.every((x,i)=>x===q.items[i]) && n++<8) p = shuf(q.items); q._pool = p; }
@@ -733,9 +748,9 @@ function paintPairs(){
 function paintOrder(){
   const q = curQ(), line = $('#ordLine'), pool = $('#ordPool'); if(!line || !pool) return;
   line.innerHTML = ORD.length
-    ? ORD.map((idx,n)=>`<button class="ord-chip placed" onclick="ordTake(${n})"><i>${n+1}</i>${esc(q._pool[idx])}</button>`).join('')
+    ? ORD.map((idx,n)=>`<button class="ord-chip placed" onclick="ordTake(${n})"><i>${n+1}</i>${escA(q._pool[idx])}</button>`).join('')
     : `<span class="ord-empty">1 · 2 · 3 …</span>`;
-  pool.innerHTML = q._pool.map((s,idx)=> ORD.includes(idx) ? '' : `<button class="ord-chip" onclick="ordPut(${idx})">${esc(s)}</button>`).join('');
+  pool.innerHTML = q._pool.map((s,idx)=> ORD.includes(idx) ? '' : `<button class="ord-chip" onclick="ordPut(${idx})">${escA(s)}</button>`).join('');
 }
 function ordPut(idx){ if(!ORD.includes(idx)){ ORD.push(idx); sfx('tap'); paintOrder(); } }
 function ordTake(n){ ORD.splice(n,1); sfx('tap'); paintOrder(); }

@@ -33,7 +33,7 @@ Object.assign(VIDEOS, {
 Object.assign(VIDEO_ALIAS, { mxFoo:'existingKeyThatHasAVideo' });
 ```
 
-Subjects: `math german english franz spanisch russisch info sach bio physik chemie geo geschichte politik musik kunst`.
+Subjects: `math german english franz spanisch russisch ukrainisch arabisch info sach bio physik chemie geo geschichte politik musik kunst`.
 
 ## Lessons (HELP text)
 
@@ -80,6 +80,11 @@ The child watches inside the site, never on YouTube. Only real, verified videos:
   must return JSON whose title fits the lesson. Never invent or guess an id.
 - No verified video? Use `VIDEO_ALIAS` to an existing key with a truly related video, or leave it out.
 - Content comes first: do the videos last and do not spend more than about a fifth of your effort on them.
+
+## Writing practice (TRACE) – for language packs with a new script
+
+`Object.assign(TRACE, { arLetters1:['ا','ب','ت','ث','باب'] });` – the lesson then gets a "write it" pad where the
+child traces each glyph or short word with a finger. 3–8 items per lesson, single letters first, then 1–3 short words.
 
 ## Check
 

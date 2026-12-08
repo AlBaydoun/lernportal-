@@ -106,6 +106,8 @@ function mergeProgress(a, b){
     const x = adn[k], y = bdn[k];
     out.typing.done[k] = !x ? y : !y ? x : (y.stars>x.stars || (y.stars===x.stars && (y.wpm||0)>(x.wpm||0))) ? y : x;
   });
+  const av = a.vocab||{}, bv = b.vocab||{};
+  out.vocab = {next:Math.max(av.next||0, bv.next||0), days:Object.assign({}, bv.days||{}, av.days||{}), known:maxMap(av.known, bv.known), quiz:maxMap(av.quiz, bv.quiz)};
   return out;
 }
 function mergeRoot(local, remote){

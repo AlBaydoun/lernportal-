@@ -15,7 +15,7 @@ for(const f of base.concat(packs)){
 if(loadErr){ console.log('FAILED: files do not load'); process.exit(1); }
 const G = vm.runInContext(`({HELP, LESSONS, VIDEOS, VIDEO_ALIAS, EXTRA_TESTS,
   OLD:[...TESTS_G1_3, ...TESTS_MATH, ...TESTS_GERMAN, ...TESTS_ENGLISH, ...TESTS_OTHER, ...TESTS_INFO, ...TESTS_CORE_HIGH, ...TESTS_SUBJ_HIGH, ...TESTS_LANG, ...LEVEL_TESTS]})`, ctx);
-const SUBJECTS = ['math','german','english','franz','spanisch','russisch','info','sach','bio','physik','chemie','geo','geschichte','politik','musik','kunst'];
+const SUBJECTS = ['math','german','english','franz','spanisch','russisch','arabisch','ukrainisch','info','sach','bio','physik','chemie','geo','geschichte','politik','musik','kunst'];
 const TYPES = ['num','text','div','mc','tf','match','order'];
 const errs = [], warns = [];
 const E = (id,m)=>errs.push(id+': '+m), W = (id,m)=>warns.push(id+': '+m);

@@ -1,0 +1,133 @@
+/* ============ Words of the day · dictionary · writing pad · Arabic text ============ */
+.flag{display:inline-block;width:1.3em;height:.87em;vertical-align:-.1em;border-radius:.16em;box-shadow:0 0 0 1px rgba(0,0,0,.14)}
+.big-ico .flag,.s-ico .flag,.resume-ico .flag{width:1.5em;height:1em;vertical-align:-.12em}
+
+/* Arabic runs: real Arabic face, larger, so the vowel marks stay readable */
+.ar{font-family:'Noto Naskh Arabic','Segoe UI','Geeza Pro','Noto Sans Arabic',serif;font-size:1.4em;line-height:1.55;font-weight:500;font-style:normal;unicode-bidi:isolate}
+.opt .ar,.pair-btn .ar,.ord-chip .ar{font-size:1.5em;line-height:1.3}
+.lesson-theory .ar,.help-body .ar{font-size:1.45em}
+.sc text.arl{font-family:'Noto Naskh Arabic','Segoe UI',serif;font-size:19px}
+
+/* ---------- the round (modal) ---------- */
+.modal.vocab-modal{max-width:540px;padding:18px 18px 20px;color:#fff;
+  background:linear-gradient(170deg,#262b66,#161a3d 55%,#1b1745);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),0 24px 60px rgba(4,6,30,.6)}
+.modal.vocab-modal h3{color:#fff}
+.modal.vocab-modal .close-x{background:rgba(255,255,255,.12);color:#fff;position:relative;z-index:2}
+.vr-eye{margin:4px 0 8px;color:var(--sun)}
+.vr-dots{display:flex;gap:5px;align-items:center;margin:0 44px 12px 0}
+.vr-dots i{flex:1;height:6px;border-radius:6px;background:rgba(255,255,255,.16);font-style:normal;transition:background-color .2s ease}
+.vr-dots i.done{background:var(--mint)} .vr-dots i.cur{background:var(--sun)}
+.vr-dots i.fin{flex:none;height:auto;background:none;font-size:.85rem;line-height:1;color:rgba(255,255,255,.3)} .vr-dots i.fin.cur{color:var(--sun)}
+.vr-stage>.vc,.vr-stage>.vr-end{animation:vcIn .24s var(--ease-out)}
+@keyframes vcIn{from{opacity:0;transform:translateX(16px) scale(.975)}}
+
+.vc{border-radius:22px;padding:14px;background:linear-gradient(155deg,var(--a),var(--b));box-shadow:0 14px 34px rgba(0,0,0,.35)}
+.vc-head{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.76rem;font-weight:700;letter-spacing:.04em}
+.vc-cat{background:rgba(0,0,0,.22);padding:4px 10px;border-radius:999px}
+.vc-n{opacity:.85}
+.vc-word{display:flex;align-items:center;gap:10px;margin:12px 2px 12px}
+.vc-word h2{font-family:var(--display);font-weight:800;font-size:clamp(1.35rem,6vw,2rem);line-height:1.15;color:#fff;margin:0;overflow-wrap:anywhere;text-shadow:0 2px 12px rgba(0,0,0,.25)}
+.vo-say{flex:none;width:34px;height:34px;border-radius:50%;border:none;cursor:pointer;font-size:.95rem;line-height:1;
+  background:rgba(255,255,255,.2);box-shadow:inset 0 0 0 1px rgba(255,255,255,.3);transition:transform .14s var(--ease-out),background-color .15s ease}
+.vo-say:active{transform:scale(.92)}
+.vo-say.big{width:44px;height:44px;font-size:1.15rem;background:#eceafd;box-shadow:none}
+.vc-tr{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.vc-tr li{display:grid;grid-template-columns:auto 1fr auto auto;gap:10px;align-items:center;padding:8px 10px 8px 12px;border-radius:14px;background:rgba(255,255,255,.16)}
+.vc-fl{font-size:1.15rem;line-height:1}
+.vc-t{font-weight:700;font-size:1.06rem;min-width:0;overflow-wrap:anywhere}
+.vc-t.ar{font-size:1.6rem;line-height:1.35;text-align:left}
+.vc-tl{font-style:italic;font-size:.9rem;opacity:.92;white-space:nowrap}
+.vc-tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:12px 0 0;padding:4px;border-radius:14px 14px 0 0;background:rgba(10,12,40,.55)}
+.vc-tabs button{display:flex;align-items:center;justify-content:center;gap:6px;border:none;cursor:pointer;padding:8px 4px;border-radius:10px;font-weight:700;font-size:.78rem;
+  background:transparent;color:#cfd3ff;transition:background-color .15s ease,color .15s ease}
+.vc-tabs button.on{background:#fff;color:#161a3a}
+.vc-tabs button span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vc-body{background:rgba(10,12,40,.55);border-radius:0 0 16px 16px;padding:6px 12px 12px;display:flex;flex-direction:column;gap:8px}
+.vc-block{position:relative;padding:10px 46px 10px 12px;border-radius:12px;background:rgba(255,255,255,.07)}
+.vc-block.ex{background:rgba(255,201,60,.12);box-shadow:inset 3px 0 0 var(--sun)}
+.vc-block small{display:block;font-size:.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#aab0e6;margin-bottom:3px}
+.vc-block p{margin:0;font-size:.98rem;line-height:1.5}
+.vc-block p.ar{font-size:1.4rem;line-height:1.7}
+.vc-block .vc-tlp{font-style:italic;font-size:.86rem;color:#cfd3ff;margin-top:4px}
+.vc-block .vo-say{position:absolute;top:8px;right:8px;width:30px;height:30px;font-size:.82rem}
+.vr-nav{display:flex;justify-content:space-between;gap:10px;margin-top:14px}
+.vr-nav .btn{flex:1}
+.modal.vocab-modal .btn.ghost{background:rgba(255,255,255,.1);color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
+.modal.vocab-modal .btn.ghost:disabled{opacity:.35}
+.vr-end{text-align:center;padding:18px 6px 6px}
+.vr-end p{color:#cfd3ff}
+.vr-end .celeb-big{color:var(--sun);font-family:var(--display);font-size:1.5rem;margin:8px 0}
+.vr-end .wheel-actions{display:flex;flex-direction:column;gap:8px;margin-top:16px}
+
+/* quiz */
+.vq-bar{margin:0 44px 14px 0}
+.vq-ask{color:#aab0e6;font-weight:600;font-size:.9rem;margin:0 0 8px}
+.vq-word{font-family:var(--display);font-size:clamp(1.4rem,6vw,2rem);color:#fff;margin:0 0 4px;overflow-wrap:anywhere}
+.vq-word.ar{font-family:'Noto Naskh Arabic','Segoe UI',serif;font-size:2.6rem;line-height:1.4;text-align:left}
+.vq-tl{display:flex;align-items:center;gap:8px;font-style:italic;color:#cfd3ff;margin:0 0 6px}
+.vq-def{font-size:1.1rem;line-height:1.5;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.08);margin:0 0 6px}
+.vq-opts{display:grid;gap:8px;margin-top:12px}
+.vq-opt{border:none;cursor:pointer;text-align:left;padding:13px 14px;border-radius:14px;font-weight:700;font-size:1rem;line-height:1.35;color:#fff;
+  background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.18);transition:transform .14s var(--ease-out),background-color .15s ease,opacity .15s ease}
+.vq-opt:active{transform:scale(.98)}
+.vq-opt.right{background:rgba(47,209,154,.28);box-shadow:inset 0 0 0 2px var(--mint)}
+.vq-opt.wrong{background:rgba(232,65,92,.3);box-shadow:inset 0 0 0 2px #e8415c}
+.vq-opt.dim{opacity:.45}
+.vq-fb{margin:12px 0 0;font-weight:700} .vq-fb.ok{color:#7df0c6} .vq-fb.no{color:#ffb0bc}
+@media (hover:hover) and (pointer:fine){
+  .vq-opt:not(:disabled):hover{background:rgba(255,255,255,.18)}
+  .vo-say:hover{background:rgba(255,255,255,.34)} .vo-say.big:hover{background:#dcd8fb}
+  .vm:hover{transform:translateY(-3px)}
+  .vc-tabs button:not(.on):hover{background:rgba(255,255,255,.12);color:#fff}
+}
+
+/* ---------- section: mini cards, dictionary ---------- */
+.vm-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:12px}
+.vm{position:relative;border:none;cursor:pointer;text-align:left;border-radius:18px;padding:12px 12px 10px;color:#fff;display:flex;flex-direction:column;gap:2px;min-height:118px;
+  background:linear-gradient(155deg,var(--a),var(--b));box-shadow:0 8px 20px rgba(0,0,0,.28);transition:transform .16s var(--ease-out)}
+.vm:active{transform:scale(.97)}
+.vm-ico{font-size:1.2rem}
+.vm b{font-size:1rem;line-height:1.2;overflow-wrap:anywhere}
+.vm small{font-size:.74rem;opacity:.9;line-height:1.3}
+.vm-ar{font-size:1.3rem;line-height:1.3;margin-top:auto;text-align:right;align-self:stretch}
+.vm-k{position:absolute;top:10px;right:10px;font-style:normal;font-size:.7rem;color:var(--sun);letter-spacing:1px}
+.vo-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.vo-actions .btn small{font-weight:500;opacity:.85}
+.vo-search{width:100%;margin-top:10px;padding:12px 14px;border-radius:14px;border:1.5px solid rgba(255,255,255,.2);background:rgba(10,12,40,.5);color:#fff;font-size:1rem;font-weight:600}
+.vo-search::placeholder{color:#8f96d1} .vo-search:focus{outline:none;border-color:var(--cyan)}
+.vo-day{color:#cfd3ff;font-size:.82rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin:18px 0 0}
+.vo-toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,12px);opacity:0;pointer-events:none;z-index:300;max-width:88vw;
+  background:#161a3a;color:#fff;padding:10px 16px;border-radius:14px;font-weight:600;font-size:.9rem;box-shadow:0 10px 30px rgba(0,0,0,.4);transition:opacity .2s ease,transform .2s var(--ease-out)}
+.vo-toast.show{opacity:1;transform:translate(-50%,0)}
+.tile-vocab{background:linear-gradient(135deg,rgba(20,184,166,.5),rgba(245,158,11,.42));box-shadow:inset 0 0 0 1.5px rgba(45,212,191,.7)}
+.hub-grid:has(.tile-vocab){grid-template-columns:repeat(4,1fr)}
+
+/* scenes */
+.u-sun{transform-origin:88px 54px;animation:spin 12s linear infinite}
+.a-cedar{transform-box:fill-box;transform-origin:50% 100%;animation:cedar 2.6s ease-in-out infinite alternate}
+@keyframes cedar{from{transform:scale(1)}to{transform:scale(.88)}}
+.vo-deck{position:relative;width:74%;aspect-ratio:4/3}
+.vo-deck i{position:absolute;font-style:normal;font-weight:800;font-size:.82rem;padding:7px 11px;border-radius:10px;background:#fff;color:#134e4a;box-shadow:0 6px 14px rgba(0,0,0,.28);
+  animation:deck 3.2s ease-in-out infinite alternate}
+.vo-deck .d1{left:2%;top:6%;transform:rotate(-7deg)} .vo-deck .d2{right:0;top:22%;background:#ffe9a8;animation-delay:-.8s}
+.vo-deck .d3{left:12%;bottom:8%;background:#d5f5ec;animation-delay:-1.6s} .vo-deck .d4{right:6%;bottom:0;background:#ffd9e2;animation-delay:-2.4s;font-family:'Noto Naskh Arabic','Segoe UI',serif;font-size:1.05rem;padding:3px 11px}
+@keyframes deck{from{translate:0 0}to{translate:0 -7px}}
+
+/* ---------- writing pad ---------- */
+.modal.trace-modal{max-width:560px}
+.tr-wrap{border-radius:18px;overflow:hidden;box-shadow:inset 0 0 0 2px #dcd6ff;background:#fff;margin-top:8px}
+#trCanvas{display:block;width:100%;height:auto;touch-action:none;cursor:crosshair}
+.tr-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px;flex-wrap:wrap}
+.tr-bar #trN{flex:1;text-align:center;color:var(--ink)} .tr-bar #trN b{font-size:1.5rem} .tr-bar #trN b.ar{font-size:2rem} .tr-bar #trN small{color:#8a8fb5;font-weight:700;margin-left:6px}
+
+@media(max-width:720px){
+  .hub-grid:has(.tile-vocab){grid-template-columns:repeat(2,1fr)}
+  .vm-grid{grid-template-columns:repeat(2,1fr)}
+  .vc-tabs button span{display:none}
+  .vc-tabs button.on span{display:inline}
+}
+@media (prefers-reduced-motion: reduce){
+  .vr-stage>.vc,.vr-stage>.vr-end{animation-name:fadeIn}
+  .u-sun,.a-cedar,.vo-deck i{animation:none}
+  .vo-say:active,.vq-opt:active,.vm:active{transform:none}
+}

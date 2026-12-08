@@ -125,11 +125,28 @@ The hall's entrance is a **3D galaxy** you can turn with a finger: TIMUR is the 
 
 Always open (it is learning, not play time). **20 stages** on the German QWERTZ layout: home row first, two new keys per stage, then capitals (with all the family names), umlauts, numbers, German and English sentences. An on-screen keyboard shows which finger to use; the wrong key does not advance. Stars for accuracy and speed, XP for every stage passed. **Wortregen** is the game mode: words fall, typing them clears them. Needs a real keyboard.
 
+## 🗣️ Wörter des Tages – vocabulary in four languages
+
+Every time he logs in, a set of word cards pops up: **7 new words a day** (5–10, your choice). Each card shows the **German word** with its **Russian, English and Arabic** translation (Arabic in script *and* in Latin letters, because he cannot read Arabic yet), plus the **meaning** and an **example sentence** in each of the four languages. A 🔊 button reads every line aloud (uses the voices installed on the device). After the last card a **mini quiz** asks for the words again and gives XP once a day.
+
+- The pool holds **210 words in 30 themes** (school, task verbs like *beschreiben / begründen*, maths and geometry, feelings, town, science, linking words …). The pointer only moves on days he actually opens the site, so no word is skipped; after 30 days the round starts again as revision.
+- **🗣️ Wortschatz** (a world in *Lernen* and a tile on the hub) keeps today's words, **his dictionary** of every word so far with search, and a **big quiz** over 10 random words.
+- **Admin → 🧩 Klassen & Fächer → Wörter des Tages:** switch it on/off, switch the login pop-up on/off, set the words per day.
+- More words: add entries to `js/vocab_data*.js` and check them with `node tools/validate_vocab.js`.
+
+## 🇱🇧 🇺🇦 🇷🇺 Family languages
+
+- **Arabisch** (Lebanese flag) starts from zero: how the script works, all 28 letters in seven groups, vowel marks, the four letter shapes, then greetings, numbers, family and first words. Standard Arabic for reading and writing, with the Lebanese everyday form shown where it differs. Every Arabic word comes with its Latin reading aid.
+- **Ukrainisch** builds on his Russian: the new letters, pronunciation, greetings, numbers, family, verbs, false friends between Russian and Ukrainian, the vocative, days and months.
+- **Russisch** was extended for a native speaker in a German school: sounds and letters, stress, the classic spelling rules, nouns, cases, adjectives, verbs, tenses, sentence and comma, reading, and a bridge between Russian and German grammar terms.
+- **✍️ Schreib-Pad:** lessons that introduce new letters have a writing pad – he traces each letter or short word with a finger over a pale model (right to left for Arabic).
+- No test asks him to type Arabic or Cyrillic; answers are picked, matched or ordered.
+
 ## Three modes
 
 **📚 Freies Training** — the Tests tab inside every subject world; pick any test directly.
 
-**🎓 Lektionen** — **304 lessons** from Klasse 1 to Klasse 10. **Every single lesson has both a full written explanation (German + Russian + English) and at least one real explainer video** — 469 videos in total, each checked to exist and to play embedded. Videos play **inside the site only**; there is deliberately no link to YouTube anywhere, so he cannot drift off into the YouTube feed. Each lesson also has an **Übungsheft** (workbook: practice questions that never count towards grades, repeat as often as he likes) and links to the real tests on that topic. Where a topic has no dedicated video of its own, the closest related lesson's video is shown and clearly marked as such.
+**🎓 Lektionen** — **340 lessons** from Klasse 1 to Klasse 10. **Every single lesson has both a full written explanation (German + Russian + English) and at least one real explainer video** — about 540 videos in total, each checked to exist and to play embedded. Videos play **inside the site only**; there is deliberately no link to YouTube anywhere, so he cannot drift off into the YouTube feed. Each lesson also has an **Übungsheft** (workbook: practice questions that never count towards grades, repeat as often as he likes) and links to the real tests on that topic. Where a topic has no dedicated video of its own, the closest related lesson's video is shown and clearly marked as such.
 
 ## 📈 Seeing his progress
 
@@ -139,9 +156,9 @@ Admin panel → **📈 Fortschritt** shows at a glance: lessons read, tests take
 
 ## What's inside
 
-- **337 tests + 304 lessons** covering **Klasse 1 to Klasse 10** (Realschule NRW) — his full school career:
+- **377 tests + 340 lessons** covering **Klasse 1 to Klasse 10** (Realschule NRW) — his full school career:
   - **Klasse 1–3:** Zahlen bis 10/100, Plus & Minus mit Zehnerübergang, das kleine Einmaleins, Uhr lesen, Geld, Formen & Körper, Buchstaben/Silben, richtig schreiben
-  - **Sprachen in der Tiefe:** Englisch (27 Tests: bis Reported Speech, Modals, Relative Clauses, Writing), Französisch (6), **Spanisch (4, neu)**, **Russisch (5, neu — Kyrillisch, 6 Fälle, Aspekt)**
+  - **Sprachen in der Tiefe:** Englisch (27 Tests: bis Reported Speech, Modals, Relative Clauses, Writing), Französisch (6), **Spanisch (4, neu)**, **Russisch (18 — vom Alphabet bis zu den Fällen, plus Klasse-5-Kurs für Muttersprachler)**, **Ukrainisch (11, neu)**, **Arabisch (16, neu — von null: Schrift, Buchstaben, erste Wörter)**
   - **Klasse 4:** Mathematik (16, incl. 3 full "Lernzielkontrollen"), Deutsch (12), Englisch (5), Sachunterricht (6)
   - **Klasse 5 (his year, the deepest part):** Mathematik (große Zahlen, schriftliches Rechnen, Rechengesetze, Potenzen, Terme, Größen, Maßstab, Geometrie, Flächen, Volumen, Teiler, Brüche, Sachaufgaben), Deutsch, Englisch, Biologie, Erdkunde, Physik, Politik, Geschichte, Informatik, Musik, Kunst
   - **Klasse 6:** Brüche, Dezimalzahlen, Winkel · Satzgefüge, Textsorten · Simple Past, Present Progressive · Zellen & Fotosynthese · Klimazonen · Physik-Grundlagen · **Französisch**, Antike
