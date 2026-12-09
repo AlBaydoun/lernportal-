@@ -168,6 +168,10 @@ function sfx(name){
     else if(name==='win'){ [523,659,784,1047].forEach((f,i)=>tone(f,i*.11,.22,'triangle')); }
     else if(name==='whoosh'){ const o = AC.createOscillator(), g = AC.createGain(); o.type='sine'; o.frequency.setValueAtTime(180, AC.currentTime); o.frequency.exponentialRampToValueAtTime(900, AC.currentTime+.5);
       g.gain.setValueAtTime(.0001, AC.currentTime); g.gain.exponentialRampToValueAtTime(.07, AC.currentTime+.2); g.gain.exponentialRampToValueAtTime(.0001, AC.currentTime+.6); o.connect(g); g.connect(AC.destination); o.start(); o.stop(AC.currentTime+.65); }
+    else if(name==='slice'){ const o = AC.createOscillator(), g = AC.createGain(), n = AC.currentTime; o.type = 'triangle';
+      o.frequency.setValueAtTime(1600, n); o.frequency.exponentialRampToValueAtTime(380, n+.1);
+      g.gain.setValueAtTime(.0001, n); g.gain.exponentialRampToValueAtTime(.06, n+.01); g.gain.exponentialRampToValueAtTime(.0001, n+.13);
+      o.connect(g); g.connect(AC.destination); o.start(n); o.stop(n+.15); }
     else if(name==='shot'){ tone(880,0,.05,'square',.04); tone(440,.03,.07,'square',.03); }
     else if(name==='boom'){ tone(110,0,.18,'sawtooth',.07); tone(70,.05,.22,'sawtooth',.06); }
     else if(name==='coin'){ tone(988,0,.06,'square',.04); tone(1319,.06,.14,'square',.04); }

@@ -96,6 +96,12 @@ Prizes: extra internet minutes (10–60), money for the piggy bank (0.50 – 5 �
 
 Extra lessons, tests and videos live in `js/pack_*.js` files. `tools/PACK_GUIDE.md` explains the format; `node tools/validate.js` checks every test, lesson and help text.
 
+## 📚 His school books + the step-by-step coach
+
+**Meine Schulbücher** (top of the Lernen tab) shows his five class-5 books: *Schnittpunkt Mathematik 5* (Klett), *Klartext 5* (Westermann), *Advanced Lighthouse 1* (Cornelsen), *Terra Erdkunde 1* (Klett) and *TEAM Wirtschaft | Politik 1* (Westermann). Inside each subject the Lernpfad is **grouped by the book's chapters**, so he can find "Kapitel 4" exactly when his class is on it. Only the chapter titles come from the books (taken from the publishers' own contents lists / planning documents); every text and exercise is our own.
+
+**🎯 Coach** – every important class-5 lesson has an interactive trainer that teaches one small step at a time: short explanation → he does it himself → instant feedback. Wrong answer: a hint and a second try; wrong again: the solution with the reason (Admin → Inhalte can switch showing solutions off). Mistakes come back in a short *Fehler-Runde* at the end. Exercise kinds: multiple choice, true/false, typing numbers or words, matching, ordering, fill the gap (chips or typed), sort into groups, tap the words in a sentence, flash cards, spell with letter tiles, number line, written division. Many maths steps generate new numbers on every run. Lessons without an own coach get an automatic one (explanation cards + workbook questions). Format: `tools/COACH_GUIDE.md`, check: `node tools/validate_coach.js`.
+
 ## 🌍 Lernen – subject worlds instead of lists
 
 The **Lernen** tab opens a grid of **subject worlds**. Each world is a small animated scene that plays on hover and on entering: the Informatik laptop opens and the view zooms into its screen, Russisch is a turning globe in the colours of the Russian and Ukrainian flags, Mathematik spins its shapes, Erdkunde orbits a planet, and so on. A ring on every world shows how much of it is done.
@@ -107,10 +113,11 @@ The **Lernen** tab opens a grid of **subject worlds**. Each world is a small ani
 
 ## 🕹️ Spielhalle – games he has to earn
 
-Five original mini games in the 🕹️ tab. They **open only after a good learning day**: daily mission finished, at least 1 test, daily average ≥ 70 % → **20 minutes** of play (+10 bonus minutes from a 90 % average). The clock only runs while a game is actually running; when the time is used up the hall closes until tomorrow.
+Six original mini games in the 🕹️ tab. They **open only after a good learning day**: daily mission finished, at least 1 test, daily average ≥ 70 % → **20 minutes** of play (+10 bonus minutes from a 90 % average). The clock only runs while a game is actually running; when the time is used up the hall closes until tomorrow.
 
 | Game | What it is |
 |---|---|
+| Smoothie-Sturm | made for phone and tablet: swipe a finger through the flying fruit, fill the blender by the recipe (top right) for +60 and a heart back, 3+ fruits in one swipe = combo, never touch the 🌵 cactus; a missed fruit costs a heart |
 | Namensbrecher | bat-and-ball: the brick walls spell TIMUR, MILA, ALI, MARINA and the friends |
 | Turbo-Timur | pseudo-3D race, overtake cars carrying the family's and friends' names |
 | Himmelsflitzer | plane shooter; Mila drops a shield, Ali a double shot, Marina a heart |
@@ -146,7 +153,7 @@ Every time he logs in, a set of word cards pops up: **7 new words a day** (5–1
 
 **📚 Freies Training** — the Tests tab inside every subject world; pick any test directly.
 
-**🎓 Lektionen** — **340 lessons** from Klasse 1 to Klasse 10. **Every single lesson has both a full written explanation (German + Russian + English) and at least one real explainer video** — about 540 videos in total, each checked to exist and to play embedded. Videos play **inside the site only**; there is deliberately no link to YouTube anywhere, so he cannot drift off into the YouTube feed. Each lesson also has an **Übungsheft** (workbook: practice questions that never count towards grades, repeat as often as he likes) and links to the real tests on that topic. Where a topic has no dedicated video of its own, the closest related lesson's video is shown and clearly marked as such.
+**🎓 Lektionen** — **362 lessons** from Klasse 1 to Klasse 10. **Every single lesson has both a full written explanation (German + Russian + English) and at least one real explainer video** — about 580 videos in total, each checked to exist and to play embedded. Videos play **inside the site only**; there is deliberately no link to YouTube anywhere, so he cannot drift off into the YouTube feed. Each lesson also has an **Übungsheft** (workbook: practice questions that never count towards grades, repeat as often as he likes) and links to the real tests on that topic. Where a topic has no dedicated video of its own, the closest related lesson's video is shown and clearly marked as such.
 
 ## 📈 Seeing his progress
 
@@ -156,7 +163,7 @@ Admin panel → **📈 Fortschritt** shows at a glance: lessons read, tests take
 
 ## What's inside
 
-- **377 tests + 340 lessons** covering **Klasse 1 to Klasse 10** (Realschule NRW) — his full school career:
+- **415 tests + 362 lessons** (138 of them with a step-by-step coach) covering **Klasse 1 to Klasse 10** (Realschule NRW) — his full school career:
   - **Klasse 1–3:** Zahlen bis 10/100, Plus & Minus mit Zehnerübergang, das kleine Einmaleins, Uhr lesen, Geld, Formen & Körper, Buchstaben/Silben, richtig schreiben
   - **Sprachen in der Tiefe:** Englisch (27 Tests: bis Reported Speech, Modals, Relative Clauses, Writing), Französisch (6), **Spanisch (4, neu)**, **Russisch (18 — vom Alphabet bis zu den Fällen, plus Klasse-5-Kurs für Muttersprachler)**, **Ukrainisch (11, neu)**, **Arabisch (16, neu — von null: Schrift, Buchstaben, erste Wörter)**
   - **Klasse 4:** Mathematik (16, incl. 3 full "Lernzielkontrollen"), Deutsch (12), Englisch (5), Sachunterricht (6)

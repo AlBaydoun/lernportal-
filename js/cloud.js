@@ -108,6 +108,12 @@ function mergeProgress(a, b){
   });
   const av = a.vocab||{}, bv = b.vocab||{};
   out.vocab = {next:Math.max(av.next||0, bv.next||0), days:Object.assign({}, bv.days||{}, av.days||{}), known:maxMap(av.known, bv.known), quiz:maxMap(av.quiz, bv.quiz)};
+  const ac = a.coach||{}, bc = b.coach||{};
+  out.coach = {};
+  new Set([...Object.keys(ac), ...Object.keys(bc)]).forEach(k=>{
+    const x = ac[k]||{}, y = bc[k]||{};
+    out.coach[k] = {best:Math.max(x.best||0, y.best||0), runs:Math.max(x.runs||0, y.runs||0), day:(x.day||'')>(y.day||'') ? x.day : (y.day||x.day)};
+  });
   return out;
 }
 function mergeRoot(local, remote){

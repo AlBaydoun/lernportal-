@@ -137,7 +137,7 @@ function lessonProgress(key){
   const read = lessonsDone()[key] ? 1 : 0;
   const ids = lessonTests(key).filter(id=>testOn(testById(id)));
   if(!ids.length) return {p:read, read, wb:null, test:null};
-  const wb = Math.min(100, (S.wb||{})[key]||0)/100;
+  const wb = Math.min(100, Math.max((S.wb||{})[key]||0, ((S.coach||{})[key]||{}).best||0))/100;   // workbook or step-by-step training
   const bm = bestMap();
   const test = Math.max(0, ...ids.map(id=>bm[id]||0))/100;
   return {p:(read+wb+test)/3, read, wb, test};
@@ -177,7 +177,7 @@ function setLearnTab(tab){ LEARN.tab = tab; S.mode = tab; save(); renderHome(tru
 function nextLessonHint(grade){
   let started = null, fresh = null;
   for(const s of learnSubjects(grade)){
-    for(const l of subjLessons(s, grade)){
+    for(const l of orderedLessons(s, grade)){
       const p = lessonProgress(l.key).p;
       if(p>0 && p<0.995 && !started) started = l;
       if(p===0 && !fresh) fresh = l;
@@ -204,6 +204,7 @@ function renderWorlds(){
       <span class="resume-txt"><small>${hint.fresh?t('startLearn'):t('continueLearn')} · ${t('subj_'+hint.l.subject)}</small><b>${esc(lessonTitle(hint.l.key))}</b></span>
       <span class="resume-go">${hint.fresh ? '▶' : Math.round(p*100)+'%'}</span></button>`;
   }
+  html += bookShelf(grade);
   html += `<div class="worlds">`;
   subs.forEach((s,i)=>{
     const th = subjTheme(s), p = subjProgress(s, grade);
@@ -262,22 +263,72 @@ function stepChip(ico, label, v){
   const cls = v>=0.995 ? 'on' : v>0 ? 'half' : '';
   return `<i class="${cls}">${ico} ${label}${v>0 && v<0.995 ? ' '+Math.round(v*100)+'%' : ''}${v>=0.995?' ✓':''}</i>`;
 }
-function renderPath(subj, grade){
-  const ls = subjLessons(subj, grade);
-  if(!ls.length) return `<p class="soft-note">${t('noLessons')}</p>`;
-  let firstOpen = -1;
-  const rows = ls.map((l,i)=>{ const pr = lessonProgress(l.key); if(firstOpen<0 && pr.p<0.995) firstOpen = i; return {l, pr}; });
-  return `<ol class="tl">${rows.map(({l,pr},i)=>{
-    const done = pr.p>=0.995, cur = i===firstOpen;
-    const hasVid = !!videosForLesson(l.key);
-    return `<li class="tl-item ${done?'done':''} ${cur?'cur':''} ${pr.p>0?'started':''}" style="--p:${pr.p.toFixed(3)};--i:${Math.min(i,14)}">
+/* his real school book for this subject and class, if one is registered (js/pack_buch_*.js) */
+function bookFor(subj, grade){ return (typeof BOOKS!=='undefined' && BOOKS.find(b=>b.subject===subj && (grade===0 || b.grade===grade))) || null; }
+/* lessons in the order he meets them: book chapters first, then everything else */
+function orderedLessons(subj, grade){
+  const ls = subjLessons(subj, grade), book = bookFor(subj, grade);
+  if(!book) return ls;
+  const by = {}; ls.forEach(l=>{ by[l.key] = l; });
+  const out = [], used = {};
+  book.chapters.forEach(ch=>(ch.lessons||[]).forEach(k=>{ if(by[k] && !used[k]){ used[k] = true; out.push(by[k]); } }));
+  ls.forEach(l=>{ if(!used[l.key]) out.push(l); });
+  return out;
+}
+function tlRow(l, pr, i, cur, grade){
+  const done = pr.p>=0.995, hasVid = !!videosForLesson(l.key);
+  const cb = (typeof coachBest==='function') ? coachBest(l.key) : null;
+  return `<li class="tl-item ${done?'done':''} ${cur?'cur':''} ${pr.p>0?'started':''}" style="--p:${pr.p.toFixed(3)};--i:${Math.min(i,14)}">
       <span class="tl-node" aria-hidden="true">${done?'✓':i+1}</span>
       <button class="tl-card" onclick="openLesson('${l.key}')">
         <span class="tl-fill" aria-hidden="true"></span>
-        <span class="tl-top"><small>${t('lessonN')} ${i+1}${grade===0?' · '+t('gradeShort')+' '+l.grade:''}${hasVid?' · 🎬':''}</small><b class="tl-pct">${done?'★ 100%':Math.round(pr.p*100)+'%'}</b></span>
+        <span class="tl-top"><small>${t('lessonN')} ${i+1}${grade===0?' · '+t('gradeShort')+' '+l.grade:''}${hasVid?' · 🎬':''}${cb!==null?' · '+'★'.repeat(coachStars(cb)):''}</small><b class="tl-pct">${done?'★ 100%':Math.round(pr.p*100)+'%'}</b></span>
         <span class="tl-title">${esc(lessonTitle(l.key))}</span>
         <span class="tl-steps">${stepChip('📖',t('st_read'),pr.read)}${stepChip('✏️',t('st_wb'),pr.wb)}${stepChip('🎯',t('st_test'),pr.test)}</span>
-      </button></li>`; }).join('')}</ol>`;
+      </button></li>`;
+}
+function renderPath(subj, grade){
+  const ls = orderedLessons(subj, grade);
+  if(!ls.length) return `<p class="soft-note">${t('noLessons')}</p>`;
+  let firstOpen = -1;
+  const rows = ls.map((l,i)=>{ const pr = lessonProgress(l.key); if(firstOpen<0 && pr.p<0.995) firstOpen = i; return {l, pr, i}; });
+  const book = bookFor(subj, grade);
+  if(!book) return `<ol class="tl">${rows.map(r=>tlRow(r.l, r.pr, r.i, r.i===firstOpen, grade)).join('')}</ol>`;
+  const by = {}; rows.forEach(r=>{ by[r.l.key] = r; });
+  const used = {};
+  const group = (n, small, title, rs, ci)=>{
+    const made = rs.filter(r=>r.pr.p>=0.995).length, open = rs.some(r=>r.i===firstOpen) || LEARN.chap===subj+':'+ci;
+    return `<details class="chap ${made===rs.length?'full':''}" ${open?'open':''} ontoggle="if(this.open) LEARN.chap='${subj}:${ci}'">
+      <summary><span class="chap-n" aria-hidden="true">${n}</span><span class="chap-t"><small>${small}</small><b>${esc(title)}</b></span>
+        <span class="chap-c">${made}/${rs.length}</span></summary>
+      <ol class="tl">${rs.map(r=>tlRow(r.l, r.pr, r.i, r.i===firstOpen, grade)).join('')}</ol></details>`;
+  };
+  let html = `<div class="book-strip"><span class="book-mini" style="--c1:${book.color?book.color[0]:'#6d5cff'};--c2:${book.color?book.color[1]:'#19c3f0'}" aria-hidden="true"></span>
+    <span><small>${t('bk_fits')}</small><b>${esc(book.title)}</b><i>${esc(book.pub||'')}${book.ed?' · '+esc(book.ed):''}</i></span></div>`;
+  book.chapters.forEach((ch,ci)=>{
+    const rs = (ch.lessons||[]).map(k=>by[k]).filter(r=>r && !used[r.l.key]);
+    if(!rs.length) return;
+    rs.forEach(r=>{ used[r.l.key] = true; });
+    html += group(ch.n!==undefined ? ch.n : ci+1, t(book.unitWord==='unit'?'bk_unit':'bk_chapter')+' '+(ch.n!==undefined ? ch.n : ci+1), (ch.title && (ch.title[LANG]||ch.title.de)) || '', rs, ci);
+  });
+  const rest = rows.filter(r=>!used[r.l.key]);
+  if(rest.length) html += group('+', t('bk_more'), t('subj_'+subj), rest, 'x');
+  return html + `<p class="book-note">${t('bk_note')}</p>`;
+}
+/* the shelf on the worlds page: one tile per school book */
+function bookShelf(grade){
+  if(typeof BOOKS==='undefined') return '';
+  const bs = BOOKS.filter(b=>(grade===0 || b.grade===grade) && subjOn(b.subject) && gradeOn(b.grade) && subjLessons(b.subject, b.grade).length);
+  if(!bs.length) return '';
+  return `<section class="shelf"><h2>📚 ${t('bk_shelf')}</h2><p class="sec-sub">${t('bk_shelfSub')}</p><div class="shelf-row">${bs.map((b,i)=>{
+    const p = subjProgress(b.subject, b.grade);
+    return `<button class="bookcard" style="--c1:${b.color?b.color[0]:'#6d5cff'};--c2:${b.color?b.color[1]:'#19c3f0'};--i:${i}" onclick="LEARN.tab='lessons';enterSubject('${b.subject}')">
+      <span class="bk-spine" aria-hidden="true"></span>
+      <span class="bk-sub">${t('subj_'+b.subject)}</span>
+      <b class="bk-title">${esc(b.title)}</b>
+      <span class="bk-pub">${esc(b.pub||'')}</span>
+      <span class="bk-bar"><i style="transform:scaleX(${p.toFixed(3)})"></i></span>
+      <span class="bk-pct">${Math.round(p*100)}%</span></button>`; }).join('')}</div></section>`;
 }
 function renderTestCards(subj, grade){
   const tests = subjTests(subj, grade);

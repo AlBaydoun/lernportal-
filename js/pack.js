@@ -11,3 +11,8 @@ function addLessons(rows){
   });
 }
 function addTests(list){ list.forEach(x=>EXTRA_TESTS.push(x)); }
+/* step-by-step coach: lesson key -> array of steps (see tools/COACH_GUIDE.md) */
+const COACH = {};
+/* his real school books: chapters mapped to lesson keys (see tools/COACH_GUIDE.md) */
+const BOOKS = [];
+function addBook(b){ const i = BOOKS.findIndex(x=>x.id===b.id); if(i>=0) BOOKS[i] = b; else BOOKS.push(b); }

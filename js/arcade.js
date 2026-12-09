@@ -44,6 +44,13 @@ Object.assign(I18N, {
   g_hunt_s:{de:'Triff die Kometen, bevor sie weg sind',ru:'Попади в кометы, пока не улетели',en:'Hit the comets before they are gone'},
   g_blocks:{de:'Kristallturm',ru:'Хрустальная башня',en:'Crystal Tower'},
   g_blocks_s:{de:'Stapeln, drehen, Reihen sprengen',ru:'Складывай, крути, взрывай ряды',en:'Stack, turn, blast the rows'},
+  g_slice:{de:'Smoothie-Sturm',ru:'Смузи-шторм',en:'Smoothie Storm'},
+  g_slice_s:{de:'Obst wegwischen, Mixer füllen – Finger weg vom Kaktus!',ru:'Режь фрукты взмахом, наполняй блендер – не трогай кактус!',en:'Swipe the fruit, fill the blender – keep off the cactus!'},
+  arc_combo:{de:'Combo ×{n}!',ru:'Комбо ×{n}!',en:'Combo ×{n}!'},
+  arc_smoothie:{de:'Smoothie fertig!',ru:'Смузи готов!',en:'Smoothie ready!'},
+  arc_ouch:{de:'Autsch, Kaktus!',ru:'Ай, кактус!',en:'Ouch, cactus!'},
+  arc_sliceHint:{de:'Wisch mit dem Finger durchs Obst!',ru:'Проведи пальцем по фруктам!',en:'Swipe your finger through the fruit!'},
+  arc_sliceHint2:{de:'Füll den Mixer nach Rezept – 🌵 nicht treffen',ru:'Наполни блендер по рецепту – 🌵 не трогай',en:'Fill the blender by the recipe – don’t hit 🌵'},
 });
 
 const FAMILY = ['Mila','Ali','Marina'];
@@ -94,8 +101,8 @@ function arcadeState(){
 function fmtClock(s){ s = Math.max(0, Math.ceil(s)); return Math.floor(s/60)+':'+String(s%60).padStart(2,'0'); }
 
 /* ---------- hub ---------- */
-const GAME_ORDER = ['bricks','race','sky','hunt','blocks'];
-const GAME_ART = {bricks:['🧱','#ff4d8d','#6d5cff'], race:['🏎️','#ff8a3d','#e11d48'], sky:['✈️','#19c3f0','#4338ca'], hunt:['☄️','#1e2a78','#7c3aed'], blocks:['💎','#0d9488','#2fd19a']};
+const GAME_ORDER = ['slice','bricks','race','sky','hunt','blocks'];
+const GAME_ART = {slice:['🍉','#ff6b6b','#ff9f1c'], bricks:['🧱','#ff4d8d','#6d5cff'], race:['🏎️','#ff8a3d','#e11d48'], sky:['✈️','#19c3f0','#4338ca'], hunt:['☄️','#1e2a78','#7c3aed'], blocks:['💎','#0d9488','#2fd19a']};
 function renderArcade(){
   const st = arcadeState(), best = arcadeData().best;
   let status;
@@ -215,8 +222,17 @@ function arcadeStart(id){
   };
   addEventListener('keydown', A.onKey); addEventListener('keyup', A.onKey);
   const pos = e=>{ const r = cv.getBoundingClientRect(); A.px = (e.clientX-r.left)/r.width*W; A.py = (e.clientY-r.top)/r.height*H; A.ptr = true; };
-  cv.addEventListener('pointermove', pos);
-  cv.addEventListener('pointerdown', e=>{ pos(e); if(!A.over && G.tap) G.tap(A, A.px, A.py); });
+  cv.addEventListener('pointermove', e=>{
+    if(!G.move){ pos(e); return; }
+    const list = e.getCoalescedEvents ? e.getCoalescedEvents() : [];   // every finger sample, so fast swipes stay one line
+    for(const ev of (list.length ? list : [e])){ if(!A) return; pos(ev); if(!A.over) G.move(A, A.px, A.py); }
+  });
+  cv.addEventListener('pointerdown', e=>{
+    pos(e); A.down = true;
+    if(G.move){ try{ cv.setPointerCapture(e.pointerId); }catch(_){} if(!A.over && G.down) G.down(A, A.px, A.py); }
+    if(!A.over && G.tap) G.tap(A, A.px, A.py);
+  });
+  ['pointerup','pointercancel'].forEach(ev=>cv.addEventListener(ev, ()=>{ if(!A) return; A.down = false; if(!A.over && G.up) G.up(A); }));
   el.querySelectorAll('.arc-pad button').forEach(b=>{
     const k = b.dataset.k;
     b.addEventListener('pointerdown', e=>{ e.preventDefault(); A.ptr = false; if(!A.keys[k] && !A.over && G.key) G.key(A, k); A.keys[k] = true; b.classList.add('on'); });
@@ -564,5 +580,185 @@ GAMES.blocks = {
   }
 };
 
-Object.assign(window, {arcadeCfg, arcadeData, arcadeDay, arcadeState, renderArcade, arcadeMount, arcadeStart, arcadeStop, arcadeQuit, fmtClock, CREW_NAMES:['Timur'].concat(CREW)});
+/* ============ 6 · Smoothie-Sturm: swipe the fruit, fill the blender by the recipe, keep off the cactus ============
+   Original design for the swipe-to-slice genre: a sunset juice bar, a recipe in the corner and a blender
+   that fills layer by layer with the juice of the fruit you cut. Made for fingers on a phone or tablet. */
+const FRUITS = [
+  {e:'🍉', c:'#ff4d6d', r:36}, {e:'🍊', c:'#ff9f1c', r:28}, {e:'🍎', c:'#e63946', r:27}, {e:'🍋', c:'#ffd60a', r:26},
+  {e:'🍓', c:'#ff2e63', r:25}, {e:'🍍', c:'#ffc300', r:32}, {e:'🥝', c:'#8ac926', r:26}, {e:'🍑', c:'#ffad7a', r:27},
+  {e:'🍌', c:'#ffe066', r:29}, {e:'🍇', c:'#9d4edd', r:28}, {e:'🥭', c:'#ffb703', r:28}];
+const CACTUS = {e:'🌵', c:'#2d6a4f', r:30};
+const GRAV = 720, MX = W-64, JT = H-156, JB = H-50, JTW = 74, JBW = 56;
+const SPR = {};
+function sprite(e, r){                                  // each emoji is drawn once into its own small canvas
+  const key = e+r; if(SPR[key]) return SPR[key];
+  const dpr = Math.min(2, devicePixelRatio||1), s = Math.ceil(r*2.4), cv = document.createElement('canvas');
+  cv.width = cv.height = Math.ceil(s*dpr); const x = cv.getContext('2d'); x.scale(dpr,dpr);
+  x.font = `${Math.round(r*1.8)}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`;
+  x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(e, s/2, s/2+r*.08);
+  return SPR[key] = {cv, s};
+}
+function segDist(px, py, ax, ay, bx, by){
+  const dx = bx-ax, dy = by-ay, l = dx*dx+dy*dy, k = l ? clamp(((px-ax)*dx+(py-ay)*dy)/l, 0, 1) : 0;
+  return Math.hypot(px-(ax+dx*k), py-(ay+dy*k));
+}
+function mixHex(list){
+  if(!list.length) return '#ffffff';
+  const v = [0,0,0]; list.forEach(h=>{ for(let i=0;i<3;i++) v[i] += parseInt(h.substr(1+i*2,2),16); });
+  return '#'+v.map(x=>Math.round(x/list.length).toString(16).padStart(2,'0')).join('');
+}
+function newRecipe(s){
+  const lv = Math.min(3, 1+Math.floor(s.made/2));
+  s.recipe = FRUITS.map((_,i)=>i).sort(()=>Math.random()-.5).slice(0,3).map(i=>({i, need:rndi(1, 1+lv), got:0}));
+  s.layers = [];
+}
+function jarPath(c, dx){
+  c.beginPath(); c.moveTo(MX-JTW/2+dx, JT); c.lineTo(MX+JTW/2+dx, JT); c.lineTo(MX+JBW/2+dx, JB); c.lineTo(MX-JBW/2+dx, JB); c.closePath();
+}
+GAMES.slice = {
+  pad:[],
+  init(a){
+    a.s = {fr:[], halves:[], blobs:[], trail:[], lp:null, lives:3, waveT:1, made:0, blend:0, stroke:{n:0, last:0}, hint:4.5,
+           stars:[...Array(40)].map(()=>[rnd(0,W), rnd(0,300), rnd(.6,1.6)])};
+    newRecipe(a.s);
+  },
+  down(a,x,y){ const s = a.s; this.combo(a); s.lp = {x,y}; s.trail = [{x,y,t:a.time}]; },
+  move(a,x,y){
+    const s = a.s; if(!a.down) return;
+    const p = s.lp; s.lp = {x,y}; s.trail.push({x,y,t:a.time});
+    if(!p || Math.hypot(x-p.x, y-p.y)<2) return;
+    const ang = Math.atan2(y-p.y, x-p.x);
+    for(const f of s.fr) if(!f.cut && f.delay<=0 && segDist(f.x,f.y,p.x,p.y,x,y) < f.r*.92) this.cut(a, f, ang);
+  },
+  up(a){ a.s.lp = null; this.combo(a); },
+  cut(a, f, ang){
+    const s = a.s; f.cut = true;
+    const nx = -Math.sin(ang), ny = Math.cos(ang);
+    for(const side of [1,-1]) s.halves.push({spr:f.spr, x:f.x, y:f.y, vx:f.vx*.5+nx*side*rnd(70,130), vy:Math.min(f.vy,0)*.3+ny*side*rnd(60,110)-80,
+      rot:0, vr:side*rnd(2,5), base:f.rot, cut:ang, side});
+    burst(f.x, f.y, f.c, 14);
+    if(f.k==='cactus'){
+      s.lives--; a.shake = .35; sfx('boom'); toast(t('arc_ouch')+' ❤️ −1', '#ff4d8d');
+      if(s.lives<=0) endGame(false);
+      return;
+    }
+    sfx('slice');
+    if(f.k==='gold'){ a.score += 30; toast(t('arc_hello')+' '+f.n+'! +30', '#ffc93c'); sfx('coin'); } else a.score += 10;
+    s.stroke.n++; s.stroke.last = a.time;
+    const q = !s.blend && s.recipe.find(r=>r.i===f.i && r.got<r.need);
+    if(q){ q.got++; s.blobs.push({x0:f.x, y0:f.y, x:f.x, y:f.y, t:0, c:f.c}); }
+  },
+  combo(a){
+    const s = a.s, n = s.stroke.n;
+    if(n>=3){ const b = n*10; a.score += b; toast(t('arc_combo').replace('{n}', n)+' +'+b, '#19c3f0'); sfx('coin'); }
+    s.stroke = {n:0, last:0};
+  },
+  launch(a, lvl){
+    const s = a.s, n = a.time<9 ? 1 : Math.min(6, rndi(1, 2+Math.floor(lvl/2)));   // single fruits while he learns the swipe
+    let cactus = 0;
+    for(let i=0;i<n;i++){
+      const roll = Math.random(); let k = 'fruit';
+      if(a.time>6 && roll<Math.min(.22, .06+lvl*.025) && cactus<(lvl>3?2:1)){ k = 'cactus'; cactus++; }
+      else if(roll>.955) k = 'gold';
+      let fi = rndi(0, FRUITS.length-1);
+      const open = s.recipe.filter(r=>r.got<r.need);
+      if(open.length && Math.random()<.45) fi = one(open).i;          // the recipe fruit shows up often enough
+      const F = k==='cactus' ? CACTUS : FRUITS[fi];
+      const x = rnd(70, W-70), apex = rnd(100, 290), vy = -Math.sqrt(2*GRAV*(H+30-apex)), air = -2*vy/GRAV;
+      s.fr.push({k, i:k==='cactus'?-1:fi, c:F.c, r:F.r, spr:sprite(F.e, F.r), x, y:H+30, vx:(rnd(90, W-90)-x)/air, vy,
+        rot:rnd(0,6.28), vr:rnd(-3,3), delay:i*rnd(.1,.25), n:k==='gold'?one(CREW):null});
+    }
+  },
+  update(a, dt){
+    const s = a.s, lvl = 1+Math.floor(a.time/20);
+    s.hint -= dt;
+    s.waveT -= dt;
+    if(s.waveT<=0){ s.waveT = Math.max(.85, 2.1-lvl*.13)+rnd(0,.5); this.launch(a, lvl); }
+    for(const f of s.fr){
+      if(f.delay>0){ f.delay -= dt; continue; }
+      f.vy += GRAV*dt; f.x += f.vx*dt; f.y += f.vy*dt; f.rot += f.vr*dt;
+      if(f.vy>0 && f.y>H+f.r+24){
+        f.gone = true;
+        if(f.k==='fruit' && !f.cut){ s.lives--; toast(t('arc_missed')+' ❤️ −1', '#ff8a3d'); sfx('bad'); if(s.lives<=0){ endGame(false); return; } }
+      }
+    }
+    s.fr = s.fr.filter(f=>!f.cut && !f.gone);
+    for(const h of s.halves){ h.vy += GRAV*dt; h.x += h.vx*dt; h.y += h.vy*dt; h.rot += h.vr*dt; }
+    s.halves = s.halves.filter(h=>h.y<H+90);
+    for(const b of s.blobs){                             // juice flies into the blender
+      b.t = Math.min(1, b.t+dt/.5); const u = b.t, mx = (b.x0+MX)/2, my = Math.min(b.y0, JT)-130;
+      b.x = (1-u)*(1-u)*b.x0 + 2*(1-u)*u*mx + u*u*MX; b.y = (1-u)*(1-u)*b.y0 + 2*(1-u)*u*my + u*u*(JT+6);
+      if(u>=1){ b.done = true; s.layers.push(b.c); sfx('tick'); }
+    }
+    s.blobs = s.blobs.filter(b=>!b.done);
+    if(!s.blend && !s.blobs.length && s.recipe.every(r=>r.got>=r.need)){
+      s.blend = 1.4; s.made++; a.score += 60; sfx('level');
+      toast('🥤 '+t('arc_smoothie')+' +60', '#2fd19a');
+      if(s.lives<3){ s.lives++; toast('❤️ +1', '#ff4d8d'); }
+    }
+    if(s.blend>0){ s.blend -= dt; if(s.blend<=0){ s.blend = 0; newRecipe(s); } }
+    if(s.stroke.n && a.time-s.stroke.last>.35) this.combo(a);
+    s.trail = s.trail.filter(p=>a.time-p.t<.16);
+  },
+  draw(a, c){
+    const s = a.s;
+    bg(c, '#170b45', '#e0457b');
+    for(const st of s.stars){ c.globalAlpha = .3+.4*Math.abs(Math.sin(a.time*.8+st[0])); c.fillStyle = '#fff'; c.fillRect(st[0], st[1], st[2], st[2]); }
+    c.globalAlpha = 1;
+    // the sun is sliced too: bands cut out of its lower half
+    c.save(); c.beginPath(); c.rect(0, 0, W, 392);
+    for(let i=0;i<7;i++){ const y = 392+i*22+i*1.6, gap = 3+i*1.6; c.rect(0, y+gap, W, 22-gap); }
+    c.clip();
+    const sg = c.createLinearGradient(0, 230, 0, 560); sg.addColorStop(0, '#ffe066'); sg.addColorStop(.55, '#ff9f1c'); sg.addColorStop(1, '#ff4d6d');
+    c.fillStyle = sg; c.beginPath(); c.arc(W/2, 400, 150, 0, 6.2832); c.fill(); c.restore();
+    // juice-bar counter + blender
+    c.fillStyle = '#2b1660'; c.fillRect(0, H-34, W, 34); c.fillStyle = 'rgba(255,255,255,.14)'; c.fillRect(0, H-34, W, 3);
+    const dx = s.blend>0 ? Math.sin(a.time*60)*2 : 0;
+    c.save(); jarPath(c, dx); c.clip();
+    const need = s.recipe.reduce((n,r)=>n+r.need, 0), lh = (JB-JT-10)/Math.max(1, need);
+    if(s.blend>0){
+      const top = JB-s.layers.length*lh;
+      c.fillStyle = mixHex(s.layers); c.beginPath(); c.moveTo(MX-50, JB);
+      for(let x=-50;x<=50;x+=5) c.lineTo(MX+x, top+Math.sin(x*.18+a.time*18)*4);
+      c.lineTo(MX+50, JB); c.fill();
+    } else s.layers.forEach((col,i)=>{ c.fillStyle = col; c.fillRect(MX-50, JB-(i+1)*lh, 100, lh+.5); });
+    c.restore();
+    jarPath(c, dx); c.fillStyle = 'rgba(255,255,255,.1)'; c.fill(); c.lineWidth = 2.5; c.strokeStyle = 'rgba(255,255,255,.75)'; c.stroke();
+    c.fillStyle = 'rgba(255,255,255,.35)'; c.fillRect(MX-JTW/2+8+dx, JT+10, 5, 70);
+    c.fillStyle = '#ffc93c'; c.beginPath(); c.roundRect(MX-JTW/2-4+dx, JT-11, JTW+8, 12, 5); c.fill();
+    c.fillStyle = '#ff4d8d'; c.beginPath(); c.roundRect(MX-36, JB, 72, 32, 10); c.fill();
+    c.fillStyle = s.blend>0 ? '#2fd19a' : '#fff'; c.beginPath(); c.arc(MX, JB+16, 6, 0, 6.2832); c.fill();
+    // fruit
+    for(const f of s.fr){ if(f.delay>0) continue;
+      if(f.k==='gold'){ c.strokeStyle = `rgba(255,201,60,${.6+.4*Math.sin(a.time*10)})`; c.lineWidth = 4; c.beginPath(); c.arc(f.x, f.y, f.r+8, 0, 6.2832); c.stroke(); }
+      if(f.k==='cactus'){ c.fillStyle = 'rgba(255,40,80,.28)'; c.beginPath(); c.arc(f.x, f.y, f.r+10, 0, 6.2832); c.fill(); }
+      c.save(); c.translate(f.x, f.y); c.rotate(f.rot); c.drawImage(f.spr.cv, -f.spr.s/2, -f.spr.s/2, f.spr.s, f.spr.s); c.restore();
+      if(f.k==='gold'){ c.font = '800 12px Rubik, sans-serif'; const w = c.measureText(f.n).width+16;
+        c.fillStyle = '#ffc93c'; c.beginPath(); c.roundRect(f.x-w/2, f.y+f.r+10, w, 20, 10); c.fill(); label(c, f.n, f.x, f.y+f.r+20, 12, '#161a3a'); }
+    }
+    for(const h of s.halves){ const R = h.spr.s/2;
+      c.save(); c.translate(h.x, h.y); c.rotate(h.rot); c.rotate(h.cut);
+      c.beginPath(); c.rect(-R, h.side>0 ? 0 : -R, 2*R, R); c.clip(); c.rotate(-h.cut); c.rotate(h.base);
+      c.drawImage(h.spr.cv, -R, -R, 2*R, 2*R); c.restore(); }
+    for(const b of s.blobs){ c.fillStyle = b.c; c.beginPath(); c.arc(b.x, b.y, 7, 0, 6.2832); c.fill(); }
+    // blade trail
+    const tr = s.trail;
+    if(tr.length>1){ c.lineCap = 'round'; c.lineJoin = 'round';
+      for(let pass=0; pass<2; pass++) for(let i=1;i<tr.length;i++){ const k = i/tr.length;
+        c.strokeStyle = pass ? `rgba(255,255,255,${.5+.5*k})` : `rgba(120,230,255,${.35*k})`;
+        c.lineWidth = pass ? 1.5+k*4 : 4+k*14; c.beginPath(); c.moveTo(tr[i-1].x, tr[i-1].y); c.lineTo(tr[i].x, tr[i].y); c.stroke(); } }
+    // HUD: lives left, recipe right
+    hearts(c, s.lives, 14, 44);
+    const cw = 64; let cx = W-12-s.recipe.length*(cw+4)+4;
+    for(const r of s.recipe){ const done = r.got>=r.need || s.blend>0;
+      c.fillStyle = done ? 'rgba(47,209,154,.92)' : 'rgba(10,12,40,.6)'; c.beginPath(); c.roundRect(cx, 28, cw, 32, 16); c.fill();
+      const sp = sprite(FRUITS[r.i].e, 11); c.drawImage(sp.cv, cx+3, 44-sp.s/2, sp.s, sp.s);
+      label(c, done ? '✓' : r.got+'/'+r.need, cx+cw-19, 45, 14, done ? '#0b3a2a' : '#fff'); cx += cw+4; }
+    if(s.hint>0){ c.globalAlpha = clamp(s.hint, 0, 1);
+      c.fillStyle = 'rgba(10,12,40,.55)'; c.beginPath(); c.roundRect(40, 236, W-80, 74, 18); c.fill();
+      label(c, '👆 '+t('arc_sliceHint'), W/2, 261, 17, '#fff'); label(c, t('arc_sliceHint2'), W/2, 288, 13, '#ffe9a8'); c.globalAlpha = 1; }
+  }
+};
+
+Object.assign(window, {arcadeCfg, arcadeData, arcadeDay, arcadeState, renderArcade, arcadeMount, arcadeStart, arcadeStop, arcadeQuit, fmtClock, arcadeLive:()=>A, CREW_NAMES:['Timur'].concat(CREW)});
 })();

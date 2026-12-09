@@ -260,7 +260,7 @@ function adminArcade(){
   </div>
   <p class="hint">${t('aa_note')}</p>
   <h3 style="margin-top:18px">🏆 ${t('aa_records')}</h3>
-  <table class="res-table"><tbody>${['bricks','race','sky','hunt','blocks'].map(g=>`<tr><td>${t('g_'+g)}</td><td><b>${best[g]||0}</b> ${t('arc_points')}</td></tr>`).join('')}</tbody></table>
+  <table class="res-table"><tbody>${['slice','bricks','race','sky','hunt','blocks'].map(g=>`<tr><td>${t('g_'+g)}</td><td><b>${best[g]||0}</b> ${t('arc_points')}</td></tr>`).join('')}</tbody></table>
   <h3 style="margin-top:18px">⌨️ ${t('aa_typing')}</h3>
   <div class="stat-grid">
     ${statBox('⭐', done.length+' / 20', t('aa_stages'))}
@@ -280,4 +280,4 @@ function giftArcade(n){
 }
 
 /* Klassen & Fächer also carries the words-of-the-day switches */
-function adminContent(){ return adminContentBase() + (typeof adminVocabBlock==='function' ? adminVocabBlock() : ''); }
+function adminContent(){ return adminContentBase() + (typeof adminVocabBlock==='function' ? adminVocabBlock() : '') + (typeof adminCoachBlock==='function' ? adminCoachBlock() : ''); }

@@ -321,6 +321,7 @@ function rerender(){
   else if(VIEW.name==='admin') renderAdmin();
   else if(VIEW.name==='typing') openTyping();
   else if(VIEW.name==='vocab') openVocab();
+  else if(VIEW.name==='coach') paintCoach();
 }
 function goHome(){ VIEW={name:'home', grade:VIEW.grade, lgrade:VIEW.lgrade}; SES=null; renderHome(); }
 
@@ -479,10 +480,11 @@ function openLesson(key){
     <button class="back-link" onclick="goHome()">${t('backHome')}</button>
     <div class="lesson-view">
       ${lessonHeadHTML(key, inMission)}
+      ${typeof coachBanner==='function' ? coachBanner(key) : ''}
       <div class="lesson-theory">${nl(helpText(key))}</div>
       ${videoHTML(key)}
       <div class="lesson-actions">
-        ${wb.length ? `<button class="btn primary" onclick="startWorkbook('${key}')">📝 ${t('workbook')} (${wb.length})</button>`:''}
+        ${wb.length ? `<button class="btn ghost" onclick="startWorkbook('${key}')">📝 ${t('workbook')} (${wb.length})</button>`:''}
         ${(typeof TRACE!=='undefined' && TRACE[key]) ? `<button class="btn ghost" onclick="openTrace('${key}')">✍️ ${t('tr_btn')}</button>`:''}
       </div>
       ${tests.length ? `<h3 class="lesson-sub">${t('relatedTests')}</h3>
@@ -846,7 +848,7 @@ function normNum(v){
   const n = parseFloat(v);
   return isNaN(n)?null:n;
 }
-function normTxt(v){ return String(v).trim().toLowerCase().replace(/\s+/g,' ').replace(/[.!]$/,''); }
+function normTxt(v){ return String(v).trim().toLowerCase().replace(/[’‘`´]/g,"'").replace(/\s+/g,' ').replace(/[.!]$/,''); }   // phone keyboards type a curly apostrophe
 function gradeQ(q, given){
   let pts=0, max=q.pts||1, givenDisp='—', correctDisp='';
   if(q.t==='num'){

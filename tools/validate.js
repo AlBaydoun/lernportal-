@@ -10,7 +10,9 @@ const ctx = vm.createContext({console, Math, JSON, Date, Object, Array, String, 
 let loadErr = 0;
 for(const f of base.concat(packs)){
   try{ vm.runInContext(fs.readFileSync(path.join(root, f+'.js'), 'utf8'), ctx, {filename:f+'.js'}); }
-  catch(e){ loadErr++; console.log('LOAD ERROR', f+'.js:', e.message, (e.stack||'').split('\n').slice(0,3).join(' | ')); }
+  catch(e){
+    if(only && f!==only && packs.includes(f)){ console.log('note: skipped, does not load yet:', f+'.js'); continue; }   // a sibling pack still being written
+    loadErr++; console.log('LOAD ERROR', f+'.js:', e.message, (e.stack||'').split('\n').slice(0,3).join(' | ')); }
 }
 if(loadErr){ console.log('FAILED: files do not load'); process.exit(1); }
 const G = vm.runInContext(`({HELP, LESSONS, VIDEOS, VIDEO_ALIAS, EXTRA_TESTS,
