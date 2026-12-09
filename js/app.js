@@ -322,6 +322,7 @@ function rerender(){
   else if(VIEW.name==='typing') openTyping();
   else if(VIEW.name==='vocab') openVocab();
   else if(VIEW.name==='coach') paintCoach();
+  else if(VIEW.name==='wordgames') (typeof wgState==='function' && wgState()) ? wgPaint() : openWordGames();
 }
 function goHome(){ VIEW={name:'home', grade:VIEW.grade, lgrade:VIEW.lgrade}; SES=null; renderHome(); }
 

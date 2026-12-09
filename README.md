@@ -141,6 +141,28 @@ Every time he logs in, a set of word cards pops up: **7 new words a day** (5–1
 - **Admin → 🧩 Klassen & Fächer → Wörter des Tages:** switch it on/off, switch the login pop-up on/off, set the words per day.
 - More words: add entries to `js/vocab_data*.js` and check them with `node tools/validate_vocab.js`.
 
+## 🧩 Wortspiele – ten word games in five languages
+
+Word puzzles and vocabulary games in **German, Russian, English, Arabic and Ukrainian**. He picks the language he practises and the language of the help (the clue is a picture plus the word in the help language). They open from **Lernen** (🧩 world), from the **Wortschatz** page and from the **Spielhalle**. They are **always open and cost no play time**, because they are learning: each round gives XP (at most 120 XP a day from word games).
+
+| Game | What he does |
+|---|---|
+| 🎈 Ballon-Rätsel | Guess the word letter by letter before all 7 balloons pop (the classic "guess the letters" game, in a child-friendly form) |
+| 🔀 Buchstabensalat | Put jumbled letters in the right order |
+| 🧩 Lückenwort | Pick the missing letter – the choices are look-alike letters (е/ё/э, ي/ى/ئ, і/ї/и …) |
+| 🃏 Wort-Memory | Find the pairs of word and picture |
+| 👍 Wisch-Check | 60 seconds: swipe right if the word matches the picture, left if not |
+| 🔎 Wortgitter | Word search – drag across the hidden words (Arabic reads right to left) |
+| ✏️ Kreuzworträtsel | A new crossword every round, pictures as clues, on-screen keyboard for every alphabet |
+| 🫧 Blasen-Jagd | Pop the bubble with the right word before it floats away |
+| 🎧 Hör-Diktat | Hear the word and spell it (needs a voice for that language on the device) |
+| 🐍 Buchstaben-Schlange | Steer the snake (swipe or arrows) and eat the letters in the right order |
+
+- **Words:** a picture word bank of **240 words in 14 topics** (animals, food, fruit & veg, school, home, clothes, body, toys, nature, weather, town, sport, jobs, colours), each with one emoji and the word in all five languages – or **his own words of the day** (German/Russian/English/Arabic).
+- After each round he sees every word again with 🔊, and the words he got wrong are listed first.
+- **Admin → 🕹️ Spielhalle** shows rounds played, best scores and today's word-game XP.
+- More words: add entries to `js/wordbank_data*.js` (format in `tools/WORDS_GUIDE.md`) and check them with `node tools/validate_words.js`.
+
 ## 🇱🇧 🇺🇦 🇷🇺 Family languages
 
 - **Arabisch** (Lebanese flag) starts from zero: how the script works, all 28 letters in seven groups, vowel marks, the four letter shapes, then greetings, numbers, family and first words. Standard Arabic for reading and writing, with the Lebanese everyday form shown where it differs. Every Arabic word comes with its Latin reading aid.

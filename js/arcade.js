@@ -128,6 +128,9 @@ function renderArcade(){
       ${typeof openTyping==='function' ? `<button class="cab cab-type" style="--a:#111634;--b:#3b2fb3;--i:5" onclick="openTyping()">
         <span class="cab-ico" aria-hidden="true">⌨️</span><b>${t('typingWorld')}</b><small>${t('arc_typing')}</small>
         <span class="cab-foot"><em>⚡ ${typingBestWpm()} WPM</em><i>▶ ${t('arc_play')}</i></span></button>` : ''}
+      ${typeof openWordGames==='function' && WORDBANK.length ? `<button class="cab cab-wg" style="--a:#7c2d92;--b:#f59e0b;--i:6" onclick="openWordGames()">
+        <span class="cab-ico" aria-hidden="true">🧩</span><b>${t('wg_title')}</b><small>${t('wg_arcSub')}</small>
+        <span class="cab-foot"><em>🔓 ${t('wg_always')}</em><i>▶ ${t('arc_play')}</i></span></button>` : ''}
     </section></div>`;
 }
 

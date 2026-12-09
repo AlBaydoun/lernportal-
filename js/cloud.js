@@ -108,6 +108,11 @@ function mergeProgress(a, b){
   });
   const av = a.vocab||{}, bv = b.vocab||{};
   out.vocab = {next:Math.max(av.next||0, bv.next||0), days:Object.assign({}, bv.days||{}, av.days||{}), known:maxMap(av.known, bv.known), quiz:maxMap(av.quiz, bv.quiz)};
+  const aw = a.wg||{}, bw = b.wg||{};
+  if(a.wg || b.wg){
+    out.wg = {lang:aw.lang||bw.lang, help:aw.help||bw.help, src:aw.src||bw.src, topic:(aw.topic!==undefined ? aw.topic : bw.topic)||'',
+      best:maxMap(aw.best, bw.best), plays:maxMap(aw.plays, bw.plays), xp:maxMap(aw.xp, bw.xp)};
+  }
   const ac = a.coach||{}, bc = b.coach||{};
   out.coach = {};
   new Set([...Object.keys(ac), ...Object.keys(bc)]).forEach(k=>{

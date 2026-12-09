@@ -108,6 +108,7 @@ const SUBJ_SCENE = {
     <path class="an k-s s2" d="M27 72C39 34 81 34 93 72" fill="none" stroke="#ffc93c" stroke-width="7" stroke-linecap="round" stroke-dasharray="112"/>
     <path class="an k-s s3" d="M40 74C47 50 73 50 80 74" fill="none" stroke="#19c3f0" stroke-width="7" stroke-linecap="round" stroke-dasharray="74"/>
     <g class="an k-br"><path d="M88 10l14 14-18 22-10-10z" fill="#fff"/><path d="M74 36l10 10-9 5-6-6z" fill="#161a3a"/></g></svg>`,
+  wordgames:`<div class="wg-mini">${[['W',0,0],['O',1,0],['R',2,0],['T',3,0],['Я',1,1],['K',3,1],['ب',1,2],['A',3,2],['Ї',0,2]].map(([c,x,y],i)=>`<i class="an" style="--x:${x};--y:${y};--i:${i}">${c}</i>`).join('')}</div>`,
   typing:`<div class="kbd-mini">${'QWERTZ'.split('').map((c,i)=>`<i class="an" style="--i:${i}">${c}</i>`).join('')}<b class="an"></b></div>`,
 };
 function subjScene(s){ return `<div class="sc sc-${s}" aria-hidden="true">${SUBJ_SCENE[s] || `<span class="sc-emo an">${SUBJECT_ICON[s]||'✨'}</span>`}</div>`; }
@@ -220,6 +221,10 @@ function renderWorlds(){
     html += `<button class="portal portal-vocab" style="--a:#134e4a;--b:#14b8a6;--i:${subs.length}" onclick="openVocab()" aria-label="${t('vo_title')}">
       ${subjScene('vocab')}<span class="portal-foot"><b>🗣️ ${t('vo_title')}</b><small>${t('vo_todaySub')}</small>
       <span class="portal-bar"><i style="transform:scaleX(${vocabProgress().toFixed(3)})"></i></span></span></button>`;
+  }
+  if(typeof openWordGames==='function' && WORDBANK.length){
+    html += `<button class="portal portal-wg" style="--a:#7c2d92;--b:#f59e0b;--i:${subs.length}" onclick="openWordGames()" aria-label="${t('wg_title')}">
+      ${subjScene('wordgames')}<span class="portal-foot"><b>🧩 ${t('wg_title')}</b><small>${t('wg_worldSub')}</small></span></button>`;
   }
   if(typeof openTyping==='function'){
     html += `<button class="portal portal-type" style="--a:#111634;--b:#3b2fb3;--i:${subs.length}" onclick="openTyping()" aria-label="${t('typingWorld')}">

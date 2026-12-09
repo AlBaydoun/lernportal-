@@ -229,6 +229,9 @@ Object.assign(I18N, {
   aa_bonusMin:{de:'Bonus-Minuten',ru:'Бонусные минуты',en:'Bonus minutes'},
   aa_records:{de:'Rekorde',ru:'Рекорды',en:'Records'},
   aa_typing:{de:'Tipp-Trainer',ru:'Тренажёр печати',en:'Typing trainer'},
+  aa_wgRounds:{de:'Runden gespielt',ru:'сыграно раундов',en:'rounds played'},
+  aa_wgXp:{de:'XP heute aus Wortspielen',ru:'XP сегодня из игр со словами',en:'XP today from word games'},
+  aa_wgNote:{de:'Die Wortspiele sind immer offen und kosten keine Spielzeit – sie zählen als Lernen. Pro Tag bringen sie höchstens 120 XP.',ru:'Игры со словами открыты всегда и не тратят игровое время – это учёба. В день они дают не больше 120 XP.',en:'The word games are always open and cost no play time – they count as learning. They give at most 120 XP a day.'},
   aa_stages:{de:'Stufen geschafft',ru:'ступеней пройдено',en:'stages passed'},
   aa_wpm:{de:'Wörter/Min (Bestwert)',ru:'слов/мин (рекорд)',en:'words/min (best)'},
   aa_rain:{de:'Wortregen-Rekord',ru:'рекорд «Дождя слов»',en:'word rain record'},
@@ -266,7 +269,12 @@ function adminArcade(){
     ${statBox('⭐', done.length+' / 20', t('aa_stages'))}
     ${statBox('⚡', Math.max(0, ...done.map(x=>x.wpm||0)), t('aa_wpm'))}
     ${statBox('🌧️', ty.rain||0, t('aa_rain'))}
-  </div>`;
+  </div>
+  ${typeof WGAMES!=='undefined' ? (()=>{ const w = S.wg||{}, pl = w.plays||{}, be = w.best||{}, tot = Object.values(pl).reduce((a,b)=>a+b, 0), xpToday = (w.xp||{})[todayKey()]||0;
+    return `<h3 style="margin-top:18px">🧩 ${t('wg_title')}</h3>
+    <div class="stat-grid">${statBox('🎮', tot, t('aa_wgRounds'))}${statBox('⚡', xpToday+' / 120', t('aa_wgXp'))}</div>
+    <table class="res-table"><tbody>${Object.keys(WGAMES).map(g=>`<tr><td>${t('g_'+g)}</td><td>${pl[g]||0} ×</td><td><b>${be[g]||0}</b> ${t('arc_points')}</td></tr>`).join('')}</tbody></table>
+    <p class="hint">${t('aa_wgNote')}</p>`; })() : ''}`;
 }
 function setArcadeRule(k, v){
   const c = arcadeCfg();

@@ -293,6 +293,8 @@ function openVocab(){
     <div class="vm-grid">${today.map((w,i)=>miniCard(w, `openVocabRound(vocabToday(),${i},{today:true})`)).join('')}</div>
     <div class="vo-actions"><button class="btn go" onclick="vocabQuizStart(vocabToday())">🎯 ${t('vo_quiz')}</button>
       ${seen.length>=10 ? `<button class="btn ghost" onclick="vocabBigQuiz()">🏆 ${t('vo_bigQuiz')} <small>· ${t('vo_bigQuizSub')}</small></button>` : ''}</div>` : `<p class="soft-note">${t('vo_empty')}</p>`}
+    ${typeof openWordGames==='function' && WORDBANK.length ? `<button class="resume" style="--a:#7c2d92;--b:#f59e0b;--p:1;margin-top:14px" onclick="openWordGames()"><span class="resume-fill"></span><span class="resume-ico">🧩</span>
+      <span class="resume-txt"><small>${t('wg_worldSub')}</small><b>${t('wg_title')}</b></span><span class="resume-go">▶</span></button>` : ''}
     <h2 class="sec-title" style="margin-top:22px">📖 ${t('vo_dict')}</h2><p class="sec-sub">${t('vo_dictSub')}</p>
     <input class="vo-search" id="voSearch" type="search" placeholder="${t('vo_search')}" value="${esc(VO_FILTER)}" oninput="vocabFilter(this.value)">
     <div id="voDict">${dictHTML(byDay)}</div></div>`;
