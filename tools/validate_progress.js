@@ -81,6 +81,15 @@ const dev1 = JSON.parse(JSON.stringify(vm.runInContext('S',ctx))), dev2 = JSON.p
 dev1.payouts[0].void = true;
 const mm = merge(dev2, dev1);
 if(!mm.payouts[0].void) fail('undoing a payout on one device is lost when syncing');
+/* passwords: a fresh device (starting password) must not win over a changed one, and vice versa */
+{
+  const D = vm.runInContext('DEFAULT_ADMIN_HASH',ctx), mr = vm.runInContext('mergeRoot',ctx);
+  const fresh = {adminPw:D, users:{}}, changed = {adminPw:'h-changed', users:{}};
+  if(mr(fresh, changed).adminPw!=='h-changed') fail('fresh device keeps the starting admin password instead of the changed one');
+  if(mr(changed, fresh).adminPw!=='h-changed') fail('a fresh device overwrites the changed admin password');
+  const newer = {adminPw:'h-new', adminPwAt:5, users:{}};
+  if(mr(changed, newer).adminPw!=='h-new') fail('a newer admin password change does not reach the other device');
+}
 console.log(`progress fields checked: ${Object.keys(DATA).length} · version ${ver} · snapshots: ${snaps.map(b=>b.r).join(', ')}`);
 console.log(errs ? `${errs} errors` : 'OK – progress survives the update and every sync');
 process.exit(errs?1:0);

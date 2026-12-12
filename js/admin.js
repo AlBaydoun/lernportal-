@@ -18,7 +18,7 @@ function tryLogin(){
   const secret = (typeof CLOUD_CONFIG!=='undefined' && CLOUD_CONFIG && CLOUD_CONFIG.secret) || '';
   if(secret && v === 'reset:'+secret){
     backupNow('before-admin-reset');
-    ROOT.adminPw = DEFAULT_ADMIN_HASH; save();
+    ROOT.adminPw = DEFAULT_ADMIN_HASH; ROOT.adminPwAt = Date.now(); save();
     $('#pwErr').style.color='var(--green)';
     $('#pwErr').textContent = t('adminReset');
     $('#pwInp').value='';
@@ -177,13 +177,13 @@ function addUser(){
   if(name.length<2 || pw.length<4){ $('#nuMsg').textContent='⚠️'; $('#nuMsg').style.color='var(--red)'; return; }
   let id = name.toLowerCase().replace(/[^a-z0-9]/g,'') || ('u'+Date.now());
   while(ROOT.users[id]) id += '1';
-  ROOT.users[id] = { name, pw:pwHash(pw), created:new Date().toISOString().slice(0,10), data:blankProgress() };
+  ROOT.users[id] = { name, pw:pwHash(pw), pwAt:Date.now(), created:new Date().toISOString().slice(0,10), data:blankProgress() };
   save(); renderAdmin();
 }
 function resetUserPw(id){
   const pw = prompt(t('newPw')+':');
   if(!pw || pw.trim().length<4) return;
-  ROOT.users[id].pw = pwHash(pw.trim()); save();
+  ROOT.users[id].pw = pwHash(pw.trim()); ROOT.users[id].pwAt = Date.now(); save();
   showModal(`<button class="close-x" onclick="closeModal()">✕</button><h3>✅ ${t('saved')}</h3>
     <p style="font-weight:700">${esc(ROOT.users[id].name)}: ${t('password')} → <b>${esc(pw.trim())}</b></p>`);
 }
@@ -562,7 +562,7 @@ function restoreRescue(){
 function changePw(){
   const v = $('#newPw').value.trim();
   if(v.length<3) return;
-  ROOT.adminPw = pwHash(v); save();
+  ROOT.adminPw = pwHash(v); ROOT.adminPwAt = Date.now(); save();
   $('#pwSaved').textContent = t('saved');
 }
 function exportData(){

@@ -153,15 +153,28 @@ function mergeUnknown(x, y){
   }
   return JSON.parse(JSON.stringify(y));
 }
+function pwRank(pw, at, starting){
+  if(!pw) return -1;
+  if(at) return at;                       // changed at a known time
+  return (starting && pw===starting) ? 0 : 1;   // changed before dates were recorded
+}
 function mergeRoot(local, remote){
   if(!remote || !remote.users) return local;
   const out = JSON.parse(JSON.stringify(local));
   Object.entries(remote.users).forEach(([id,ru])=>{
-    if(!out.users[id]) out.users[id] = {name:ru.name, pw:ru.pw, created:ru.created, data:blankProgress()};
+    if(!out.users[id]) out.users[id] = {name:ru.name, pw:ru.pw, pwAt:ru.pwAt, created:ru.created, data:blankProgress()};
     out.users[id].data = mergeProgress(out.users[id].data, ru.data);
-    if(!out.users[id].pw && ru.pw) out.users[id].pw = ru.pw;
+    /* passwords: the most recently changed one wins on every device; without a date,
+       a changed password beats the built-in starting password */
+    const lu = out.users[id];
+    if(ru.pw && pwRank(ru.pw, ru.pwAt, typeof TIMUR_HASH!=='undefined' && id==='timur' ? TIMUR_HASH : null)
+              > pwRank(lu.pw, lu.pwAt, typeof TIMUR_HASH!=='undefined' && id==='timur' ? TIMUR_HASH : null)){
+      lu.pw = ru.pw; if(ru.pwAt) lu.pwAt = ru.pwAt;
+    }
   });
-  if(remote.adminPw && !local.adminPw) out.adminPw = remote.adminPw;
+  if(remote.adminPw && pwRank(remote.adminPw, remote.adminPwAt, DEFAULT_ADMIN_HASH) > pwRank(local.adminPw, local.adminPwAt, DEFAULT_ADMIN_HASH)){
+    out.adminPw = remote.adminPw; if(remote.adminPwAt) out.adminPwAt = remote.adminPwAt;
+  }
   /* admin settings (switched-off grades, reward rules): the newer edit wins */
   const ls = local.settings, rs = remote.settings;
   if(rs && (!ls || (rs.updatedAt||0) > (ls.updatedAt||0))) out.settings = JSON.parse(JSON.stringify(rs));
