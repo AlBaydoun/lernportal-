@@ -260,7 +260,9 @@ function updateCloudBadge(){
   if(!el) return;
   if(!cloudOn()){ el.style.display='none'; return; }
   el.style.display='';
-  el.textContent = CLOUD_STATE==='sync' ? '☁️…' : CLOUD_STATE==='ok' ? '☁️✓' : CLOUD_STATE==='err' ? '☁️!' : '☁️';
+  el.className = 'cloud-badge ' + (CLOUD_STATE||'');
+  el.textContent = CLOUD_STATE==='sync' ? '☁️ …' : CLOUD_STATE==='ok' ? '☁️ ✓ '+t('syncOk') : CLOUD_STATE==='err' ? '☁️ ! '+t('syncErr') : '☁️';
+  el.onclick = ()=>cloudSync('manual');
   el.title = CLOUD_STATE==='err' ? CLOUD_MSG : (CLOUD_MSG ? t('lastSync')+': '+CLOUD_MSG : '');
 }
 /* background: sync when something changed, and when the tab becomes visible again */

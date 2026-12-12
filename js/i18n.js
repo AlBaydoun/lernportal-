@@ -203,6 +203,8 @@ const I18N = {
   snapUpdate:{de:'vor Update',ru:'перед обновлением',en:'before update'},
   animVideos:{de:'Animiert & in 3D erklärt',ru:'Анимация и 3D',en:'Animated & in 3D',uk:'Анімація та 3D',ar:'رسوم متحركة وثلاثي الأبعاد'},
   animSub:{de:'Trickfilm, Animation und 3D – so siehst du, wie es wirklich funktioniert.',ru:'Мультфильмы, анимация и 3D – видно, как всё устроено на самом деле.',en:'Cartoons, animation and 3D – see how it really works.'},
+  syncOk:{de:'Synchronisiert',ru:'Синхронизировано',en:'Synced'},
+  syncErr:{de:'Nicht synchronisiert',ru:'Нет синхронизации',en:'Not synced'},
   vidRetry:{de:'Video neu laden',ru:'Загрузить заново',en:'Reload video'},
   vidNew:{de:'NEU',ru:'НОВОЕ',en:'NEW'},
   vidSeen:{de:'schon angesehen',ru:'уже смотрел',en:'already watched'},

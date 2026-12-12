@@ -268,7 +268,11 @@ select.sel-test{font-size:1rem;font-weight:700;padding:10px;border-radius:12px;b
 .ri-meta{font-size:.78rem;opacity:.8;font-weight:700;white-space:nowrap}
 
 /* ============ cloud ============ */
-.cloud-badge{font-size:1.1rem;cursor:default;user-select:none}
+.cloud-badge{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:999px;font-size:.78rem;font-weight:800;
+  cursor:pointer;user-select:none;white-space:nowrap;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18)}
+.cloud-badge.ok{background:#14532d;border-color:#22c55e;color:#bbf7d0}
+.cloud-badge.sync{background:#3b2f0b;border-color:#f59e0b;color:#fde68a}
+.cloud-badge.err{background:#4c0519;border-color:#f43f5e;color:#fecdd3}
 .setup-list{margin:8px 0 8px 20px;line-height:1.7;font-weight:700;font-size:.9rem}
 .setup-list li{margin-bottom:8px}
 .sql-box{background:#2d3436;color:#dfe6e9;border-radius:10px;padding:10px 12px;font-size:.72rem;
