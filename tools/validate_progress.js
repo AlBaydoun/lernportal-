@@ -26,6 +26,8 @@ const DATA = {
   wg:{lang:'ru',help:'de',src:'bank',topic:'',best:{balloon:120},plays:{balloon:4},xp:{'2026-12-02':60}},
   coach:{infoComputer:{best:3,runs:2,day:'2026-12-02'}},
   vseen:{XJkc0yMMxBc:'2026-12-02'},
+  payouts:[{id:'p1',t:7,day:'2026-12-03',amount:2.5,note:''}],
+  payReqs:[{id:'q1',t:6,amount:2.5,status:'done'}],
   futureFieldFromLaterRelease:{level:7, list:['a','b'], on:true},
 };
 const OLD_ROOT = {v:2, lang:'ru', adminPw:'h1', activeUser:'timur', appVer:'20261101',
@@ -67,6 +69,18 @@ for(const k of Object.keys(DATA)){
   if(!same(m2[k],DATA[k])) fail(`mergeProgress(empty, remote) changed "${k}"`);
   if(!same(m3[k],DATA[k])) fail(`mergeProgress(x, x) changed "${k}"`);
 }
+/* money account: earned − paid = balance; a partial payout lowers only the balance */
+vm.runInContext(`S.rewards=[{id:'a',type:'money',amount:12,status:'won',t:1},{id:'b',type:'money',amount:8,status:'won',t:2},{id:'c',type:'money',amount:5,status:'void',t:3}];S.payouts=[];S.payReqs=[];`,ctx);
+let A = vm.runInContext('moneyAcct()',ctx);
+if(A.earned!==20 || A.paid!==0 || A.balance!==20) fail(`money before payout: ${JSON.stringify([A.earned,A.paid,A.balance])}`);
+vm.runInContext(`askPayout=askPayout; (function(){ const a=moneyAcct(); S.payReqs.push({id:'q',t:5,amount:a.balance,status:'open'}); })(); recordPayout('10','Taschengeld')`,ctx);
+A = vm.runInContext('moneyAcct()',ctx);
+if(A.earned!==20 || A.paid!==10 || A.balance!==10 || A.req) fail(`money after paying 10 of 20: earned ${A.earned}, paid ${A.paid}, balance ${A.balance}, open request ${!!A.req}`);
+/* undo on one device + merge with the other device keeps the undo */
+const dev1 = JSON.parse(JSON.stringify(vm.runInContext('S',ctx))), dev2 = JSON.parse(JSON.stringify(dev1));
+dev1.payouts[0].void = true;
+const mm = merge(dev2, dev1);
+if(!mm.payouts[0].void) fail('undoing a payout on one device is lost when syncing');
 console.log(`progress fields checked: ${Object.keys(DATA).length} · version ${ver} · snapshots: ${snaps.map(b=>b.r).join(', ')}`);
 console.log(errs ? `${errs} errors` : 'OK – progress survives the update and every sync');
 process.exit(errs?1:0);

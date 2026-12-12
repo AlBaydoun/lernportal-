@@ -15,6 +15,15 @@ Object.assign(I18N, {
   ad_pending:{de:'Wartet auf dich',ru:'Ждёт тебя',en:'Waiting for you'},
   ad_noPending:{de:'Keine offenen Wünsche.',ru:'Открытых запросов нет.',en:'No open requests.'},
   ad_fulfil:{de:'✓ Erledigt',ru:'✓ Выполнено',en:'✓ Done'},
+  ad_money:{de:'Geldkonto',ru:'Денежный счёт',en:'Money account'},
+  ad_moneyAsk:{de:'möchte Geld ausgezahlt bekommen',ru:'просит выплату',en:'asks for a payout'},
+  ad_payAmount:{de:'Betrag (€), auch ein Teil möglich',ru:'Сумма (€), можно часть',en:'Amount (€), part is fine'},
+  ad_payBook:{de:'💶 Auszahlung eintragen',ru:'💶 Записать выплату',en:'💶 Record payout'},
+  ad_payNote:{de:'Notiz (optional)',ru:'Заметка',en:'Note (optional)'},
+  ad_payOver:{de:'Das ist mehr als der Kontostand. Trotzdem eintragen (Vorschuss)?',ru:'Это больше остатка. Всё равно записать (аванс)?',en:'That is more than the balance. Record it anyway (advance)?'},
+  ad_payHist:{de:'Auszahlungen',ru:'Выплаты',en:'Payouts'},
+  ad_payUndo:{de:'rückgängig',ru:'отменить',en:'undo'},
+  ad_payUndoQ:{de:'Diese Auszahlung rückgängig machen? Der Betrag kommt zurück auf den Kontostand.',ru:'Отменить эту выплату? Сумма вернётся на счёт.',en:'Undo this payout? The amount goes back to the balance.'},
   ad_paid:{de:'✓ Ausgezahlt',ru:'✓ Выплачено',en:'✓ Paid out'},
   ad_void:{de:'Streichen',ru:'Отменить',en:'Cancel it'},
   ad_voidConfirm:{de:'Diesen Gewinn wirklich streichen?',ru:'Действительно отменить этот приз?',en:'Really cancel this prize?'},
@@ -47,7 +56,37 @@ Object.assign(I18N, {
 });
 
 /* ---------- shared: one reward request row ---------- */
-function pendingRewards(){ return gs().rewards.filter(r=>r.status==='claimed').sort((a,b)=>a.t-b.t); }
+function pendingRewards(){ return gs().rewards.filter(r=>r.status==='claimed' && r.type!=='money').sort((a,b)=>a.t-b.t); }
+/* everything waiting for the admin: prize requests + an open money request */
+function pendingCount(){ return pendingRewards().length + (moneyAcct().req ? 1 : 0); }
+/* 💶 the money account card: request, balance, book any amount, history with undo */
+function moneyCard(compact){
+  const a = moneyAcct();
+  const hist = a.pays.slice().sort((x,y)=>y.t-x.t).slice(0, compact?3:12).map(p=>`<div class="rq-row">
+      <span class="rw-ico">💶</span><div class="rq-txt"><b>−${fmtEuro(p.amount)}</b><small>${new Date(p.t).toLocaleDateString('de-DE')}${p.note?' · '+esc(p.note):''}</small></div>
+      <button class="mini-btn gray" onclick="if(confirm(t('ad_payUndoQ'))){voidPayout('${p.id}');renderAdmin();}">${t('ad_payUndo')}</button></div>`).join('');
+  return `<div class="money-card ${a.req?'asked':''}">
+    ${a.req ? `<p class="mc-ask">🙋 <b>${esc(currentUserName())}</b> ${t('ad_moneyAsk')}: <b>${fmtEuro(a.req.amount)}</b> <small>(${new Date(a.req.t).toLocaleDateString('de-DE')})</small></p>`:''}
+    <div class="stat-grid">
+      ${statBox('🐷', fmtEuro(a.balance), t('mBalance'))}
+      ${statBox('📈', fmtEuro(a.earned), t('mEarned'))}
+      ${statBox('💶', fmtEuro(a.paid), t('mPaid'))}
+    </div>
+    <div class="adj-form" style="margin-top:10px">
+      <input type="text" inputmode="decimal" id="payAmt" value="${a.balance>0 ? String(a.req ? Math.min(a.req.amount, a.balance) : a.balance).replace('.',',') : ''}" placeholder="${t('ad_payAmount')}" style="max-width:120px">
+      <input type="text" id="payNote" placeholder="${t('ad_payNote')}" style="min-width:140px">
+      <button class="mini-btn" onclick="adminPay()">${t('ad_payBook')}</button>
+    </div>
+    ${hist ? `<h4 style="margin:12px 0 4px">${t('ad_payHist')}</h4>${hist}` : ''}
+  </div>`;
+}
+function adminPay(){
+  const v = +(document.getElementById('payAmt').value||'').replace(',','.');
+  const note = document.getElementById('payNote').value||'';
+  if(!(v>0)) return;
+  if(v > moneyAcct().balance + 0.001 && !confirm(t('ad_payOver'))) return;
+  if(recordPayout(v, note)) renderAdmin();
+}
 function rewardRow(r){
   return `<div class="rq-row">
     <span class="rw-ico">${prizeIcon(r)}</span>
@@ -105,8 +144,9 @@ function adminToday(){
     ${statBox('🔥', dayStreak(), t('streakDays'))}
     ${statBox(rank.i, t('lvl')+' '+lvl, S.xp+' XP · '+rank.de)}
   </div>
-  <h3 style="margin-top:18px">${t('ad_pending')} ${pend.length?`<span class="pill o">${pend.length}</span>`:''}</h3>
-  ${pend.length ? pend.map(rewardRow).join('') : `<p class="hint">${t('ad_noPending')}</p>`}
+  <h3 style="margin-top:18px">${t('ad_pending')} ${pendingCount()?`<span class="pill o">${pendingCount()}</span>`:''}</h3>
+  ${pend.length ? pend.map(rewardRow).join('') : (moneyAcct().req ? '' : `<p class="hint">${t('ad_noPending')}</p>`)}
+  ${moneyAcct().req ? moneyCard(true) : ''}
   <h3 style="margin-top:18px">⚛️ ${t('ad_mission')} ${m && m.paid ? `<span class="pill g">✓</span>`:''}</h3>
   ${mission}
   <h3 style="margin-top:18px">📝 ${t('ad_testsToday')}</h3>
@@ -122,12 +162,12 @@ function adminRewards(){
   const cfg = settings().rewards;
   const all = gs().rewards.slice().sort((a,b)=>b.t-a.t);
   const pend = pendingRewards();
-  const piggy = all.filter(r=>r.type==='money' && r.status==='won').reduce((s,r)=>s+r.amount,0);
   const stTxt = {won:'🎁', claimed:'⏳ '+t('rwWaiting'), done:'✓ '+t('rwDone'), void:'✕ '+t('ad_void')};
   return `<h3>${t('ad_pending')} ${pend.length?`<span class="pill o">${pend.length}</span>`:''}</h3>
   ${pend.length ? pend.map(rewardRow).join('') : `<p class="hint">${t('ad_noPending')}</p>`}
+  <h3 style="margin-top:18px">💶 ${t('ad_money')} · ${esc(currentUserName())}</h3>
+  ${moneyCard(false)}
   <div class="stat-grid" style="margin-top:14px">
-    ${statBox('🐷', fmtEuro(piggy), t('ad_piggy'))}
     ${statBox('💶', fmtEuro(moneyThisWeek()), t('ad_weekMoney')+' / '+fmtEuro(cfg.moneyWeeklyCap))}
     ${statBox('🎡', spinsOpen().length, t('ad_spinsOpen'))}
   </div>

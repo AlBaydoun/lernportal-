@@ -122,3 +122,8 @@
 .admin-wrap .pill.o{background:rgba(255,138,61,.2);color:#ffb783;box-shadow:inset 0 0 0 1px rgba(255,138,61,.4)}
 .admin-wrap .pill.r{background:rgba(232,65,92,.22);color:#ff9bab;box-shadow:inset 0 0 0 1px rgba(232,65,92,.45)}
 .admin-wrap .mini-btn[style*="--teal"],.admin-wrap .mini-btn[style*="--orange"]{color:#10142e}
+
+/* 💶 money account card */
+.money-card{border-radius:14px;padding:12px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08)}
+.money-card.asked{border-color:#ffb347;box-shadow:0 0 0 1px rgba(255,179,71,.35)}
+.money-card .mc-ask{margin:0 0 10px;font-size:.95rem}

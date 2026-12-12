@@ -281,7 +281,7 @@ const I18N = {
   cloudStep2:{de:'Öffne im Projekt den „SQL Editor", füge diesen Code ein und klicke auf RUN:',
     ru:'Открой в проекте «SQL Editor», вставь этот код и нажми RUN:',
     en:'In the project open the "SQL Editor", paste this code and press RUN:'},
-  cloudStep3:{de:'Gehe zu Project Settings → API und kopiere „Project URL" und den „anon public"-Key hier herein:',
+  cloudStep3:{de:'Gehe zu Project Settings → API und kopiere „Project URL" und den „Publishable"-Key hier herein (NIE den Secret-Key). Damit ALLE Geräte automatisch mitmachen, schick die beiden Werte an Claude – dann werden sie fest in die Website eingebaut:',
     ru:'Открой Project Settings → API и скопируй сюда «Project URL» и ключ «anon public»:',
     en:'Go to Project Settings → API and copy the "Project URL" and the "anon public" key in here:'},
   cloudRow:{de:'Geheime Kennung für eure Daten',ru:'Секретный идентификатор ваших данных',en:'Secret id for your record'},

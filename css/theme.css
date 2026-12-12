@@ -306,6 +306,15 @@ body.has-tabbar main{padding-bottom:120px}
 .wt-txt,.pg-txt{display:flex;flex-direction:column;flex:1;min-width:0}
 .wt-txt b{font-family:var(--display);font-size:1.05rem} .wt-txt small,.pg-txt small{color:var(--mute);font-weight:600}
 .pg-txt b{font-family:var(--display);font-size:1.4rem;font-variant-numeric:tabular-nums} .pg-txt em{font-style:normal;color:var(--sun);font-weight:700;font-size:.8rem}
+.pg-txt .pg-sub{color:var(--mute);font-size:.74rem;font-weight:600;font-variant-numeric:tabular-nums}
+/* 💶 statement: + wins, − payouts */
+.m-statement{background:var(--glass);border-radius:16px;padding:6px 14px;margin-bottom:6px}
+.mst-row{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.08);color:#fff}
+.mst-row:last-child{border-bottom:none}
+.mst-row small{color:var(--mute);font-weight:600;min-width:72px;font-variant-numeric:tabular-nums}
+.mst-row span{flex:1;min-width:0;font-weight:600}
+.mst-row b{font-variant-numeric:tabular-nums}
+.mst-row.in b{color:var(--mint)} .mst-row.out b{color:var(--sun)}
 .rw-list{display:flex;flex-direction:column;gap:8px;margin-top:8px}
 .rw-item,.rq-row{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;background:#fff;border-radius:16px;padding:12px 14px}
 .rw-item.st-done{background:rgba(255,255,255,.75)}

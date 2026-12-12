@@ -53,6 +53,13 @@ Object.assign(I18N, {
   rwMine:{de:'Meine Gewinne',ru:'Мои выигрыши',en:'My prizes'},
   rwNoneYet:{de:'Noch keine Gewinne. Dein erster Dreh wartet nach der Mission.',ru:'Выигрышей пока нет. Первое вращение ждёт после миссии.',en:'No prizes yet. Your first spin waits after the mission.'},
   rwRedeem:{de:'Einlösen',ru:'Использовать',en:'Redeem'},
+  mEarned:{de:'Verdient gesamt',ru:'Заработано всего',en:'Earned in total'},
+  mPaid:{de:'Ausgezahlt',ru:'Выплачено',en:'Paid out'},
+  mBalance:{de:'Kontostand',ru:'На счёте',en:'Balance'},
+  mAsked:{de:'angefragt',ru:'запрошено',en:'requested'},
+  mStatement:{de:'Kontoauszug',ru:'Выписка',en:'Statement'},
+  mWin:{de:'Gewinn am Glücksrad',ru:'Выигрыш на колесе',en:'Won on the wheel'},
+  mPayout:{de:'Von Papa ausgezahlt',ru:'Папа выплатил',en:'Paid out by dad'},
   rwWaiting:{de:'Wartet auf Papa',ru:'Ждёт папу',en:'Waiting for dad'},
   rwDone:{de:'Erledigt',ru:'Выполнено',en:'Done'},
   rwInternet:{de:'Internet-Zeit',ru:'времени в интернете',en:'internet time'},
@@ -441,17 +448,62 @@ function claimReward(id){
   const r = gs().rewards.find(x=>x.id===id); if(!r || r.status!=='won') return;
   r.status = 'claimed'; r.claimedAt = Date.now(); save(); sfx('tap'); renderHome();
 }
-function claimMoney(){
-  gs().rewards.forEach(r=>{ if(r.type==='money' && r.status==='won'){ r.status='claimed'; r.claimedAt=Date.now(); } });
-  save(); sfx('tap'); renderHome();
+/* ---------- 💶 money account: everything won − everything paid out = balance ----------
+   A payout can be any amount (part of the balance). "Verdient gesamt" never goes down.
+   Old saves: money prizes marked "done" before this existed count as paid (unless
+   a payout already covers them, r.inPayout); prizes marked "claimed" count as a request. */
+function moneyAcct(){
+  const g = gs();
+  if(!Array.isArray(g.payouts)) g.payouts = [];
+  if(!Array.isArray(g.payReqs)) g.payReqs = [];
+  const r2 = n => Math.round(n*100)/100;
+  const wins = g.rewards.filter(r=>r.type==='money' && r.status!=='void');
+  const earned = r2(wins.reduce((s,r)=>s+(+r.amount||0),0));
+  const legacyPaid = wins.filter(r=>r.status==='done' && !r.inPayout).reduce((s,r)=>s+(+r.amount||0),0);
+  const pays = g.payouts.filter(p=>!p.void);
+  const paid = r2(legacyPaid + pays.reduce((s,p)=>s+(+p.amount||0),0));
+  const balance = r2(earned - paid);
+  const legacyAsked = wins.filter(r=>r.status==='claimed');
+  const open = g.payReqs.filter(q=>q.status==='open').sort((a,b)=>b.t-a.t)[0];
+  const req = open || (legacyAsked.length ? {id:'legacy', t:legacyAsked[0].claimedAt||legacyAsked[0].t,
+    amount:r2(legacyAsked.reduce((s,r)=>s+(+r.amount||0),0)), legacy:true} : null);
+  return {earned, paid, balance, req, pays, wins};
+}
+function askPayout(){
+  const a = moneyAcct(); if(a.balance<=0 || a.req) return;
+  gs().payReqs.push({id:newId('q'), t:Date.now(), amount:a.balance, status:'open'});
+  save(); sfx('tap'); rerender();
+}
+function claimMoney(){ askPayout(); }          // old name, kept for safety
+/* admin: book a payout of any amount; closes an open request */
+function recordPayout(amount, note){
+  amount = Math.round((+String(amount).replace(',','.')||0)*100)/100;
+  if(!(amount>0)) return false;
+  const g = gs(); moneyAcct();
+  const id = newId('p');
+  g.payouts.push({id, t:Date.now(), day:todayKey(), amount, note:(note||'').slice(0,80)});
+  g.payReqs.forEach(q=>{ if(q.status==='open'){ q.status='done'; q.doneAt=Date.now(); } });
+  g.rewards.forEach(r=>{ if(r.type==='money' && r.status==='claimed'){ r.status='done'; r.doneAt=Date.now(); r.inPayout=id; } });
+  save(); return true;
+}
+function voidPayout(id){
+  const p = (gs().payouts||[]).find(x=>x.id===id); if(!p) return;
+  p.void = true; p.voidAt = Date.now(); save();
+}
+function moneyStatement(n){
+  const a = moneyAcct();
+  const rows = a.wins.map(r=>({t:r.t, amt:+r.amount, txt:t('mWin')}))
+    .concat(a.pays.map(p=>({t:p.t, amt:-p.amount, txt:t('mPayout')+(p.note?' · '+p.note:'')})))
+    .sort((x,y)=>y.t-x.t).slice(0, n||15);
+  return rows.map(x=>`<div class="mst-row ${x.amt<0?'out':'in'}"><small>${new Date(x.t).toLocaleDateString('de-DE')}</small>
+    <span>${esc(x.txt)}</span><b>${x.amt<0?'−':'+'}${fmtEuro(Math.abs(x.amt))}</b></div>`).join('');
 }
 function renderRewards(){
   const all = gs().rewards.slice().sort((a,b)=>b.t-a.t);
-  const piggy = all.filter(r=>r.type==='money' && r.status==='won').reduce((s,r)=>s+r.amount,0);
-  const piggyAsked = all.filter(r=>r.type==='money' && r.status==='claimed').reduce((s,r)=>s+r.amount,0);
+  const acct = moneyAcct();
   const open = all.filter(r=>r.type!=='money' && r.status==='won');
   const waiting = all.filter(r=>r.type!=='money' && r.status==='claimed');
-  const done = all.filter(r=>r.status==='done' && r.type!=='xp').slice(0,12);
+  const done = all.filter(r=>r.status==='done' && r.type!=='xp' && r.type!=='money').slice(0,12);
   const spins = spinsOpen().length;
   const item = (r, action)=>`<div class="rw-item st-${r.status}">
       <span class="rw-ico">${prizeIcon(r)}</span>
@@ -466,14 +518,16 @@ function renderRewards(){
       </button>
       <div class="piggy-tile">
         <span class="pg-ico" aria-hidden="true">🐷</span>
-        <div class="pg-txt"><small>${t('piggy')}</small><b>${fmtEuro(piggy)}</b>
-          ${piggyAsked?`<em>${fmtEuro(piggyAsked)} · ${t('rwWaiting')}</em>`:''}</div>
-        ${piggy>0 ? `<button class="btn mini" onclick="claimMoney()">${t('piggyPay')}</button>` : ''}
+        <div class="pg-txt"><small>${t('piggy')} · ${t('mBalance')}</small><b>${fmtEuro(acct.balance)}</b>
+          <span class="pg-sub">${t('mEarned')} ${fmtEuro(acct.earned)} · ${t('mPaid')} ${fmtEuro(acct.paid)}</span>
+          ${acct.req?`<em>${fmtEuro(acct.req.amount)} ${t('mAsked')} · ${t('rwWaiting')}</em>`:''}</div>
+        ${acct.balance>0 && !acct.req ? `<button class="btn mini" onclick="askPayout()">${t('piggyPay')}</button>` : ''}
       </div>
     </div>
-    ${piggy<=0 && !piggyAsked ? `<p class="soft-note">${t('piggyEmpty')}</p>`:''}
+    ${!acct.earned ? `<p class="soft-note">${t('piggyEmpty')}</p>`
+      : `<h2 class="sec-title">💶 ${t('mStatement')}</h2><div class="m-statement">${moneyStatement(15)}</div>`}
     <h2 class="sec-title">${t('rwMine')}</h2>
-    ${!all.filter(r=>r.type!=='xp').length ? `<p class="soft-note">${t('rwNoneYet')}</p>` : ''}
+    ${!all.filter(r=>r.type!=='xp' && r.type!=='money').length ? `<p class="soft-note">${t('rwNoneYet')}</p>` : ''}
     <div class="rw-list">
       ${open.map(r=>item(r, r.type==='joker'
           ? `<span class="rw-tag">${t('jokerHave')}</span>`
@@ -561,7 +615,7 @@ function renderToday(){
           <span class="mc-end">${b!==null ? b+'%' : (left<=0?'🔒':'▸')}</span></button>`; }).join('')}</div></section>`;
   }
   const spins = spinsOpen().length;
-  const piggy = S.rewards.filter(r=>r.type==='money' && r.status==='won').reduce((s,r)=>s+r.amount,0);
+  const piggy = moneyAcct().balance;
   return `<div class="hub">
     <section class="hub-top">
       <div class="core-wrap">${atomSVG(done, mins)}

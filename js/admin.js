@@ -32,8 +32,8 @@ function adminLogout(){ ADMIN_OK=false; if(LOGGED_IN) goHome(); else renderLogin
 
 function renderAdmin(){
   updateChip();
-  const tabs = [['today',t('tab_today')],['rewards',t('tab_rewards')+(pendingRewards().length?' ('+pendingRewards().length+')':'')],['arcade',t('tab_arcade')],['content',t('tab_content')],['progress',t('tab_progress')],['days',t('tab_days')],['results',t('tab_results')],['attempts',t('tab_attempts')],['credits',t('tab_gadget')],['solutions',t('tab_solutions')],['users',t('tab_users')],['cloud',t('tab_cloud')],['settings',t('tab_settings')]];
-  const pendN = pendingRewards().length, arc = arcadeState();
+  const tabs = [['today',t('tab_today')],['rewards',t('tab_rewards')+(pendingCount()?' ('+pendingCount()+')':'')],['arcade',t('tab_arcade')],['content',t('tab_content')],['progress',t('tab_progress')],['days',t('tab_days')],['results',t('tab_results')],['attempts',t('tab_attempts')],['credits',t('tab_gadget')],['solutions',t('tab_solutions')],['users',t('tab_users')],['cloud',t('tab_cloud')],['settings',t('tab_settings')]];
+  const pendN = pendingCount(), arc = arcadeState();
   let html = `<button class="back-link" onclick="goHome()">${t('backHome')}</button>
   <div class="admin-wrap">
     <header class="admin-head">
@@ -66,15 +66,18 @@ function renderAdmin(){
 }
 
 /* ---- cloud tab ---- */
-const SQL_SNIPPET = `create table if not exists progress (
-  id text primary key,
-  payload text,
-  updated_at timestamptz default now()
-);
-alter table progress enable row level security;
-create policy "portal read"  on progress for select using (true);
-create policy "portal write" on progress for insert with check (true);
-create policy "portal update" on progress for update using (true);`;
+const SQL_SNIPPET = `create table if not exists public.progress (
+  id text primary key, payload text not null, updated_at timestamptz default now());
+alter table public.progress enable row level security;
+drop policy if exists "portal_select" on public.progress;
+drop policy if exists "portal_insert" on public.progress;
+drop policy if exists "portal_update" on public.progress;
+create policy "portal_select" on public.progress for select to anon, authenticated using (true);
+create policy "portal_insert" on public.progress for insert to anon, authenticated with check (true);
+create policy "portal_update" on public.progress for update to anon, authenticated using (true) with check (true);
+grant usage on schema public to anon, authenticated;
+grant select, insert, update on public.progress to anon, authenticated;
+revoke delete on public.progress from anon, authenticated;`;
 
 function adminCloud(){
   const c = cloudCfg() || {};
@@ -101,8 +104,6 @@ function adminCloud(){
   <div class="adj-form" style="flex-direction:column;align-items:stretch">
     <input type="text" id="cUrl" placeholder="https://xxxx.supabase.co" value="${esc((ROOT.cloud||{}).url||'')}">
     <input type="text" id="cKey" placeholder="anon public key" value="${esc((ROOT.cloud||{}).key||'')}">
-    <input type="text" id="cRow" placeholder="${t('cloudRow')}" value="${esc((ROOT.cloud||{}).row||'baydoun-lernportal-9f3a71c4')}">
-    <input type="text" id="cPass" placeholder="${t('cloudPass')}" value="${esc((ROOT.cloud||{}).pass||'Timur-Lernportal-2026-9f3a71c4')}">
     <div style="display:flex;gap:8px;flex-wrap:wrap">
       <button class="mini-btn" onclick="saveCloudCfg()">💾 ${t('cloudConnect')}</button>
       ${(ROOT.cloud&&ROOT.cloud.url)?`<button class="mini-btn gray" onclick="clearCloudCfg()">${t('cloudDisconnect')}</button>`:''}
@@ -113,7 +114,8 @@ function adminCloud(){
 }
 function saveCloudCfg(){
   const url=($('#cUrl').value||'').trim(), key=($('#cKey').value||'').trim();
-  const row=($('#cRow').value||'').trim(), pass=($('#cPass').value||'').trim();
+  const bk = (typeof CLOUD_CONFIG!=='undefined' && CLOUD_CONFIG) || {};
+  const row = bk.row || 'baydoun-lernportal', pass = bk.pass || key;   // same as the baked config, so devices match
   const msg=document.getElementById('cloudMsg');
   if(!url || !key || !row){ msg.style.color='var(--red)'; msg.textContent='⚠️'; return; }
   backupNow('before-cloud');

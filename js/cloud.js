@@ -119,6 +119,10 @@ function mergeProgress(a, b){
     const x = ac[k]||{}, y = bc[k]||{};
     out.coach[k] = {best:Math.max(x.best||0, y.best||0), runs:Math.max(x.runs||0, y.runs||0), day:(x.day||'')>(y.day||'') ? x.day : (y.day||x.day)};
   });
+  /* 💶 money account: payouts (an undo = void, which wins) and payout requests (open → done → void) */
+  if(a.payouts || b.payouts) out.payouts = byId(a.payouts, b.payouts, (p,q)=> (q.void && !p.void) ? q : p).sort((x,y)=>(x.t||0)-(y.t||0));
+  const QR = {open:0, done:1, void:2};
+  if(a.payReqs || b.payReqs) out.payReqs = byId(a.payReqs, b.payReqs, (p,q)=> (QR[q.status]||0) > (QR[p.status]||0) ? q : p).sort((x,y)=>(x.t||0)-(y.t||0));
   /* videos he has watched (id → last day): keep every one, newest day wins */
   if(a.vseen || b.vseen){
     const x = a.vseen||{}, y = b.vseen||{}; out.vseen = {};
@@ -248,3 +252,5 @@ function updateCloudBadge(){
 setInterval(()=>{ if(CLOUD_DIRTY) cloudSync('auto'); }, 20000);
 document.addEventListener('visibilitychange', ()=>{ if(document.visibilityState==='visible') cloudSync('focus'); });
 window.addEventListener('online', ()=>cloudSync('online'));
+/* on every start: fetch what other devices saved, so the newest progress shows at once */
+setTimeout(()=>{ if(typeof ROOT!=='undefined' && ROOT) cloudSync('start').then(()=>{ try{ if(VIEW && (VIEW.name==='home'||VIEW.name==='rewards')) rerender(); }catch(e){} }); }, 1200);
