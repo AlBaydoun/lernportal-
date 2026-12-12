@@ -64,8 +64,8 @@ Object.assign(I18N, {
 /* ---------- languages, letters, keyboards ---------- */
 const GL = ['de','ru','en','ar','uk'];
 const GL_NAME = {de:'Deutsch', ru:'Русский', en:'English', ar:'العربية', uk:'Українська'};
-const GL_FLAG = {de:'de', ru:'ru', en:'gb', ar:'lb', uk:'ua'};
-const TTS_CODE = {de:'de-DE', ru:'ru-RU', en:'en-GB', ar:'ar-SA', uk:'uk-UA'};
+const GL_FLAG = {de:'de', ru:'ru', en:'us', ar:'lb', uk:'ua'};
+const TTS_CODE = {de:'de-DE', ru:'ru-RU', en:'en-US', ar:'ar-SA', uk:'uk-UA'};
 const HARAKAT = /[ً-ٰٟـ]/g;
 const KB = {
   de:['QWERTZUIOPÜ','ASDFGHJKLÖÄ','YXCVBNMß'],

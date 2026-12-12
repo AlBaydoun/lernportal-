@@ -4,7 +4,7 @@ Object.assign(I18N, {
   tab_rewards:{de:'🎁 Belohnungen',ru:'🎁 Награды',en:'🎁 Rewards'},
   tab_content:{de:'🧩 Klassen & Fächer',ru:'🧩 Классы и предметы',en:'🧩 Grades & subjects'},
   ad_todayOf:{de:'Heute bei',ru:'Сегодня у',en:'Today with'},
-  ad_practised:{de:'Min geübt',ru:'мин занятий',en:'min practised'},
+  ad_practised:{de:'Min geübt',ru:'мин занятий',en:'min practiced'},
   ad_gadget:{de:'Min Gadget verdient',ru:'мин гаджетов заработано',en:'gadget min earned'},
   ad_testsToday:{de:'Tests heute',ru:'тестов сегодня',en:'tests today'},
   ad_avg:{de:'Durchschnitt',ru:'в среднем',en:'average'},

@@ -138,7 +138,7 @@ const TESTS_G1_3 = [
     {t:'num', q:'Du hast 2 € und bekommst 3,50 € dazu. Wie viel hast du? (in €)', tr:{ru:'У тебя 2 €, добавили 3,50 €. Сколько всего? (в €)',en:'You have 2 € and get 3.50 € more. How much now? (in €)'}, a:5.5, unit:'€', h:'geldZaehlen', pts:1}]; } },
 
 { id:'m3-mix', grade:3, subject:'math', icon:'🎈', genTest:true,
-  title:{de:'Mathe-Mix Klasse 3',ru:'Микс по математике 3 класс',en:'Maths Mix Grade 3'},
+  title:{de:'Mathe-Mix Klasse 3',ru:'Микс по математике 3 класс',en:'Math Mix Grade 3'},
   desc:{de:'Alles gemischt: rechnen, Uhr, Geld',ru:'Всё вместе: счёт, часы, деньги',en:'All mixed: calculating, clock, money'},
   gen(){ const pool=[qAdd100,qSub100,qTimes,qTimesDiv,qBridge,qMoneyCount,qClockRead,qNeighbour];
     const qs=[]; for(let i=0;i<10;i++) qs.push(pick(pool)()); return qs; } },

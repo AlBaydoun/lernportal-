@@ -994,7 +994,7 @@ Family:
 أُخْت (ukht) = sister
 اِبْن (ibn) = son
 بِنْت (bint) = daughter, girl
-Lebanese: bābā = dad, māmā = mum.
+Lebanese: bābā = dad, māmā = mom.
 
 Pronouns:
 أَنَا (anā) = I
@@ -1097,7 +1097,7 @@ Moon letters and sun letters:
 • Sun letters: the l is not spoken; instead the first letter of the word is doubled. اَلشَّمْس (ash-shams) = the sun
 Sun letters are t, th, d, dh, r, z, s, sh, ṣ, ḍ, ṭ, ẓ, l, n. In writing, al- always looks the same!
 
-Colours:
+Colors:
 أَحْمَر (aḥmar) = red
 أَزْرَق (azraq) = blue
 أَخْضَر (akhḍar) = green
@@ -1376,7 +1376,7 @@ addTests([
 /* ================= 12 · ZAHLEN ================= */
 { id:'ar5-numbers', grade:5, subject:'arabisch', icon:'🔢',
   title:{de:'Zahlen 0–10 und arabische Ziffern',ru:'Числа 0–10 и арабские цифры',en:'Numbers 0–10 and Arabic digits'},
-  desc:{de:'Ziffern erkennen, Zahlwörter verstehen',ru:'Узнаём цифры и понимаем числительные',en:'Recognising digits, understanding number words'},
+  desc:{de:'Ziffern erkennen, Zahlwörter verstehen',ru:'Узнаём цифры и понимаем числительные',en:'Recognizing digits, understanding number words'},
   qs:[
     {t:'match', q:'Verbinde die arabische Ziffer mit unserer Ziffer.', tr:{ru:'Соедини арабскую цифру с нашей цифрой.',en:'Match the Arabic digit with our digit.'},
       pairs:[['١','1'],['٢','2'],['٣','3'],['٤','4'],['٥','5']], h:'arNumbers', pts:5},
@@ -1415,9 +1415,9 @@ addTests([
 /* ================= 14 · ERSTE WÖRTER ================= */
 { id:'ar5-words', grade:5, subject:'arabisch', icon:'📚',
   title:{de:'Erste Wörter und der Artikel al-',ru:'Первые слова и артикль al-',en:'First words and the article al-'},
-  desc:{de:'Farben, Essen, Schule – und Sonnen- und Mondbuchstaben',ru:'Цвета, еда, школа – а ещё солнечные и лунные буквы',en:'Colours, food, school – and sun and moon letters'},
+  desc:{de:'Farben, Essen, Schule – und Sonnen- und Mondbuchstaben',ru:'Цвета, еда, школа – а ещё солнечные и лунные буквы',en:'Colors, food, school – and sun and moon letters'},
   qs:[
-    {t:'match', q:'Verbinde die Farbe mit der Bedeutung.', tr:{ru:'Соедини цвет со значением.',en:'Match the colour with its meaning.'},
+    {t:'match', q:'Verbinde die Farbe mit der Bedeutung.', tr:{ru:'Соедини цвет со значением.',en:'Match the color with its meaning.'},
       pairs:[['aḥmar','rot'],['azraq','blau'],['akhḍar','grün'],['aṣfar','gelb'],['aswad','schwarz']], h:'arWords', pts:5},
     {t:'match', q:'Essen und Trinken: Verbinde das Wort mit der Bedeutung.', tr:{ru:'Еда и напитки: соедини слово со значением.',en:'Food and drink: match the word with its meaning.'},
       pairs:[['خُبْز (khubz)','Brot'],['مَاء (māʾ)','Wasser'],['حَلِيب (ḥalīb)','Milch'],['تُفَّاح (tuffāḥ)','Äpfel']], h:'arWords', pts:4},
@@ -1429,7 +1429,7 @@ addTests([
     {t:'mc', q:'dars = Unterrichtsstunde. Dāl ist ein Sonnenbuchstabe. Wie spricht man „die Stunde“?', tr:{ru:'dars = урок. Dāl – солнечная буква. Как произносится «урок» с артиклем?',en:'dars = lesson. Dāl is a sun letter. How do you say “the lesson”?'}, opts:['ad-dars','al-dars','dars-al'], a:0, h:'arWords', pts:1},
     {t:'tf', q:'Richtig oder falsch?\nBei Sonnenbuchstaben spricht man das l von al- nicht – dafür wird der erste Buchstabe des Wortes verdoppelt.', tr:{ru:'Верно или неверно? Перед солнечными буквами звук l в al- не произносится – зато первая буква слова удваивается.',en:'True or false? With sun letters the l of al- is not spoken – instead the first letter of the word is doubled.'}, a:true, h:'arWords', pts:1},
     {t:'mc', q:'Welches Wort ist das?\nقَلَم', tr:{ru:'Какое это слово?\nقَلَم',en:'Which word is this?\nقَلَم'}, opts:['qalam (Stift)','qalb (Herz)','kalb (Hund)','qamar (Mond)'], a:0, h:'arWords', pts:1},
-    {t:'mc', q:'Welche Farbe ist das?\nأَبْيَض (abyaḍ)', tr:{ru:'Какой это цвет?\nأَبْيَض (abyaḍ)',en:'Which colour is this?\nأَبْيَض (abyaḍ)'}, opts:['weiß','schwarz','rot','grün'], a:0, h:'arWords', pts:1},
+    {t:'mc', q:'Welche Farbe ist das?\nأَبْيَض (abyaḍ)', tr:{ru:'Какой это цвет?\nأَبْيَض (abyaḍ)',en:'Which color is this?\nأَبْيَض (abyaḍ)'}, opts:['weiß','schwarz','rot','grün'], a:0, h:'arWords', pts:1},
   ]},
 
 /* ================= WIEDERHOLUNG 2 · ALLES ================= */

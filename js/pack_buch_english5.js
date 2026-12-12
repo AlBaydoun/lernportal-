@@ -54,7 +54,7 @@ Mit ein paar festen Sätzen kannst du auf Englisch jemanden kennenlernen.
 • Nice to meet you. – Nice to meet you, too. (Schön, dich kennenzulernen. – Gleichfalls.)
 
 3️⃣ Sagen, was du magst
-• My favourite colour is blue. – Meine Lieblingsfarbe ist Blau.
+• My favorite color is blue. – Meine Lieblingsfarbe ist Blau.
 • I like dogs. · I don't like spiders.
 • What about you? – Und du?
 
@@ -65,7 +65,7 @@ Mit ein paar festen Sätzen kannst du auf Englisch jemanden kennenlernen.
 • from = aus: I'm FROM Cologne.
 
 ✍️ Ein kurzer Text über dich:
-Hello! My name is Ben. I'm eleven years old. I'm from Germany. My favourite animal is the dog. I like football.
+Hello! My name is Ben. I'm eleven years old. I'm from Germany. My favorite animal is the dog. I like soccer.
 
 💡 Merktrick: Gib die Frage immer zurück – „And you?" oder „What about you?". So wird aus zwei Sätzen ein echtes Gespräch.`,
 ru:`👋 Hello! – здороваемся и знакомимся
@@ -85,7 +85,7 @@ ru:`👋 Hello! – здороваемся и знакомимся
 • Nice to meet you. – Nice to meet you, too. – Приятно познакомиться. – Мне тоже.
 
 3️⃣ Сказать, что тебе нравится
-• My favourite colour is blue. – Мой любимый цвет – синий.
+• My favorite color is blue. – Мой любимый цвет – синий.
 • I like dogs. · I don't like spiders. – Я люблю собак. · Я не люблю пауков.
 • What about you? – А ты?
 
@@ -96,7 +96,7 @@ ru:`👋 Hello! – здороваемся и знакомимся
 • from = из: I'm FROM Cologne.
 
 ✍️ Короткий текст о себе:
-Hello! My name is Ben. I'm eleven years old. I'm from Germany. My favourite animal is the dog. I like football.
+Hello! My name is Ben. I'm eleven years old. I'm from Germany. My favorite animal is the dog. I like soccer.
 
 💡 Запомни: всегда возвращай вопрос – «And you?» или «What about you?». Так из двух фраз получается настоящий разговор.`,
 en:`👋 Hello! – Saying hello and introducing yourself
@@ -116,7 +116,7 @@ A few fixed sentences are enough to get to know somebody in English.
 • Nice to meet you. – Nice to meet you, too.
 
 3️⃣ Saying what you like
-• My favourite colour is blue.
+• My favorite color is blue.
 • I like dogs. · I don't like spiders.
 • What about you?
 
@@ -127,7 +127,7 @@ A few fixed sentences are enough to get to know somebody in English.
 • from: I'm FROM Cologne.
 
 ✍️ A short text about yourself:
-Hello! My name is Ben. I'm eleven years old. I'm from Germany. My favourite animal is the dog. I like football.
+Hello! My name is Ben. I'm eleven years old. I'm from Germany. My favorite animal is the dog. I like soccer.
 
 💡 Trick: always give the question back – "And you?" or "What about you?". That turns two sentences into a real conversation.`},
 });
@@ -146,7 +146,7 @@ addTests([
     {t:'mc', q:'„Where are you from?“ – Welche Antwort passt?', tr:{ru:'„Where are you from?“ – какой ответ подходит?',en:'“Where are you from?” – which answer fits?'}, opts:["I'm from Germany.","I'm in class 5.","I'm eleven years old."], a:0, h:'lhHello', pts:1},
     {t:'tf', q:'Richtig oder falsch?\n„What about you?“ bedeutet „Und du?“.', tr:{ru:'Верно или неверно? „What about you?“ значит «А ты?».',en:'True or false? “What about you?” means “Und du?”.'}, a:true, h:'lhHello', pts:1},
     {t:'text', q:'Ergänze das fehlende Wort:\nNice to ___ you.', tr:{ru:'Вставь пропущенное слово: Nice to ___ you.',en:'Fill in the missing word: Nice to ___ you.'}, a:['meet'], h:'lhHello', pts:1},
-    {t:'order', q:'Bringe die Wörter in die richtige Reihenfolge:', tr:{ru:'Поставь слова в правильном порядке:',en:'Put the words in the right order:'}, items:['My','favourite','colour','is','green.'], h:'lhHello', pts:2},
+    {t:'order', q:'Bringe die Wörter in die richtige Reihenfolge:', tr:{ru:'Поставь слова в правильном порядке:',en:'Put the words in the right order:'}, items:['My','favorite','color','is','green.'], h:'lhHello', pts:2},
     {t:'mc', q:'Ein neuer Mitschüler sagt: „Nice to meet you.“ Was antwortest du?', tr:{ru:'Новый одноклассник говорит: „Nice to meet you.“ Что ты ответишь?',en:'A new classmate says: “Nice to meet you.” What do you answer?'}, opts:['Nice to meet you, too.',"I'm fine, thanks.",'Goodbye!'], a:0, h:'lhHello', pts:1},
     {t:'mc', q:'Es ist 9 Uhr morgens. Wie begrüßt du deine Lehrerin?', tr:{ru:'Сейчас 9 часов утра. Как ты поздороваешься с учительницей?',en:'It is 9 o’clock in the morning. How do you greet your teacher?'}, opts:['Good morning!','Good night!','Goodbye!'], a:0, h:'lhHello', pts:1},
     {t:'text', q:'Ergänze das fehlende Wort:\nMy ___ is Emma. I’m ten years old.', tr:{ru:'Вставь пропущенное слово: My ___ is Emma. I’m ten years old.',en:'Fill in the missing word: My ___ is Emma. I’m ten years old.'}, a:['name'], h:'lhHello', pts:1},
@@ -176,16 +176,16 @@ Object.assign(COACH, {
       hint:{de:'Im Englischen „bist“ du dein Alter – wie im Deutschen.', ru:'В английском ты «есть» свой возраст – как в немецком «ich bin».'},
       why:{de:`Das Alter steht mit am: I'm ten oder I'm ten years old. „have“ ist hier falsch, und „years“ allein ohne „old“ geht auch nicht.`,
            ru:`Возраст называют с am: I'm ten или I'm ten years old. «have» здесь нельзя, и «years» без «old» тоже неправильно.`}},
-    {t:'gap', q:'Setze die Wörter ein.', tr:{ru:'Вставь слова.'}, s:`Hello! My {name} is Nora. I'm eleven years {old}. I'm {from} Germany.`, extra:['have','colour'],
+    {t:'gap', q:'Setze die Wörter ein.', tr:{ru:'Вставь слова.'}, s:`Hello! My {name} is Nora. I'm eleven years {old}. I'm {from} Germany.`, extra:['have','color'],
       why:{de:'My name is … · I\'m … years old · I\'m from … – drei feste Bausteine zum Vorstellen.', ru:'My name is … · I\'m … years old · I\'m from … – три готовых «кирпичика» для знакомства.'}},
     {t:'order', q:'Baue die Antwort auf „Nice to meet you.“', tr:{ru:'Собери ответ на „Nice to meet you.“'}, items:['Nice','to','meet','you,','too.']},
     {t:'tf', q:'Mit „How are you?“ fragst du nach dem Namen.', tr:{ru:'Вопросом „How are you?“ спрашивают имя.'}, a:false,
       hint:{de:'Denk an die Antwort: I\'m fine, thanks.', ru:'Вспомни ответ: I\'m fine, thanks.'},
       why:{de:'How are you? = Wie geht es dir? Nach dem Namen fragst du mit What\'s your name?', ru:'How are you? = Как дела? Имя спрашивают так: What\'s your name?'}},
-    {t:'say', ico:'⭐', de:`Jetzt erzählst du, was du magst: My favourite … is … (mein Lieblings… ist …) und I like … Danach gibst du die Frage zurück: What about you?`,
-                        ru:`Теперь расскажи, что тебе нравится: My favourite … is … (мой любимый … – это …) и I like … А потом верни вопрос: What about you?`,
-      ex:{de:`My favourite animal is the horse. I like music. What about you?`, ru:`My favourite animal is the horse. I like music. What about you?\n(Моё любимое животное – лошадь. Я люблю музыку. А ты?)`}},
-    {t:'spell', w:'favourite', say:'en', clue:{de:'Lieblings… (britisch mit -ou-)', ru:'любимый (по-британски с -ou-)'}},
+    {t:'say', ico:'⭐', de:`Jetzt erzählst du, was du magst: My favorite … is … (mein Lieblings… ist …) und I like … Danach gibst du die Frage zurück: What about you?`,
+                        ru:`Теперь расскажи, что тебе нравится: My favorite … is … (мой любимый … – это …) и I like … А потом верни вопрос: What about you?`,
+      ex:{de:`My favorite animal is the horse. I like music. What about you?`, ru:`My favorite animal is the horse. I like music. What about you?\n(Моё любимое животное – лошадь. Я люблю музыку. А ты?)`}},
+    {t:'spell', w:'favorite', say:'en', clue:{de:'Lieblings… (amerikanisch, ohne u)', ru:'любимый (по-американски, без u)'}},
     {t:'mark', q:'Tippe alle Sätze an, in denen jemand etwas über SICH sagt (keine Fragen).', tr:{ru:'Нажми на все предложения, где человек говорит о СЕБЕ (не вопросы).'},
       s:`[*I'm Ben.] [How are you?] [*I'm from Bonn.] [What about you?] [*I like cats.]`,
       why:{de:'Aussagen über dich beginnen hier mit I. Die beiden anderen Sätze sind Fragen an den Partner.', ru:'Рассказ о себе здесь начинается с I. Два других предложения – вопросы к собеседнику.'}},
@@ -197,22 +197,22 @@ Object.assign(COACH, {
 /* ================= 2 · My timetable – days, school subjects, places at school (Unit 1) ================= */
 Object.assign(HELP, {
 lhTimetable:{
-de:`📅 My timetable – Stundenplan, Fächer und Räume in der Schule
+de:`📅 My schedule – Stundenplan, Fächer und Räume in der Schule
 
 1️⃣ Days of the week – Wochentage (immer GROSS!)
 Monday · Tuesday · Wednesday · Thursday · Friday · Saturday · Sunday
 on Monday = am Montag · on Mondays = montags (jeden Montag)
 
 2️⃣ School subjects – Schulfächer
-English · German · French · maths (Mathe) · science (Naturwissenschaften) · history (Geschichte) · geography (Erdkunde) · art (Kunst) · music · PE (Sport) · RE (Religion) · IT (Informatik)
+English · German · French · math (Mathe) · science (Naturwissenschaften) · history (Geschichte) · geography (Erdkunde) · art (Kunst) · music · PE (Sport) · RE (Religion) · IT (Informatik)
 Sprachen schreibt man groß: English, German, French.
 
 3️⃣ Über den Stundenplan sprechen
-• We have maths on Monday. – Wir haben montags Mathe.
+• We have math on Monday. – Wir haben montags Mathe.
 • What's your first lesson on Friday? – It's art.
 • The first lesson starts at eight o'clock.
 • PE is after the break. – Sport ist nach der Pause.
-• My favourite subject is music. – Mein Lieblingsfach ist Musik.
+• My favorite subject is music. – Mein Lieblingsfach ist Musik.
 
 4️⃣ Places at school – Räume und Orte
 classroom – Klassenraum · canteen – Mensa · library – Bücherei · gym – Turnhalle · playground – Schulhof · science lab – Raum für Naturwissenschaften · music room – Musikraum · staff room – Lehrerzimmer · hall – Aula
@@ -221,26 +221,26 @@ classroom – Klassenraum · canteen – Mensa · library – Bücherei · gym �
 ❗ Typische Fehler
 • Tage mit ON: on Monday ✓ – „at Monday" ✗, „am Monday" ✗
 • gym ist die Turnhalle – NICHT das Gymnasium!
-• maths hat im britischen Englisch ein -s am Ende.
+• math – im britischen Englisch heißt es „maths“ (mit -s).
 • PE, RE und IT spricht man als einzelne Buchstaben.
 
 💡 Lerntipp: Schreibe deinen echten Stundenplan auf Englisch und hänge ihn über deinen Schreibtisch.`,
-ru:`📅 My timetable – расписание, предметы и школьные помещения
+ru:`📅 My schedule – расписание, предметы и школьные помещения
 
 1️⃣ Days of the week – дни недели (всегда с БОЛЬШОЙ буквы!)
 Monday · Tuesday · Wednesday · Thursday · Friday · Saturday · Sunday
 on Monday = в понедельник · on Mondays = по понедельникам
 
 2️⃣ School subjects – школьные предметы (Schulfächer)
-English · German · French · maths (математика, Mathe) · science (естествознание) · history (история, Geschichte) · geography (география, Erdkunde) · art (ИЗО, Kunst) · music · PE (физкультура, Sport) · RE (религия) · IT (информатика)
+English · German · French · math (математика, Mathe) · science (естествознание) · history (история, Geschichte) · geography (география, Erdkunde) · art (ИЗО, Kunst) · music · PE (физкультура, Sport) · RE (религия) · IT (информатика)
 Языки пишутся с большой буквы: English, German, French.
 
 3️⃣ Говорим о расписании (Stundenplan)
-• We have maths on Monday. – В понедельник у нас математика.
+• We have math on Monday. – В понедельник у нас математика.
 • What's your first lesson on Friday? – It's art. – Какой у тебя первый урок в пятницу? – ИЗО.
 • The first lesson starts at eight o'clock. – Первый урок начинается в восемь.
 • PE is after the break. – Физкультура после перемены.
-• My favourite subject is music. – Мой любимый предмет – музыка.
+• My favorite subject is music. – Мой любимый предмет – музыка.
 
 4️⃣ Places at school – помещения
 classroom – класс · canteen – столовая (Mensa) · library – библиотека · gym – спортзал (Turnhalle) · playground – школьный двор (Schulhof) · science lab – кабинет естествознания · music room – кабинет музыки · staff room – учительская (Lehrerzimmer) · hall – актовый зал (Aula)
@@ -249,26 +249,26 @@ classroom – класс · canteen – столовая (Mensa) · library – 
 ❗ Типичные ошибки
 • Дни – с ON: on Monday ✓ – «at Monday» ✗
 • gym – это спортзал, а НЕ гимназия (Gymnasium)!
-• maths в британском английском пишется с -s на конце.
+• math – в британском английском пишут «maths» (с -s).
 • PE, RE и IT читаются по буквам.
 
 💡 Совет: напиши своё настоящее расписание по-английски и повесь над столом.`,
-en:`📅 My timetable – days, school subjects and places at school
+en:`📅 My schedule – days, school subjects and places at school
 
 1️⃣ Days of the week (always with a CAPITAL letter!)
 Monday · Tuesday · Wednesday · Thursday · Friday · Saturday · Sunday
 on Monday = on that one day · on Mondays = every Monday
 
 2️⃣ School subjects
-English · German · French · maths · science · history · geography · art · music · PE (sport) · RE (religion) · IT (computers)
+English · German · French · math · science · history · geography · art · music · PE (sport) · RE (religion) · IT (computers)
 Languages have a capital letter: English, German, French.
 
-3️⃣ Talking about your timetable
-• We have maths on Monday.
+3️⃣ Talking about your schedule
+• We have math on Monday.
 • What's your first lesson on Friday? – It's art.
 • The first lesson starts at eight o'clock.
 • PE is after the break.
-• My favourite subject is music.
+• My favorite subject is music.
 
 4️⃣ Places at school
 classroom · canteen (you eat there) · library (books) · gym (PE lessons) · playground (for the breaks) · science lab · music room · staff room (for the teachers) · hall (for big meetings and shows)
@@ -277,30 +277,30 @@ classroom · canteen (you eat there) · library (books) · gym (PE lessons) · p
 ❗ Typical mistakes
 • Days take ON: on Monday ✓ – "at Monday" ✗
 • gym is the sports hall – it is NOT the German word "Gymnasium"!
-• maths ends in -s in British English.
+• math – British English says “maths” (with -s).
 • PE, RE and IT are spoken letter by letter.
 
-💡 Tip: write your real timetable in English and put it above your desk.`},
+💡 Tip: write your real schedule in English and put it above your desk.`},
 });
 addLessons([
-  ['lhTimetable',5,'english','My timetable: Fächer, Stundenplan & Schulräume','My timetable: предметы, расписание и школьные помещения','My timetable: subjects, days & places at school'],
+  ['lhTimetable',5,'english','My schedule: Fächer, Stundenplan & Schulräume','My schedule: предметы, расписание и школьные помещения','My schedule: subjects, days & places at school'],
 ]);
 addTests([
 { id:'lh5-timetable', grade:5, subject:'english', icon:'📅',
-  title:{de:'My timetable & my school',ru:'Моё расписание и моя школа',en:'My timetable & my school'},
+  title:{de:'My schedule & my school',ru:'Моё расписание и моя школа',en:'My schedule & my school'},
   desc:{de:'Wochentage, Schulfächer und Räume in der Schule',ru:'Дни недели, школьные предметы и помещения в школе',en:'Days of the week, school subjects and places at school'},
   qs:[
     {t:'match', q:'Verbinde die Orte in der Schule mit der deutschen Bedeutung:', tr:{ru:'Соедини школьные помещения с немецким переводом:',en:'Match the places at school with the German meaning:'},
       pairs:[['canteen','Mensa'],['library','Bücherei'],['gym','Turnhalle'],['playground','Schulhof'],['staff room','Lehrerzimmer']], h:'lhTimetable', pts:5},
     {t:'mc', q:'Which day is between Wednesday and Friday?', tr:{ru:'Какой день находится между Wednesday и Friday?',en:'Which day is between Wednesday and Friday?'}, opts:['Thursday','Tuesday','Saturday'], a:0, h:'lhTimetable', pts:1},
-    {t:'mc', q:'Which subject is it? You work with numbers and do sums.', tr:{ru:'Какой это предмет? Вы работаете с числами и считаете.',en:'Which subject is it? You work with numbers and do sums.'}, opts:['maths','art','music'], a:0, h:'lhTimetable', pts:1},
+    {t:'mc', q:'Which subject is it? You work with numbers and do sums.', tr:{ru:'Какой это предмет? Вы работаете с числами и считаете.',en:'Which subject is it? You work with numbers and do sums.'}, opts:['math','art','music'], a:0, h:'lhTimetable', pts:1},
     {t:'mc', q:'Where do the pupils eat lunch at school?', tr:{ru:'Где ученики обедают в школе?',en:'Where do the pupils eat lunch at school?'}, opts:['in the canteen','in the library','in the staff room'], a:0, h:'lhTimetable', pts:1},
     {t:'mc', q:'Welcher Satz ist richtig?', tr:{ru:'Какое предложение правильное?',en:'Which sentence is correct?'}, opts:['We have PE on Friday.','We have PE at Friday.','We have PE in Friday.'], a:0, h:'lhTimetable', pts:1},
     {t:'tf', q:'Richtig oder falsch?\nWochentage schreibt man im Englischen immer groß.', tr:{ru:'Верно или неверно? Дни недели в английском всегда пишутся с большой буквы.',en:'True or false? Days of the week always have a capital letter in English.'}, a:true, h:'lhTimetable', pts:1},
     {t:'text', q:'Welcher Tag kommt nach Tuesday? (auf Englisch)', tr:{ru:'Какой день идёт после Tuesday? (по-английски)',en:'Which day comes after Tuesday?'}, a:['Wednesday'], h:'lhTimetable', pts:1},
     {t:'mc', q:'In which subject do you paint and draw pictures?', tr:{ru:'На каком предмете рисуют красками и карандашами?',en:'In which subject do you paint and draw pictures?'}, opts:['art','history','geography'], a:0, h:'lhTimetable', pts:1},
     {t:'num', q:'Tom’s Friday:\n1 science · 2 science · 3 German · 4 music\nHow many science lessons does Tom have on Friday?', tr:{ru:'Пятница Тома: 1 science · 2 science · 3 German · 4 music. Сколько уроков science у Тома в пятницу?',en:'Tom’s Friday: 1 science · 2 science · 3 German · 4 music. How many science lessons does Tom have on Friday?'}, a:2, h:'lhTimetable', pts:1},
-    {t:'text', q:'Ergänze das fehlende Wort (= Schulfach):\nMy favourite ___ is music.', tr:{ru:'Вставь пропущенное слово (= школьный предмет): My favourite ___ is music.',en:'Fill in the missing word (= Schulfach): My favourite ___ is music.'}, a:['subject'], h:'lhTimetable', pts:1},
+    {t:'text', q:'Ergänze das fehlende Wort (= Schulfach):\nMy favorite ___ is music.', tr:{ru:'Вставь пропущенное слово (= школьный предмет): My favorite ___ is music.',en:'Fill in the missing word (= Schulfach): My favorite ___ is music.'}, a:['subject'], h:'lhTimetable', pts:1},
   ]},
 ]);
 Object.assign(COACH, {
@@ -308,24 +308,24 @@ Object.assign(COACH, {
     {t:'say', ico:'📅', de:`Gleich kannst du deinen Stundenplan auf Englisch erklären: welches Fach an welchem Tag – und wo in der Schule was ist.`,
                         ru:`Сейчас ты сможешь рассказать по-английски своё расписание: какой предмет в какой день – и где что находится в школе.`},
     {t:'flash', say:'en', q:'Schulfächer: Höre zu und sprich nach.', tr:{ru:'Школьные предметы: послушай и повтори.'}, cards:[
-      ['maths','Mathe – математика'],['science','Naturwissenschaften – естествознание'],['history','Geschichte – история'],
+      ['math','Mathe – математика'],['science','Naturwissenschaften – естествознание'],['history','Geschichte – история'],
       ['geography','Erdkunde – география'],['art','Kunst – ИЗО'],['PE','Sport – физкультура'],['RE','Religion – религия'],['IT','Informatik – информатика']]},
     {t:'match', q:'Was gehört zu welchem Fach?', tr:{ru:'Что относится к какому предмету?'},
-      pairs:[['maths','numbers'],['music','songs'],['PE','ball games'],['art','pictures'],['geography','maps']]},
+      pairs:[['math','numbers'],['music','songs'],['PE','ball games'],['art','pictures'],['geography','maps']]},
     {t:'say', ico:'🗓️', de:`Die Wochentage schreibst du immer groß. Für „am Montag“ brauchst du on: on Monday. Mit -s am Ende heißt es „jeden Montag“: on Mondays.`,
                         ru:`Дни недели всегда пишутся с большой буквы. «В понедельник» – с предлогом on: on Monday. С -s на конце – «по понедельникам»: on Mondays.`,
       ex:{de:`We have art on Tuesday.\nOn Fridays we have PE.`, ru:`We have art on Tuesday. (Во вторник у нас ИЗО.)\nOn Fridays we have PE. (По пятницам у нас физкультура.)`}},
     {t:'order', q:'Bringe die Wochentage in die richtige Reihenfolge. Beginne mit Monday.', tr:{ru:'Расставь дни недели по порядку. Начни с Monday.'},
       items:['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday']},
     {t:'spell', w:'Wednesday', say:'en', clue:{de:'Mittwoch (das erste d hörst du nicht!)', ru:'среда (первую d не слышно!)'}},
-    {t:'gap', q:'Setze die Wörter ein.', tr:{ru:'Вставь слова.'}, s:`We have maths {on} Monday. The first lesson {starts} at eight o'clock. My favourite {subject} is music.`, extra:['in','day'],
+    {t:'gap', q:'Setze die Wörter ein.', tr:{ru:'Вставь слова.'}, s:`We have math {on} Monday. The first lesson {starts} at eight o'clock. My favorite {subject} is music.`, extra:['in','day'],
       why:{de:'Tage stehen mit on. Eine Stunde „starts“ (beginnt). „subject“ ist das Schulfach.', ru:'Дни – с on. Урок «starts» (начинается). «subject» – школьный предмет.'}},
     {t:'say', ico:'🏫', de:`Jetzt die Räume. Achtung bei gym: Das ist die Turnhalle, nicht das Gymnasium!`,
                         ru:`Теперь помещения. Осторожно со словом gym: это спортзал, а не гимназия!`,
       ex:{de:`canteen – Mensa · library – Bücherei · gym – Turnhalle\nplayground – Schulhof · staff room – Lehrerzimmer · science lab – Raum für Naturwissenschaften`,
           ru:`canteen – столовая · library – библиотека · gym – спортзал\nplayground – школьный двор · staff room – учительская · science lab – кабинет естествознания`}},
     {t:'sort', q:'Ist das ein Fach oder ein Ort in der Schule?', tr:{ru:'Это предмет или место в школе?'},
-      cats:['subject 📘','place 🏫'], items:[['history',0],['canteen',1],['geography',0],['library',1],['maths',0],['gym',1],['art',0],['playground',1],['staff room',1]]},
+      cats:['subject 📘','place 🏫'], items:[['history',0],['canteen',1],['geography',0],['library',1],['math',0],['gym',1],['art',0],['playground',1],['staff room',1]]},
     {t:'mc', q:'Where can you find a lot of books at school?', tr:{ru:'Где в школе можно найти много книг?'}, opts:['in the library','in the canteen','in the gym'], a:0,
       hint:{de:'Dort leihst du Bücher aus. In der Mensa gibt es Essen, in der Turnhalle Bälle.', ru:'Там берут книги почитать. В столовой – еда, в спортзале – мячи.'},
       why:{de:'library = Bücherei. In der canteen isst du, in der gym hast du Sport.', ru:'library = библиотека. В canteen едят, в gym – физкультура.'}},
@@ -333,8 +333,8 @@ Object.assign(COACH, {
       why:{de:'gym ist die Turnhalle. Die Wörter sehen ähnlich aus, bedeuten aber etwas anderes.', ru:'gym – это спортзал. Слова похожи, но значат разное.'}},
     {t:'mark', q:'Tippe alle Wochentage an.', tr:{ru:'Нажми на все дни недели.'}, s:`On [*Tuesday] we have science and music. PE is on [*Thursday] and [*Friday].`,
       why:{de:'Tuesday, Thursday und Friday sind Tage. science, music und PE sind Fächer.', ru:'Tuesday, Thursday и Friday – дни. science, music и PE – предметы.'}},
-    {t:'mc', q:`Emma's Monday:\n1 English · 2 maths · break · 3 PE · 4 art\nWhat is Emma's first lesson after the break?`, tr:{ru:`Понедельник Эммы: 1 English · 2 maths · break · 3 PE · 4 art. Какой у Эммы первый урок после перемены?`},
-      opts:['PE','art','maths'], a:0,
+    {t:'mc', q:`Emma's Monday:\n1 English · 2 math · break · 3 PE · 4 art\nWhat is Emma's first lesson after the break?`, tr:{ru:`Понедельник Эммы: 1 English · 2 math · break · 3 PE · 4 art. Какой у Эммы первый урок после перемены?`},
+      opts:['PE','art','math'], a:0,
       hint:{de:'break = Pause. Schau, was direkt danach steht.', ru:'break = перемена. Посмотри, что стоит сразу после неё.'},
       why:{de:'Nach der break kommt Stunde 3: PE (Sport). Art ist erst die vierte Stunde.', ru:'После break идёт третий урок: PE (физкультура). Art – только четвёртый.'}},
   ],
@@ -611,7 +611,7 @@ addTests([
     {t:'num', q:'How many minutes does her school journey take?', tr:{ru:'Сколько минут занимает её дорога в школу?',en:'How many minutes does her school journey take?'}, a:15, h:'lhRoutine', pts:1},
     {t:'tf', q:'True or false?\nNora has lunch at home.', tr:{ru:'Верно или неверно? Нора обедает дома.',en:'True or false? Nora has lunch at home.'}, a:false, h:'lhRoutine', pts:1},
     {t:'mc', q:'What does Nora do after school?', tr:{ru:'Что Нора делает после школы?',en:'What does Nora do after school?'}, opts:['She does her homework.','She goes swimming.','She watches TV.'], a:0, h:'lhRoutine', pts:1},
-    {t:'mc', q:'What does she do in the evening?', tr:{ru:'Что она делает вечером?',en:'What does she do in the evening?'}, opts:['She reads a book.','She plays football.','She has a shower.'], a:0, h:'lhRoutine', pts:1},
+    {t:'mc', q:'What does she do in the evening?', tr:{ru:'Что она делает вечером?',en:'What does she do in the evening?'}, opts:['She reads a book.','She plays soccer.','She has a shower.'], a:0, h:'lhRoutine', pts:1},
     {t:'order', q:'Put Nora’s day in the right order:', tr:{ru:'Расставь день Норы по порядку:',en:'Put Nora’s day in the right order:'}, items:['She has a shower.','She has breakfast.','She goes to school.','She has lunch.','She goes to bed.'], h:'lhRoutine', pts:2},
   ]},
 ]);
@@ -661,8 +661,8 @@ free = frei, Zeit haben · busy = beschäftigt, keine Zeit
 
 2️⃣ Einen Vorschlag machen – drei Bausteine
 • Let's + Verb: Let's go to the park. – Lass uns in den Park gehen.
-• What about + -ing oder Nomen: What about playing football? · What about a pizza?
-• Why don't we + Verb: Why don't we watch a film? – Warum schauen wir nicht einen Film?
+• What about + -ing oder Nomen: What about playing soccer? · What about a pizza?
+• Why don't we + Verb: Why don't we watch a movie? – Warum schauen wir nicht einen Film?
 
 3️⃣ Ja sagen 👍
 • Good idea! / That's a great idea!
@@ -694,8 +694,8 @@ free = свободен · busy = занят
 
 2️⃣ Предложить что-то (Vorschlag) – три «кирпичика»
 • Let's + глагол: Let's go to the park. – Давай пойдём в парк.
-• What about + -ing или существительное: What about playing football? – Как насчёт футбола? · What about a pizza?
-• Why don't we + глагол: Why don't we watch a film? – Почему бы нам не посмотреть фильм?
+• What about + -ing или существительное: What about playing soccer? – Как насчёт футбола? · What about a pizza?
+• Why don't we + глагол: Why don't we watch a movie? – Почему бы нам не посмотреть фильм?
 
 3️⃣ Согласиться 👍
 • Good idea! / That's a great idea! – Хорошая идея! / Отличная идея!
@@ -727,8 +727,8 @@ free = you have time · busy = you have no time
 
 2️⃣ Making a suggestion – three building blocks
 • Let's + verb: Let's go to the park.
-• What about + -ing or a noun: What about playing football? · What about a pizza?
-• Why don't we + verb: Why don't we watch a film?
+• What about + -ing or a noun: What about playing soccer? · What about a pizza?
+• Why don't we + verb: Why don't we watch a movie?
 
 3️⃣ Saying yes 👍
 • Good idea! / That's a great idea!
@@ -763,34 +763,34 @@ addTests([
     {t:'match', q:'Verbinde den englischen Satz mit der deutschen Bedeutung:', tr:{ru:'Соедини английскую фразу с немецким переводом:',en:'Match the English sentence with the German meaning:'},
       pairs:[['Are you free on Saturday?','Hast du am Samstag Zeit?'],["Let's go swimming.",'Lass uns schwimmen gehen.'],["Sorry, I can't.",'Tut mir leid, ich kann nicht.'],["I'd love to.",'Sehr gern.']], h:'lhPlans', pts:4},
     {t:'mc', q:'Welcher Satz ist richtig?', tr:{ru:'Какое предложение правильное?',en:'Which sentence is correct?'}, opts:["Let's go to the cinema.","Let's to go to the cinema.","Let's going to the cinema."], a:0, h:'lhPlans', pts:1},
-    {t:'mc', q:'Setze ein:\nWhat about ___ football?', tr:{ru:'Вставь: What about ___ football?',en:'Fill in: What about ___ football?'}, opts:['playing','play','plays'], a:0, h:'lhPlans', pts:1},
+    {t:'mc', q:'Setze ein:\nWhat about ___ soccer?', tr:{ru:'Вставь: What about ___ soccer?',en:'Fill in: What about ___ soccer?'}, opts:['playing','play','plays'], a:0, h:'lhPlans', pts:1},
     {t:'mc', q:'Dein Freund fragt: „Are you free on Friday?“ Du hast keine Zeit. Was sagst du?', tr:{ru:'Друг спрашивает: „Are you free on Friday?“ У тебя нет времени. Что ты скажешь?',en:'Your friend asks: “Are you free on Friday?” You have no time. What do you say?'}, opts:["Sorry, I can't. I'm busy.","Yes, I'd love to.",'Good idea!'], a:0, h:'lhPlans', pts:1},
     {t:'tf', q:'Richtig oder falsch?\n„I’m busy.“ bedeutet „Ich habe Zeit.“', tr:{ru:'Верно или неверно? „I’m busy.“ значит «У меня есть время».',en:'True or false? “I’m busy.” means “I have time.”'}, a:false, h:'lhPlans', pts:1},
-    {t:'order', q:'Bringe die Wörter in die richtige Reihenfolge:', tr:{ru:'Поставь слова в правильном порядке:',en:'Put the words in the right order:'}, items:['Why',"don't",'we','watch','a film?'], h:'lhPlans', pts:2},
+    {t:'order', q:'Bringe die Wörter in die richtige Reihenfolge:', tr:{ru:'Поставь слова в правильном порядке:',en:'Put the words in the right order:'}, items:['Why',"don't",'we','watch','a movie?'], h:'lhPlans', pts:2},
     {t:'text', q:'Ergänze das fehlende Wort:\nAre you free ___ Saturday?', tr:{ru:'Вставь пропущенное слово: Are you free ___ Saturday?',en:'Fill in the missing word: Are you free ___ Saturday?'}, a:['on'], h:'lhPlans', pts:1},
     {t:'mc', q:'Du findest den Vorschlag deiner Freundin toll. Was sagst du?', tr:{ru:'Тебе очень нравится предложение подруги. Что ты скажешь?',en:'You love your friend’s suggestion. What do you say?'}, opts:["That's a great idea!","I'm not sure.","Sorry, I'm busy."], a:0, h:'lhPlans', pts:1},
   ]},
 { id:'lh5-plans-dialogue', grade:5, subject:'english', icon:'💬',
-  title:{de:'Dialogue: Plans for Saturday',ru:'Диалог: планы на субботу',en:'Dialogue: Plans for Saturday'},
+  title:{de:'Dialog: Plans for Saturday',ru:'Диалог: планы на субботу',en:'Dialog: Plans for Saturday'},
   desc:{de:'Ein Gespräch verstehen: Zwei Freunde verabreden sich',ru:'Понять разговор: двое друзей договариваются о встрече',en:'Understanding a conversation: two friends make plans'},
   reading:{title:'Plans for Saturday',
     text:`Jack: Hi Ruby! Are you free on Saturday?
 Ruby: Hi Jack. In the morning I have a swimming lesson. What about the afternoon?
 Jack: Great. Let's go to the park and play table tennis.
 Ruby: I'm not sure. It's too cold for the park. Why don't we go to the cinema?
-Jack: Good idea! There is a new film about a dog.
+Jack: Good idea! There is a new movie about a dog.
 Ruby: I'd love to see it. Where can we meet?
 Jack: Let's meet at the bus stop at half past two.
 Ruby: OK, see you then!`},
   qs:[
     {t:'mc', q:'When is Ruby busy on Saturday?', tr:{ru:'Когда Руби занята в субботу?',en:'When is Ruby busy on Saturday?'}, opts:['in the morning','in the afternoon','in the evening'], a:0, h:'lhPlans', pts:1},
-    {t:'mc', q:'What is Jack’s first idea?', tr:{ru:'Какая первая идея у Джека?',en:'What is Jack’s first idea?'}, opts:['table tennis in the park','a film at the cinema','a swimming lesson'], a:0, h:'lhPlans', pts:1},
+    {t:'mc', q:'What is Jack’s first idea?', tr:{ru:'Какая первая идея у Джека?',en:'What is Jack’s first idea?'}, opts:['table tennis in the park','a movie at the cinema','a swimming lesson'], a:0, h:'lhPlans', pts:1},
     {t:'mc', q:'Why doesn’t Ruby want to go to the park?', tr:{ru:'Почему Руби не хочет идти в парк?',en:'Why doesn’t Ruby want to go to the park?'}, opts:['It is too cold.','It is too far.','She doesn’t like table tennis.'], a:0, h:'lhPlans', pts:1},
     {t:'mc', q:'Where do Jack and Ruby go in the end?', tr:{ru:'Куда в итоге идут Джек и Руби?',en:'Where do Jack and Ruby go in the end?'}, opts:['to the cinema','to the park','to the swimming pool'], a:0, h:'lhPlans', pts:1},
     {t:'mc', q:'Where do they meet?', tr:{ru:'Где они встречаются?',en:'Where do they meet?'}, opts:['at the bus stop','at the cinema','at school'], a:0, h:'lhPlans', pts:1},
     {t:'text', q:'What time do they meet?\nAt half past ___ . (ein Wort)', tr:{ru:'Во сколько они встречаются? At half past ___ . (одно слово)',en:'What time do they meet? At half past ___ . (one word)'}, a:['two','2'], h:'lhPlans', pts:1},
-    {t:'tf', q:'True or false?\nThe new film is about a cat.', tr:{ru:'Верно или неверно? Новый фильм – про кошку.',en:'True or false? The new film is about a cat.'}, a:false, h:'lhPlans', pts:1},
-    {t:'mc', q:'Welcher Satz aus dem Gespräch ist ein Vorschlag?', tr:{ru:'Какая фраза из разговора – предложение что-то сделать?',en:'Which sentence from the dialogue is a suggestion?'}, opts:["Why don't we go to the cinema?","I'm not sure.",'OK, see you then!'], a:0, h:'lhPlans', pts:1},
+    {t:'tf', q:'True or false?\nThe new movie is about a cat.', tr:{ru:'Верно или неверно? Новый фильм – про кошку.',en:'True or false? The new movie is about a cat.'}, a:false, h:'lhPlans', pts:1},
+    {t:'mc', q:'Welcher Satz aus dem Gespräch ist ein Vorschlag?', tr:{ru:'Какая фраза из разговора – предложение что-то сделать?',en:'Which sentence from the dialog is a suggestion?'}, opts:["Why don't we go to the cinema?","I'm not sure.",'OK, see you then!'], a:0, h:'lhPlans', pts:1},
   ]},
 ]);
 Object.assign(COACH, {
@@ -805,17 +805,17 @@ Object.assign(COACH, {
       ["Sorry, I can't.",'Tut mir leid, ich kann nicht. – Извини, не могу.'],
       ["I'm busy.",'Ich habe keine Zeit. – Я занят.']]},
     {t:'sort', q:'Ist das eine Zusage oder eine Absage?', tr:{ru:'Это согласие или отказ?'},
-      cats:['yes 👍','no 👎'], items:[['Good idea!',0],["Sorry, I can't.",1],["I'd love to.",0],["I'm busy on Friday.",1],["That's a great idea!",0],['Sorry, I have football then.',1],['OK, see you then!',0]]},
+      cats:['yes 👍','no 👎'], items:[['Good idea!',0],["Sorry, I can't.",1],["I'd love to.",0],["I'm busy on Friday.",1],["That's a great idea!",0],['Sorry, I have soccer then.',1],['OK, see you then!',0]]},
     {t:'say', ico:'💡', de:`Für Vorschläge gibt es drei Bausteine: Let's + Verb · What about + Verb mit -ing · Why don't we + Verb.`,
                         ru:`Чтобы что-то предложить, есть три «кирпичика»: Let's + глагол · What about + глагол с -ing · Why don't we + глагол.`,
       ex:{de:`Let's play chess.\nWhat about playing chess?\nWhy don't we play chess?`, ru:`Let's play chess. (Давай сыграем в шахматы.)\nWhat about playing chess? (Как насчёт шахмат?)\nWhy don't we play chess? (Почему бы нам не сыграть в шахматы?)`}},
     {t:'mc', q:'Setze ein: Let’s ___ a pizza.', tr:{ru:'Вставь: Let’s ___ a pizza.'}, opts:['make','to make','making'], a:0,
       hint:{de:'Nach Let’s steht das Verb ganz „nackt“.', ru:'После Let’s глагол стоит «голый», без добавок.'},
       why:{de:'Nach Let’s kommt die Grundform ohne to und ohne -ing: Let’s make …', ru:'После Let’s идёт начальная форма без to и без -ing: Let’s make …'}},
-    {t:'gap', q:'Setze die Wörter ein.', tr:{ru:'Вставь слова.'}, s:`{Let's} go to the park. What {about} playing football there? Or why {don't} we go swimming?`, extra:['Let','not'],
+    {t:'gap', q:'Setze die Wörter ein.', tr:{ru:'Вставь слова.'}, s:`{Let's} go to the park. What {about} playing soccer there? Or why {don't} we go swimming?`, extra:['Let','not'],
       why:{de:'Let’s go … · What about …-ing? · Why don’t we …? – die drei Bausteine für Vorschläge.', ru:'Let’s go … · What about …-ing? · Why don’t we …? – три «кирпичика» для предложений.'}},
     {t:'order', q:'Baue den Vorschlag: „Wie wäre es, ins Kino zu gehen?“', tr:{ru:'Собери предложение: «Как насчёт того, чтобы пойти в кино?»'}, items:['What','about','going','to','the cinema?']},
-    {t:'mark', q:'Tippe alle Vorschläge an.', tr:{ru:'Нажми на все фразы, где что-то предлагают.'}, s:`[*Let's play chess.] [I'm busy on Monday.] [*What about a film?] [See you then!] [*Why don't we meet at four?]`,
+    {t:'mark', q:'Tippe alle Vorschläge an.', tr:{ru:'Нажми на все фразы, где что-то предлагают.'}, s:`[*Let's play chess.] [I'm busy on Monday.] [*What about a movie?] [See you then!] [*Why don't we meet at four?]`,
       why:{de:'Vorschläge erkennst du an Let’s, What about und Why don’t we.', ru:'Предложение узнаёшь по Let’s, What about и Why don’t we.'}},
     {t:'say', ico:'📍', de:`Zum Schluss macht ihr Ort und Zeit aus. Der Tag steht mit on, die Uhrzeit mit at.`,
                         ru:`В конце договариваются о месте и времени. День – с on, время – с at.`,
@@ -897,7 +897,7 @@ beach – пляж · sea – море · sand – песок · wave – вол
 💡 Запомни: прошедшее = -ED (у правильных глаголов). В 6 классе добавятся вопросы с did и много других неправильных глаголов.`,
 en:`🏖️ Yesterday at the beach – first steps in the simple past
 
-Use the simple past for things that are over: yesterday, last week, on holiday.
+Use the simple past for things that are over: yesterday, last week, on vacation.
 
 1️⃣ Signal words – they tell you it is the past
 yesterday · last week · last summer · two days ago
@@ -936,7 +936,7 @@ addTests([
   qs:[
     {t:'mc', q:'Setze ein:\nYesterday I ___ at the beach.', tr:{ru:'Вставь: Yesterday I ___ at the beach.',en:'Fill in: Yesterday I ___ at the beach.'}, opts:['was','were','am'], a:0, h:'lhYesterday', pts:1},
     {t:'mc', q:'Setze ein:\nMy friends ___ at the beach, too.', tr:{ru:'Вставь: My friends ___ at the beach, too.',en:'Fill in: My friends ___ at the beach, too.'}, opts:['were','was','is'], a:0, h:'lhYesterday', pts:1},
-    {t:'mc', q:'Setze ein:\nLast Saturday we ___ football on the sand.', tr:{ru:'Вставь: Last Saturday we ___ football on the sand.',en:'Fill in: Last Saturday we ___ football on the sand.'}, opts:['played','play','plays'], a:0, h:'lhYesterday', pts:1},
+    {t:'mc', q:'Setze ein:\nLast Saturday we ___ soccer on the sand.', tr:{ru:'Вставь: Last Saturday we ___ soccer on the sand.',en:'Fill in: Last Saturday we ___ soccer on the sand.'}, opts:['played','play','plays'], a:0, h:'lhYesterday', pts:1},
     {t:'match', q:'Verbinde das Verb mit seiner Vergangenheitsform:', tr:{ru:'Соедини глагол с его формой прошедшего времени:',en:'Match the verb with its past form:'},
       pairs:[['go','went'],['see','saw'],['have','had'],['find','found']], h:'lhYesterday', pts:4},
     {t:'tf', q:'Richtig oder falsch?\nIm simple past bekommt das Verb bei he/she ein -s („she playeds“).', tr:{ru:'Верно или неверно? В simple past глагол с he/she получает -s («she playeds»).',en:'True or false? In the simple past the verb gets an -s with he/she (“she playeds”).'}, a:false, h:'lhYesterday', pts:1},
@@ -955,7 +955,7 @@ addTests([
   qs:[
     {t:'mc', q:'When were Ella and Oscar at the beach?', tr:{ru:'Когда Элла и Оскар были на пляже?',en:'When were Ella and Oscar at the beach?'}, opts:['last Sunday','last Saturday','yesterday morning'], a:0, h:'lhYesterday', pts:1},
     {t:'mc', q:'Who was at the beach with the children?', tr:{ru:'Кто был на пляже вместе с детьми?',en:'Who was at the beach with the children?'}, opts:['their grandma','their dad','their teacher'], a:0, h:'lhYesterday', pts:1},
-    {t:'mc', q:'The weather was …', tr:{ru:'Погода была …',en:'The weather was …'}, opts:['warm and sunny.','cold and windy.','wet and grey.'], a:0, h:'lhYesterday', pts:1},
+    {t:'mc', q:'The weather was …', tr:{ru:'Погода была …',en:'The weather was …'}, opts:['warm and sunny.','cold and windy.','wet and gray.'], a:0, h:'lhYesterday', pts:1},
     {t:'mc', q:'The children collected …', tr:{ru:'Дети собирали …',en:'The children collected …'}, opts:['shells.','stones.','crabs.'], a:0, h:'lhYesterday', pts:1},
     {t:'tf', q:'True or false?\nIt was very windy, so Oscar’s kite was high in the sky.', tr:{ru:'Верно или неверно? Было очень ветрено, и змей Оскара летал высоко в небе.',en:'True or false? It was very windy, so Oscar’s kite was high in the sky.'}, a:false, h:'lhYesterday', pts:1},
     {t:'mc', q:'The seagull saw their …', tr:{ru:'Чайка увидела их …',en:'The seagull saw their …'}, opts:['sandwiches.','shells.','ball.'], a:0, h:'lhYesterday', pts:1},
@@ -1012,7 +1012,7 @@ Object.assign(VIDEOS, {
   lhRoutine:{ de:[['Talking about daily routines – Tagesablauf auf Englisch beschreiben (Lernsnacks Englisch)','https://www.youtube.com/watch?v=Rfnx6RMTSgM'],
                   ['My Day – Daily Routine from morning to night (English Singsing, auf Englisch)','https://www.youtube.com/watch?v=qD1pnquN_DM']]},
   lhPlans:{ de:[['Making Suggestions (Tom’s Magic English, auf Englisch)','https://www.youtube.com/watch?v=m0NXnEOVipo'],
-                ['[Suggestion] Let’s go camping – Easy Dialogue (English Singsing, auf Englisch)','https://www.youtube.com/watch?v=K-PhaYDMdA4']]},
+                ['[Suggestion] Let’s go camping – Easy Dialog (English Singsing, auf Englisch)','https://www.youtube.com/watch?v=K-PhaYDMdA4']]},
   lhYesterday:{ de:[['Das simple past – einfach erklärt (Einfach Englisch)','https://www.youtube.com/watch?v=BdZAjRlt8kI'],
                     ['Simple past: positive and negative statements (Cornelsen Verlag)','https://www.youtube.com/watch?v=jOcKN0NUBGE']]},
 });

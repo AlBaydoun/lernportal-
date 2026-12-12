@@ -11,7 +11,7 @@ Object.assign(I18N, {
   hello:{de:'Hallo',ru:'Привет',en:'Hi'},
   lvl:{de:'Level',ru:'Уровень',en:'Level'},
   streakDays:{de:'Tage in Folge',ru:'дней подряд',en:'day streak'},
-  practisedToday:{de:'Min geübt',ru:'мин занятий',en:'min practised'},
+  practisedToday:{de:'Min geübt',ru:'мин занятий',en:'min practiced'},
   gadgetCore:{de:'Gadget-Zeit heute',ru:'Время гаджетов сегодня',en:'Gadget time today'},
   bonusToday:{de:'Bonus heute',ru:'Бонус сегодня',en:'Bonus today'},
   missionTitle:{de:'Deine Mission heute',ru:'Твоя миссия на сегодня',en:'Your mission today'},
@@ -25,7 +25,7 @@ Object.assign(I18N, {
   ms_go:{de:'Los',ru:'Старт',en:'Go'},
   ms_done:{de:'Geschafft',ru:'Готово',en:'Done'},
   ms_allDone:{de:'Mission geschafft! Dein Atomkern ist geladen.',ru:'Миссия выполнена! Ядро заряжено.',en:'Mission complete! Your core is charged.'},
-  ms_none:{de:'Heute ist kein Test mehr frei. Frag Papa nach neuen Versuchen oder übe in den Lektionen.',ru:'Сегодня свободных тестов нет. Попроси у папы новые попытки или занимайся по урокам.',en:'No test is free today. Ask dad for new attempts or practise in the lessons.'},
+  ms_none:{de:'Heute ist kein Test mehr frei. Frag Papa nach neuen Versuchen oder übe in den Lektionen.',ru:'Сегодня свободных тестов нет. Попроси у папы новые попытки или занимайся по урокам.',en:'No test is free today. Ask dad for new attempts or practice in the lessons.'},
   moreToday:{de:'Auch heute dran',ru:'Ещё на сегодня',en:'Also up today'},
   moreSub:{de:'Zwei andere Fächer – freiwillig, bringt XP und Gadget-Zeit.',ru:'Два других предмета – по желанию, дают XP и время.',en:'Two other subjects – optional, earns XP and gadget time.'},
   weekTitle:{de:'Deine Woche',ru:'Твоя неделя',en:'Your week'},
@@ -41,7 +41,7 @@ Object.assign(I18N, {
   tier_goldW:{de:'Gold-Dreh',ru:'Золотое вращение',en:'Gold spin'},
   tier_megaW:{de:'Mega-Dreh',ru:'Мега-вращение',en:'Mega spin'},
   blitz:{de:'Blitz-Runde',ru:'Блиц-раунд',en:'Blitz round'},
-  blitzSub:{de:'60 Sekunden Kopfrechnen',ru:'60 секунд устного счёта',en:'60 seconds of mental maths'},
+  blitzSub:{de:'60 Sekunden Kopfrechnen',ru:'60 секунд устного счёта',en:'60 seconds of mental math'},
   blitzBest:{de:'Rekord',ru:'Рекорд',en:'Best'},
   blitzOver:{de:'Zeit um!',ru:'Время вышло!',en:'Time is up!'},
   blitzRight:{de:'richtig',ru:'верно',en:'correct'},
@@ -585,7 +585,7 @@ function renderToday(){
   const mins = gadgetToday();
   const bonus = bonusMinutesFor(todayKey());
   const done = m ? [m.done.l, m.done.w, m.done.t] : [false,false,false];
-  const dateStr = new Date().toLocaleDateString(LANG==='ru'?'ru-RU':LANG==='en'?'en-GB':'de-DE', {weekday:'long', day:'numeric', month:'long'});
+  const dateStr = new Date().toLocaleDateString(LANG==='ru'?'ru-RU':LANG==='en'?'en-US':'de-DE', {weekday:'long', day:'numeric', month:'long'});
   let mission = `<p class="soft-note">${t('ms_none')}</p>`, more = '';
   if(m){
     const test = testById(m.test);

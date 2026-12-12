@@ -55,13 +55,13 @@ ru:`🧒 Права детей – Конвенция ООН о правах р�
 en:`🧒 Children's rights – the UN Convention on the Rights of the Child
 • On 20 November 1989 the United Nations (UN) adopted the CONVENTION ON THE RIGHTS OF THE CHILD (Kinderrechtskonvention). It applies to everyone UNDER 18. Almost every country in the world has signed – Germany in 1992.
 • The rights fall into 3 groups:
-  1. PROTECTION RIGHTS (Schutzrechte): protection from violence, from exploitation (child labour), in war and when fleeing; protection of privacy.
+  1. PROTECTION RIGHTS (Schutzrechte): protection from violence, from exploitation (child labor), in war and when fleeing; protection of privacy.
   2. PROVISION RIGHTS (Förderrechte): the right to health, education (school), play and free time, parental care, special help for children with disabilities.
   3. PARTICIPATION RIGHTS (Beteiligungsrechte): the right to say your opinion, to get information and to take part in decisions.
 • Basic principle: ALL children have the SAME rights – wherever they come from, whatever their language, religion or gender.
 • In Germany children also have the right to be brought up WITHOUT VIOLENCE (since 2000). Hitting is forbidden.
 • UNICEF is the UN children's fund.
-⚠️ A right is not a wish: there is a right to free time, but no "right to a mobile phone".
+⚠️ A right is not a wish: there is a right to free time, but no "right to a cell phone".
 ☎️ Help: "Nummer gegen Kummer" 116 111 (free, anonymous).`},
 
 sxFamilie:{
@@ -100,7 +100,7 @@ en:`👨‍👩‍👧 Family and sharing the chores
   – foster and adoptive families, rainbow families (two mums or two dads)
   No type is "better" – what matters is being there for each other.
 • JOBS of a family: give security and love, provide (food, home, clothes), bring up children (rules, values), help in hard times.
-• SHARING CHORES (Aufgabenverteilung): a household means lots of work (cooking, cleaning, shopping, washing, taking out the rubbish). It is FAIR when everyone helps according to age and time – not just one person. A chore plan helps.
+• SHARING CHORES (Aufgabenverteilung): a household means lots of work (cooking, cleaning, shopping, washing, taking out the trash). It is FAIR when everyone helps according to age and time – not just one person. A chore plan helps.
 • ROLE MODEL / STEREOTYPE (Rollenbild): a fixed idea of what is "typical for men" or "typical for women". In the past: father earns the money, mother does the housework. Today many couples share job and housework.
 • FAMILY COUNCIL (Familienrat): everyone sits together, each person may give an opinion, then you look for a solution together.
 💡 Children have rights – and duties too: helping at home is one of them.`},
@@ -133,13 +133,13 @@ ru:`🏛️ Демократия в общине (Gemeinde)
 en:`🏛️ Democracy in the municipality (Gemeinde)
 • The MUNICIPALITY (village or town) is the smallest political unit: municipality → district (Kreis) → federal state (Bundesland) → federation (Bund). Example: city of Paderborn → district of Paderborn → North Rhine-Westphalia → Germany.
 • JOBS of the municipality:
-  – compulsory tasks (Pflichtaufgaben): school buildings, rubbish collection, water and sewage, fire brigade, local roads
-  – voluntary tasks (if there is money): swimming pool, library, sports grounds, playgrounds, theatre, youth club
+  – compulsory tasks (Pflichtaufgaben): school buildings, trash collection, water and sewage, fire brigade, local roads
+  – voluntary tasks (if there is money): swimming pool, library, sports grounds, playgrounds, theater, youth club
 • WHO DECIDES?
   – The COUNCIL (Stadtrat/Gemeinderat) is the town's "parliament". It debates and DECIDES, e.g. the budget (Haushalt – what the money is spent on).
   – The MAYOR (Bürgermeister/in) heads the administration (Verwaltung) in the TOWN HALL (Rathaus), carries out the decisions and represents the town.
   Both are elected directly by the citizens in the local election (Kommunalwahl) – in NRW every 5 years; you may vote from age 16.
-• WHERE DOES THE MONEY COME FROM? Taxes (e.g. trade tax, property tax), fees (e.g. for rubbish) and money from the state and the federation.
+• WHERE DOES THE MONEY COME FROM? Taxes (e.g. trade tax, property tax), fees (e.g. for trash) and money from the state and the federation.
 • TAKING PART without the right to vote: children's and youth parliament, a letter or request to the mayor, collecting signatures, a citizens' initiative (Bürgerinitiative). Adults can vote directly in a local referendum (Bürgerentscheid).
 💡 Remember: the council decides – the administration with the mayor carries it out.`},
 
@@ -171,14 +171,14 @@ ru:`💶 Деньги – карманные деньги, потребност�
 en:`💶 Handling money – pocket money, needs, advertising
 • NEEDS (Bedürfnisse) are what people need or would like to have.
   – BASIC NEEDS (Grundbedürfnisse, necessary for life): food, drink, clothes, a home, sleep.
-  – WANTS / luxuries (Wünsche): a new phone, brand trainers, sweets.
+  – WANTS / luxuries (Wünsche): a new phone, brand sneakers, candy.
   – Some things cannot be bought: friendship, love, safety.
 • Money is SCARCE – you can spend each euro only once. So: think first, then buy.
 • POCKET MONEY (Taschengeld) is voluntary (no law demands it). It teaches you to plan your money. Children from age 7 may buy small things with their own pocket money ("Taschengeldparagraf").
 • PLAN: INCOME (Einnahmen) − SPENDING (Ausgaben) = what is left. Example: got €20, spent €12 → €8 left.
 • SAVING (sparen): set a goal and put something aside regularly. Example: goal €36, you save €4 a week → 36 : 4 = 9 weeks.
 • DEBT (Schulden): borrowed money must be paid back – saving is better than borrowing.
-• ADVERTISING (Werbung) wants you to buy. Tricks: stars and influencers, catchy songs, "Today only!", sweets at the checkout, beautiful pictures. Adverts show only the good sides.
+• ADVERTISING (Werbung) wants you to buy. Tricks: stars and influencers, catchy songs, "Today only!", candy at the checkout, beautiful pictures. Adverts show only the good sides.
 💡 Before buying ask: Do I really need it? Is it cheaper elsewhere (compare prices)? Do I have enough money?`},
 
 sxMedien:{
@@ -393,7 +393,7 @@ en:`🪨 The Stone Age – from hunter to farmer
   – FARMING (Ackerbau) and KEEPING ANIMALS (Viehzucht: cattle, sheep, goats, pigs): producing food themselves, keeping STORES.
   – New: polished stone axes, POTTERY, weaving, later the wheel and the plough.
 • This change is called the NEOLITHIC REVOLUTION. It began in the Near East and took thousands of years.
-  Results: more people, property, division of labour – but also more work and quarrels over land.
+  Results: more people, property, division of labor – but also more work and quarrels over land.
 💡 Old Stone Age = move around and take from nature · New Stone Age = stay and produce yourself.`},
 
 sxMetallzeit:{
@@ -418,7 +418,7 @@ ru:`⚒️ Эпохи металлов – медь, бронза, железо 
 en:`⚒️ The Metal Ages – copper, bronze, iron and Ötzi
 • After the Stone Age people learned to smelt METAL from ore. Advantage: metal can be CAST, forged, sharpened and melted down again.
 • Order: stone → COPPER (soft) → BRONZE → IRON.
-• BRONZE AGE (Central Europe about 2200–800 BC): BRONZE = COPPER + TIN (about 9 parts copper, 1 part tin). It is harder than copper: axes, swords, jewellery.
+• BRONZE AGE (Central Europe about 2200–800 BC): BRONZE = COPPER + TIN (about 9 parts copper, 1 part tin). It is harder than copper: axes, swords, jewelry.
   Copper and tin were found in only a few places → LONG-DISTANCE TRADE (also in salt and amber).
 • IRON AGE (from about 800 BC, e.g. the Celts): iron ore is found almost everywhere and iron is harder – but you need much hotter furnaces. Iron ploughs and sickles made field work easier.
 • RESULTS: new JOBS (miner, smith, trader) – no longer everyone is a farmer (specialisation). Some became rich and powerful (princely graves, fortified settlements).
@@ -449,7 +449,7 @@ ru:`🏺 Древний Египет – высокая культура на Н
 • ВЕРА: много богов (Ра, Осирис, Исида, Анубис) и жизнь после смерти. Поэтому умерших превращали в МУМИЮ и клали в гробницу вещи.
 💡 Без Нила нет зерна – без зерна нет государства.`,
 en:`🏺 Ancient Egypt – an advanced civilisation on the Nile
-• From about 3000 BC one of the first ADVANCED CIVILISATIONS (Hochkultur: state, writing, cities, division of labour) grew up on the NILE.
+• From about 3000 BC one of the first ADVANCED CIVILISATIONS (Hochkultur: state, writing, cities, division of labor) grew up on the NILE.
 • THE NILE: all around is desert. Every year the Nile flooded (Nilschwemme) and left fertile MUD behind: "Egypt is a gift of the Nile."
   The Egyptians built canals for IRRIGATION, kept stores, measured the fields and developed a CALENDAR of 365 days.
 • THE PHARAOH was king and at the same time regarded as a GOD. All the land belonged to him.
@@ -457,7 +457,7 @@ en:`🏺 Ancient Egypt – an advanced civilisation on the Nile
   pharaoh → vizier (highest official), officials and priests → SCRIBES (Schreiber) → craftsmen and traders → FARMERS (the vast majority) → servants and slaves.
 • HIEROGLYPHS ("sacred signs"): picture writing with hundreds of signs, written on PAPYRUS. Only scribes could read them. Champollion deciphered them in 1822 using the Rosetta Stone.
 • PYRAMIDS are TOMBS of the pharaohs. The biggest: the pyramid of Cheops (Khufu) at Giza (about 2600 BC, almost 150 m high). They were built by workers and farmers – mainly during the Nile flood, when the fields were under water.
-• BELIEF: many gods (Re, Osiris, Isis, Anubis) and a life after death. So the dead were preserved as a MUMMY and given grave goods.
+• BELIEF: many gods (Re, Osiris, Isis, Anubis) and a life after death. So the dead were preserved as a MOMMY and given grave goods.
 💡 No Nile, no grain – no grain, no state.`},
 
 sxGriechen:{
@@ -488,8 +488,8 @@ en:`🏛️ Ancient Greece – polis, democracy, Olympia
   In the ASSEMBLY (Volksversammlung) every CITIZEN could speak and vote. But citizens were only free adult men from Athens. Women, slaves and foreigners could NOT take part – that is, the majority.
   In an OSTRACISM (Scherbengericht) the citizens could banish a man who had become too powerful for 10 years.
 • SPARTA – the warrior state: two kings, strict order. Boys entered tough communal training as soldiers at age 7. The conquered HELOTS had to work the fields.
-• OLYMPIC GAMES: from 776 BC every 4 years in OLYMPIA in honour of Zeus. Only free Greek men could take part. During the games there was a truce. The winner received a wreath of olive branches. In 1896 the modern games began in Athens.
-• LEGACY: theatre, philosophy (Socrates), mathematics (Pythagoras), architecture (columns, temples).
+• OLYMPIC GAMES: from 776 BC every 4 years in OLYMPIA in honor of Zeus. Only free Greek men could take part. During the games there was a truce. The winner received a wreath of olive branches. In 1896 the modern games began in Athens.
+• LEGACY: theater, philosophy (Socrates), mathematics (Pythagoras), architecture (columns, temples).
 💡 Democracy then: direct, but only for a few. Today: for all adult citizens.`},
 
 sxRom:{
@@ -646,7 +646,7 @@ en:`🔡 Coding – ASCII and pixel graphics
   ASCII knows only 128 characters. For ä, ö, ü, Cyrillic letters and emojis there is the big UNICODE.
 • PICTURES – PIXEL GRAPHICS: a picture is a grid of small squares, the PIXELS. A number is stored for each pixel.
   – Black-and-white picture: 1 bit per pixel, e.g. 0 = white, 1 = black.
-  – Colour picture: three values per pixel for RED, GREEN, BLUE (RGB), each from 0 to 255.
+  – Color picture: three values per pixel for RED, GREEN, BLUE (RGB), each from 0 to 255.
 • RESOLUTION (Auflösung) = width × height in pixels. An 8 × 8 picture has 64 pixels.
   More pixels → sharper picture but bigger file. Enlarge a pixel picture a lot and you see "steps".
 💡 Calculate: number of pixels = width · height. Black-and-white needs as many bits as pixels.`},
@@ -824,7 +824,7 @@ ru:`📝 Текстовый редактор и презентация
 💡 Часто сохраняй (Strg + S) и давай файлу понятное имя.`,
 en:`📝 Word processing and presentations
 • WORD PROCESSING (e.g. Word, LibreOffice Writer): writing, designing, saving and printing texts.
-  – CHARACTER FORMAT: font, font size (in points, pt), bold (fett), italic (kursiv), underlined, colour.
+  – CHARACTER FORMAT: font, font size (in points, pt), bold (fett), italic (kursiv), underlined, color.
   – PARAGRAPH FORMAT: left-aligned, centred, right-aligned, justified (Blocksatz); line spacing; bullet list.
   – The ENTER key starts a new PARAGRAPH. At the end of a line just keep typing – the line break comes automatically.
   – SELECT first, then format!
@@ -835,7 +835,7 @@ en:`📝 Word processing and presentations
   – LITTLE text: key points instead of full sentences
   – BIG font (at least 24 pt), good contrast (dark on light)
   – one topic per slide, fitting pictures (name the source!)
-  – go easy on animations and colours
+  – go easy on animations and colors
 • When presenting: speak freely, look at the audience – do not read the slide aloud.
 💡 Save often (Ctrl + S) and give the file a clear name.`},
 
@@ -951,14 +951,14 @@ ru:`🤖 Искусственный интеллект (Künstliche Intelligenz,
 • ПРАВИЛА: результаты всегда ПРОВЕРЯЙ · не вводи личные данные · честно говори, если помогал ИИ · думай сам!
 💡 ИИ ничего не «понимает» и не чувствует – он вычисляет, что вероятнее всего подходит.`,
 en:`🤖 Artificial intelligence (AI; German: KI)
-• AI means computer programs that solve tasks for which people need their minds: understanding language, recognising pictures, writing texts, translating.
+• AI means computer programs that solve tasks for which people need their minds: understanding language, recognizing pictures, writing texts, translating.
 • NORMAL PROGRAM: a human writes all the rules.
   MACHINE LEARNING: the computer finds the rules ITSELF – from a great many examples, the TRAINING DATA.
 • HOW AN AI LEARNS (example dog or cat):
   1. TRAINING: it gets thousands of pictures, each labelled "dog" or "cat".
   2. It looks for PATTERNS (ear shape, snout …).
   3. TEST: it is shown NEW pictures and you check how often it is right.
-• The data decide: bad or one-sided training data → bad results. If the AI only knows white cats, it may not recognise a black one. Such a distortion is called BIAS.
+• The data decide: bad or one-sided training data → bad results. If the AI only knows white cats, it may not recognize a black one. Such a distortion is called BIAS.
 • AI IN EVERYDAY LIFE: voice assistant, translator, video recommendations, face unlock on the phone, chatbots, spam filter, navigation.
 • OPPORTUNITIES: helps doctors detect illnesses, translates, reads aloud to blind people, takes over boring work.
 • RISKS: AI makes MISTAKES and can invent things that sound convincing · DEEPFAKES (faked pictures, videos, voices) · data protection · prejudices from the data · high electricity use.
@@ -1259,22 +1259,22 @@ ru:`🎨 Учение о цвете – цветовой круг Иттена
   ХОЛОДНЫЕ (kalte Farben): синий, сине-зелёный, сине-фиолетовый (вода, лёд) – кажутся далёкими и спокойными.
 • БЕЛЫМ цвет осветляют (aufhellen), ЧЁРНЫМ затемняют (abdunkeln). Чёрный, белый и серый – АХРОМАТИЧЕСКИЕ (unbunte Farben).
 💡 Когда рисуешь красками: сначала бери светлый цвет, потом осторожно добавляй тёмный.`,
-en:`🎨 Colour theory – Itten's colour wheel
-• The painter Johannes ITTEN arranged the colours in a COLOUR WHEEL (Farbkreis) with 12 sections.
-• The 3 PRIMARY COLOURS (Grundfarben): YELLOW – RED – BLUE. They CANNOT be mixed from other colours.
-• The 3 SECONDARY COLOURS (Mischfarben) come from two primaries each:
+en:`🎨 Color theory – Itten's color wheel
+• The painter Johannes ITTEN arranged the colors in a COLOR WHEEL (Farbkreis) with 12 sections.
+• The 3 PRIMARY COLORS (Grundfarben): YELLOW – RED – BLUE. They CANNOT be mixed from other colors.
+• The 3 SECONDARY COLORS (Mischfarben) come from two primaries each:
   yellow + red = ORANGE
   yellow + blue = GREEN
   red + blue = VIOLET
-• Mixing a primary with the secondary next to it gives 6 more colours (tertiary colours), e.g. yellow-orange or blue-green. Together: 3 + 3 + 6 = 12.
-• COMPLEMENTARY COLOURS lie EXACTLY OPPOSITE each other on the wheel:
+• Mixing a primary with the secondary next to it gives 6 more colors (tertiary colors), e.g. yellow-orange or blue-green. Together: 3 + 3 + 6 = 12.
+• COMPLEMENTARY COLORS lie EXACTLY OPPOSITE each other on the wheel:
   red ↔ green · blue ↔ orange · yellow ↔ violet
-  Side by side they make each other GLOW (strongest contrast). Mixed together they give a grey-brown.
+  Side by side they make each other GLOW (strongest contrast). Mixed together they give a gray-brown.
   Trick: the complement of a primary is the mix of the two OTHER primaries (for red: yellow + blue = green).
-• WARM colours: yellow, orange, red (fire, sun) – they seem near and lively.
-  COLD colours: blue, blue-green, blue-violet (water, ice) – they seem far away and calm.
-• WHITE lightens a colour, BLACK darkens it. Black, white and grey are called NEUTRAL (unbunte) colours.
-💡 When painting: take the light colour first, then carefully mix in the dark one.`},
+• WARM colors: yellow, orange, red (fire, sun) – they seem near and lively.
+  COLD colors: blue, blue-green, blue-violet (water, ice) – they seem far away and calm.
+• WHITE lightens a color, BLACK darkens it. Black, white and gray are called NEUTRAL (unbunte) colors.
+💡 When painting: take the light color first, then carefully mix in the dark one.`},
 
 sxBildaufbau:{
 de:`🖼️ Bildaufbau und Raum – wie ein flaches Bild Tiefe bekommt
@@ -1309,14 +1309,14 @@ ru:`🖼️ Композиция и пространство – как плос
 💡 Рисуй от дальнего к ближнему: сначала небо и горы, в конце то, что стоит впереди.`,
 en:`🖼️ Composition and space – how a flat picture gets depth
 • A sheet is flat. Still a picture can look THREE-DIMENSIONAL. For this it is divided into three PLANES:
-  – FOREGROUND (Vordergrund): at the bottom, very near. Things are BIG, drawn in detail, strong in colour.
+  – FOREGROUND (Vordergrund): at the bottom, very near. Things are BIG, drawn in detail, strong in color.
   – MIDDLE GROUND (Mittelgrund): in the middle, medium distance.
   – BACKGROUND (Hintergrund): at the top, far away. Things are SMALL, vague, pale.
 • WAYS OF CREATING SPACE (raumschaffende Mittel):
   1. OVERLAPPING (Überdeckung): whatever covers something else is IN FRONT. Whatever is partly hidden is behind.
   2. DIFFERENCE IN SIZE (Größenunterschied): equal things get SMALLER towards the back (a tree big in front, tiny far away).
   3. DIFFERENCE IN HEIGHT (Höhenunterschied): what stands HIGHER in the picture (nearer the horizon) seems further away.
-  4. COLOUR AND AERIAL PERSPECTIVE: distant things become lighter, paler and bluer; warm, strong colours in front.
+  4. COLOR AND AERIAL PERSPECTIVE: distant things become lighter, paler and bluer; warm, strong colors in front.
   5. VANISHING POINT (Fluchtpunkt): parallel lines (road, rails) run towards one point on the HORIZON.
 • The HORIZON LINE separates sky and earth. It lies at the viewer's eye level.
 • FORMAT: PORTRAIT (Hochformat – taller than wide, good for towers, people) or LANDSCAPE (Querformat – wider than tall, good for landscapes).
@@ -1371,7 +1371,7 @@ en:`✏️ Drawing techniques and materials – pencil and hatching
   – The DENSER the strokes and the stronger the pressure, the DARKER the area.
   Graphite can also be SMUDGED with a finger or paper stump.
 • LIGHT AND SHADOW make things look SOLID (plastisch): the side facing the light stays light, the side turned away is hatched dark. The CAST SHADOW (Schlagschatten) falls on the ground.
-• Other materials: coloured pencils, charcoal (very black, smudges easily), felt-tip, ink with nib, rubber.
+• Other materials: colored pencils, charcoal (very black, smudges easily), felt-tip, ink with nib, rubber.
 💡 First sketch lightly with a hard pencil, then set the shadows with a soft one.`},
 });
 
@@ -1405,7 +1405,7 @@ addLessons([
   ['sxInstrumente',5,'musik','Instrumentenkunde & Orchester','Музыкальные инструменты и оркестр','Instruments & the orchestra'],
   ['sxDynamik',5,'musik','Dynamik & Tempo','Динамика и темп','Dynamics & tempo'],
   ['sxDurMoll',6,'musik','Dur, Moll & Tonleiter','Мажор, минор и гамма','Major, minor & scales'],
-  ['sxFarben',5,'kunst','Farbenlehre: Farbkreis nach Itten','Учение о цвете: круг Иттена','Colour theory: Itten’s colour wheel'],
+  ['sxFarben',5,'kunst','Farbenlehre: Farbkreis nach Itten','Учение о цвете: круг Иттена','Color theory: Itten’s color wheel'],
   ['sxBildaufbau',5,'kunst','Bildaufbau & Raum','Композиция и пространство','Composition & space'],
   ['sxZeichnen',5,'kunst','Zeichentechniken: Bleistift & Schraffur','Техники рисунка: карандаш и штриховка','Drawing: pencil & hatching'],
 ]);
@@ -1469,7 +1469,7 @@ addTests([
     {t:'mc', q:'Was kann man NICHT mit Geld kaufen?', tr:{ru:'Что НЕЛЬЗЯ купить за деньги?',en:'What can you NOT buy with money?'}, opts:['Freundschaft','ein Fahrrad','ein Brot'], a:0, h:'sxGeld', pts:1},
     {t:'num', q:'Du bekommst 20 € Taschengeld im Monat. Du gibst 7 € für ein Comic und 5 € für Eis aus.\nWie viel Euro bleiben übrig?', tr:{ru:'Ты получаешь 20 € в месяц. Тратишь 7 € на комикс и 5 € на мороженое. Сколько евро останется?',en:'You get €20 pocket money a month. You spend €7 on a comic and €5 on ice cream. How many euros are left?'}, a:8, unit:'€', h:'sxGeld', pts:1},
     {t:'num', q:'Dein Sparziel ist ein Spiel für 45 €. Du sparst jede Woche 5 €.\nNach wie vielen Wochen hast du das Geld zusammen?', tr:{ru:'Твоя цель – игра за 45 €. Каждую неделю ты откладываешь 5 €. Через сколько недель накопишь?',en:'Your goal is a game for €45. You save €5 every week. After how many weeks do you have the money?'}, a:9, h:'sxGeld', pts:1},
-    {t:'num', q:'Ein Fußball kostet 30 €. Du hast schon 12 € gespart.\nWie viel Euro fehlen dir noch?', tr:{ru:'Мяч стоит 30 €. Ты уже накопил 12 €. Сколько евро ещё не хватает?',en:'A football costs €30. You have already saved €12. How many euros are still missing?'}, a:18, unit:'€', h:'sxGeld', pts:1},
+    {t:'num', q:'Ein Fußball kostet 30 €. Du hast schon 12 € gespart.\nWie viel Euro fehlen dir noch?', tr:{ru:'Мяч стоит 30 €. Ты уже накопил 12 €. Сколько евро ещё не хватает?',en:'A soccer costs €30. You have already saved €12. How many euros are still missing?'}, a:18, unit:'€', h:'sxGeld', pts:1},
     {t:'tf', q:'Richtig oder falsch?\n„Eltern sind durch ein Gesetz verpflichtet, Taschengeld zu zahlen."', tr:{ru:'Верно ли: закон обязывает родителей давать карманные деньги?',en:'True or false: a law obliges parents to pay pocket money?'}, a:false, h:'sxGeld', pts:1},
     {t:'mc', q:'Ab welchem Alter dürfen Kinder mit ihrem Taschengeld selbst kleine Dinge kaufen?', tr:{ru:'С какого возраста дети могут сами покупать мелочи на карманные деньги?',en:'From what age may children buy small things with their pocket money themselves?'}, opts:['ab 7 Jahren','ab 3 Jahren','erst ab 18 Jahren'], a:0, h:'sxGeld', pts:1},
     {t:'mc', q:'Welches Ziel hat Werbung?', tr:{ru:'Какая цель у рекламы?',en:'What is the aim of advertising?'}, opts:['Du sollst das Produkt kaufen','Sie soll ehrlich alle Nachteile nennen','Sie soll dir beim Sparen helfen'], a:0, h:'sxGeld', pts:1},
@@ -1496,7 +1496,7 @@ addTests([
 
 { id:'sx5-konflikte', grade:5, subject:'politik', icon:'🤝',
   title:{de:'Konflikte, Mobbing & Zivilcourage',ru:'Конфликты, травля и мужество',en:'Conflicts, bullying & courage'},
-  desc:{de:'Fair streiten, Mobbing erkennen, mutig helfen',ru:'Спорить честно, распознать травлю, смело помогать',en:'Argue fairly, recognise bullying, help bravely'},
+  desc:{de:'Fair streiten, Mobbing erkennen, mutig helfen',ru:'Спорить честно, распознать травлю, смело помогать',en:'Argue fairly, recognize bullying, help bravely'},
   qs:[
     {t:'mc', q:'Welcher Satz ist eine ICH-BOTSCHAFT?', tr:{ru:'Какое предложение – «Я-СООБЩЕНИЕ»?',en:'Which sentence is an I-MESSAGE?'}, opts:['„Ich bin traurig, wenn du mich auslachst."','„Du bist so gemein!"','„Immer machst du alles kaputt!"'], a:0, h:'sxKonflikte', pts:1},
     {t:'order', q:'Einen Streit fair lösen – bringe die Schritte in die richtige Reihenfolge:', tr:{ru:'Честно решить спор – расставь шаги по порядку:',en:'Solving an argument fairly – put the steps in order:'}, items:['Stopp sagen und sich beruhigen','Jeder erzählt seine Sicht, der andere hört zu','gemeinsam eine Lösung suchen','die Lösung fest vereinbaren'], h:'sxKonflikte', pts:2},
@@ -1649,7 +1649,7 @@ addTests([
     {t:'mc', q:'Wofür war Sparta bekannt?', tr:{ru:'Чем была известна Спарта?',en:'What was Sparta known for?'}, opts:['für die strenge Erziehung zu Soldaten','für Theater und Philosophie','für den Bau von Pyramiden'], a:0, h:'sxGriechen', pts:1},
     {t:'num', q:'In welchem Jahr v. Chr. fanden laut Überlieferung die ersten Olympischen Spiele statt?', tr:{ru:'В каком году до н. э., по преданию, прошли первые Олимпийские игры?',en:'In which year BC were the first Olympic Games held according to tradition?'}, a:776, h:'sxGriechen', pts:1},
     {t:'num', q:'Alle wie viele Jahre fanden die Olympischen Spiele statt?', tr:{ru:'Раз в сколько лет проходили Олимпийские игры?',en:'Every how many years were the Olympic Games held?'}, a:4, h:'sxGriechen', pts:1},
-    {t:'mc', q:'Zu Ehren welches Gottes fanden die Spiele in Olympia statt?', tr:{ru:'В честь какого бога проходили игры в Олимпии?',en:'In honour of which god were the games at Olympia held?'}, opts:['Zeus','Poseidon','Re','Anubis'], a:0, h:'sxGriechen', pts:1},
+    {t:'mc', q:'Zu Ehren welches Gottes fanden die Spiele in Olympia statt?', tr:{ru:'В честь какого бога проходили игры в Олимпии?',en:'In honor of which god were the games at Olympia held?'}, opts:['Zeus','Poseidon','Re','Anubis'], a:0, h:'sxGriechen', pts:1},
     {t:'mc', q:'Was war das Scherbengericht?', tr:{ru:'Что такое «суд черепков» (Scherbengericht)?',en:'What was ostracism (Scherbengericht)?'}, opts:['Die Bürger konnten einen zu mächtigen Mann für 10 Jahre verbannen','ein Gericht über zerbrochenes Geschirr','ein Wettbewerb der Töpfer'], a:0, h:'sxGriechen', pts:1},
     {t:'match', q:'Was gehört zusammen?', tr:{ru:'Что с чем связано?',en:'What belongs together?'}, pairs:[['Athen','Demokratie'],['Sparta','Kriegerstaat'],['Olympia','Wettkämpfe zu Ehren des Zeus'],['Olymp','Wohnsitz der Götter']], h:'sxGriechen', pts:4},
   ]},
@@ -1741,7 +1741,7 @@ addTests([
     {t:'num', q:'Ein Bild ist 8 Pixel breit und 6 Pixel hoch. Aus wie vielen Pixeln besteht es?', tr:{ru:'Картинка шириной 8 и высотой 6 пикселей. Из скольких пикселей она состоит?',en:'A picture is 8 pixels wide and 6 pixels high. How many pixels does it have?'}, a:48, h:'sxCode', pts:1},
     {t:'num', q:'Ein Schwarz-Weiß-Bild hat 10 × 10 Pixel. Jedes Pixel braucht 1 Bit.\nWie viele Bit braucht das ganze Bild?', tr:{ru:'Чёрно-белая картинка 10 × 10 пикселей. На каждый пиксель нужен 1 бит. Сколько бит нужно на всю картинку?',en:'A black-and-white picture has 10 × 10 pixels. Each pixel needs 1 bit. How many bits does the whole picture need?'}, a:100, h:'sxCode', pts:1},
     {t:'num', q:'Pixelbild (1 = schwarz, 0 = weiß):\n01110\n10001\n10001\n01110\nWie viele SCHWARZE Pixel hat das Bild?', tr:{ru:'Пиксельная картинка (1 = чёрный, 0 = белый) – см. ряды цифр. Сколько в ней ЧЁРНЫХ пикселей?',en:'Pixel picture (1 = black, 0 = white) – see the rows of digits. How many BLACK pixels does it have?'}, a:10, h:'sxCode', pts:2},
-    {t:'mc', q:'Wofür stehen die Buchstaben RGB bei Farbbildern?', tr:{ru:'Что означают буквы RGB в цветных изображениях?',en:'What do the letters RGB stand for in colour pictures?'}, opts:['Rot, Grün, Blau','Rosa, Gelb, Braun','Raster, Grafik, Bild'], a:0, h:'sxCode', pts:1},
+    {t:'mc', q:'Wofür stehen die Buchstaben RGB bei Farbbildern?', tr:{ru:'Что означают буквы RGB в цветных изображениях?',en:'What do the letters RGB stand for in color pictures?'}, opts:['Rot, Grün, Blau','Rosa, Gelb, Braun','Raster, Grafik, Bild'], a:0, h:'sxCode', pts:1},
     {t:'tf', q:'Richtig oder falsch?\n„Mehr Pixel machen ein Bild schärfer, aber die Datei wird größer."', tr:{ru:'Верно ли: чем больше пикселей, тем чётче картинка, но больше файл?',en:'True or false: more pixels make a picture sharper, but the file gets bigger?'}, a:true, h:'sxCode', pts:1},
   ]},
 
@@ -1783,7 +1783,7 @@ addTests([
 
 { id:'sx5-algo', grade:5, subject:'info', icon:'🧩',
   title:{de:'Algorithmen & Ablaufpläne',ru:'Алгоритмы и блок-схемы',en:'Algorithms & flowcharts'},
-  desc:{de:'Sequenz, Schleife, Bedingung – und Programme im Kopf durchspielen',ru:'Последовательность, цикл, условие – и выполнение программ в уме',en:'Sequence, loop, condition – and tracing programs in your head'},
+  desc:{de:'Sequenz, Schleife, Bedingung – und Program im Kopf durchspielen',ru:'Последовательность, цикл, условие – и выполнение программ в уме',en:'Sequence, loop, condition – and tracing programs in your head'},
   qs:[
     {t:'mc', q:'Was muss ein guter Algorithmus sein?', tr:{ru:'Каким должен быть хороший алгоритм?',en:'What must a good algorithm be?'}, opts:['eindeutig – und er muss irgendwann enden','möglichst lang und kompliziert','geheim'], a:0, h:'sxAlgo', pts:1},
     {t:'order', q:'Algorithmus „Hände waschen" – bringe die Schritte in die richtige Reihenfolge:', tr:{ru:'Алгоритм «мытьё рук» – расставь шаги по порядку:',en:'Algorithm "washing hands" – put the steps in order:'}, items:['Hände nass machen','Hände einseifen','Seife abspülen','Hände abtrocknen'], h:'sxAlgo', pts:2},
@@ -1896,7 +1896,7 @@ addTests([
   title:{de:'Künstliche Intelligenz',ru:'Искусственный интеллект',en:'Artificial intelligence'},
   desc:{de:'Wie KI lernt, wo sie hilft und worauf du achten musst',ru:'Как учится ИИ, где он помогает и на что обращать внимание',en:'How AI learns, where it helps and what to watch out for'},
   qs:[
-    {t:'mc', q:'Was ist Künstliche Intelligenz (KI)?', tr:{ru:'Что такое искусственный интеллект?',en:'What is artificial intelligence (AI)?'}, opts:['Programme, die Aufgaben lösen, für die Menschen ihren Verstand brauchen','Roboter mit echten Gefühlen','ein besonders großer Bildschirm'], a:0, h:'sxKI', pts:1},
+    {t:'mc', q:'Was ist Künstliche Intelligenz (KI)?', tr:{ru:'Что такое искусственный интеллект?',en:'What is artificial intelligence (AI)?'}, opts:['Program, die Aufgaben lösen, für die Menschen ihren Verstand brauchen','Roboter mit echten Gefühlen','ein besonders großer Bildschirm'], a:0, h:'sxKI', pts:1},
     {t:'mc', q:'Was sind Trainingsdaten?', tr:{ru:'Что такое обучающие данные (Trainingsdaten)?',en:'What are training data?'}, opts:['sehr viele Beispiele, aus denen die KI lernt','ein Sportplan für Programmierer','die Passwörter der Nutzer'], a:0, h:'sxKI', pts:1},
     {t:'mc', q:'Worin unterscheidet sich maschinelles Lernen von einem normalen Programm?', tr:{ru:'Чем машинное обучение отличается от обычной программы?',en:'How does machine learning differ from a normal program?'}, opts:['Der Computer findet die Regeln selbst aus Beispielen','Ein Mensch schreibt jede einzelne Regel vor','Es werden gar keine Daten gebraucht'], a:0, h:'sxKI', pts:1},
     {t:'order', q:'So entsteht eine Bilderkennungs-KI – ordne die Schritte:', tr:{ru:'Так создают ИИ для распознавания картинок – расставь шаги:',en:'How an image-recognition AI is made – order the steps:'}, items:['viele beschriftete Beispielbilder sammeln','die KI sucht darin Muster (Training)','mit neuen Bildern testen','die KI im Alltag einsetzen'], h:'sxKI', pts:2},
@@ -1971,7 +1971,7 @@ addTests([
 
 { id:'sx5-instrumente', grade:5, subject:'musik', icon:'🎻',
   title:{de:'Instrumente & Orchester',ru:'Инструменты и оркестр',en:'Instruments & orchestra'},
-  desc:{de:'Instrumentenfamilien erkennen und das Orchester kennenlernen',ru:'Семейства инструментов и знакомство с оркестром',en:'Recognise instrument families and get to know the orchestra'},
+  desc:{de:'Instrumentenfamilien erkennen und das Orchester kennenlernen',ru:'Семейства инструментов и знакомство с оркестром',en:'Recognize instrument families and get to know the orchestra'},
   qs:[
     {t:'match', q:'Zu welcher Familie gehört das Instrument? Verbinde:', tr:{ru:'К какому семейству относится инструмент? Соедини:',en:'Which family does the instrument belong to? Match:'}, pairs:[['Violine','Streichinstrument'],['Trompete','Blechblasinstrument'],['Klarinette','Holzblasinstrument'],['Pauke','Schlaginstrument'],['Klavier','Tasteninstrument']], h:'sxInstrumente', pts:5},
     {t:'order', q:'Ordne die Streichinstrumente vom HÖCHSTEN (kleinsten) zum tiefsten (größten):', tr:{ru:'Расставь смычковые от САМОГО ВЫСОКОГО (маленького) к самому низкому (большому):',en:'Order the string instruments from the HIGHEST (smallest) to the lowest (biggest):'}, items:['Violine','Bratsche','Violoncello','Kontrabass'], h:'sxInstrumente', pts:2},
@@ -2022,20 +2022,20 @@ addTests([
 
 /* ===================== KUNST ===================== */
 { id:'sx5-farben', grade:5, subject:'kunst', icon:'🎨',
-  title:{de:'Farbenlehre',ru:'Учение о цвете',en:'Colour theory'},
-  desc:{de:'Grundfarben, Mischfarben, Komplementärfarben, warm und kalt',ru:'Основные, составные, дополнительные цвета, тёплые и холодные',en:'Primary, secondary, complementary colours, warm and cold'},
+  title:{de:'Farbenlehre',ru:'Учение о цвете',en:'Color theory'},
+  desc:{de:'Grundfarben, Mischfarben, Komplementärfarben, warm und kalt',ru:'Основные, составные, дополнительные цвета, тёплые и холодные',en:'Primary, secondary, complementary colors, warm and cold'},
   qs:[
-    {t:'mc', q:'Welche drei Farben sind die Grundfarben nach Itten?', tr:{ru:'Какие три цвета – основные по Иттену?',en:'Which three colours are the primary colours according to Itten?'}, opts:['Gelb, Rot, Blau','Orange, Grün, Violett','Schwarz, Weiß, Grau','Rosa, Braun, Türkis'], a:0, h:'sxFarben', pts:1},
-    {t:'match', q:'Welche Mischfarbe entsteht? Verbinde:', tr:{ru:'Какой цвет получится? Соедини:',en:'Which colour do you get? Match:'}, pairs:[['Gelb + Rot','Orange'],['Gelb + Blau','Grün'],['Rot + Blau','Violett']], h:'sxFarben', pts:3},
-    {t:'match', q:'Verbinde jede Farbe mit ihrer Komplementärfarbe:', tr:{ru:'Соедини каждый цвет с его дополнительным:',en:'Match each colour with its complementary colour:'}, pairs:[['Rot','Grün'],['Blau','Orange'],['Gelb','Violett']], h:'sxFarben', pts:3},
-    {t:'num', q:'Wie viele Farbfelder hat der Farbkreis nach Itten?', tr:{ru:'Сколько цветовых секторов в круге Иттена?',en:'How many colour sections does Itten’s colour wheel have?'}, a:12, h:'sxFarben', pts:1},
-    {t:'mc', q:'Wo liegen Komplementärfarben im Farbkreis?', tr:{ru:'Где в цветовом круге лежат дополнительные цвета?',en:'Where do complementary colours lie on the colour wheel?'}, opts:['genau gegenüber','direkt nebeneinander','in der Mitte'], a:0, h:'sxFarben', pts:1},
-    {t:'mc', q:'Welche Farbe ist eine WARME Farbe?', tr:{ru:'Какой цвет ТЁПЛЫЙ?',en:'Which colour is a WARM colour?'}, opts:['Orange','Blau','Blaugrün'], a:0, h:'sxFarben', pts:1},
-    {t:'mc', q:'Welche Farbe ist eine KALTE Farbe?', tr:{ru:'Какой цвет ХОЛОДНЫЙ?',en:'Which colour is a COLD colour?'}, opts:['Blau','Rot','Gelb','Orange'], a:0, h:'sxFarben', pts:1},
-    {t:'mc', q:'Womit hellt man eine Farbe auf?', tr:{ru:'Чем осветляют цвет?',en:'What do you use to lighten a colour?'}, opts:['mit Weiß','mit Schwarz','mit Braun'], a:0, h:'sxFarben', pts:1},
-    {t:'mc', q:'Was entsteht, wenn man die Komplementärfarben Rot und Grün mischt?', tr:{ru:'Что получится, если смешать дополнительные цвета красный и зелёный?',en:'What do you get when you mix the complementary colours red and green?'}, opts:['ein Graubraun','ein leuchtendes Gelb','ein helles Blau'], a:0, h:'sxFarben', pts:1},
-    {t:'mc', q:'Ein BLAUES Plakat soll besonders stark leuchten. Welche Schriftfarbe bildet den stärksten Kontrast (Komplementärfarbe)?', tr:{ru:'СИНИЙ плакат должен быть особенно ярким. Какой цвет букв даст самый сильный контраст (дополнительный цвет)?',en:'A BLUE poster should really glow. Which lettering colour gives the strongest contrast (complementary colour)?'}, opts:['Orange','Grün','Violett'], a:0, h:'sxFarben', pts:1},
-    {t:'tf', q:'Richtig oder falsch?\n„Die Grundfarben kann man aus anderen Farben mischen."', tr:{ru:'Верно ли: основные цвета можно получить смешиванием других?',en:'True or false: the primary colours can be mixed from other colours?'}, a:false, h:'sxFarben', pts:1},
+    {t:'mc', q:'Welche drei Farben sind die Grundfarben nach Itten?', tr:{ru:'Какие три цвета – основные по Иттену?',en:'Which three colors are the primary colors according to Itten?'}, opts:['Gelb, Rot, Blau','Orange, Grün, Violett','Schwarz, Weiß, Grau','Rosa, Braun, Türkis'], a:0, h:'sxFarben', pts:1},
+    {t:'match', q:'Welche Mischfarbe entsteht? Verbinde:', tr:{ru:'Какой цвет получится? Соедини:',en:'Which color do you get? Match:'}, pairs:[['Gelb + Rot','Orange'],['Gelb + Blau','Grün'],['Rot + Blau','Violett']], h:'sxFarben', pts:3},
+    {t:'match', q:'Verbinde jede Farbe mit ihrer Komplementärfarbe:', tr:{ru:'Соедини каждый цвет с его дополнительным:',en:'Match each color with its complementary color:'}, pairs:[['Rot','Grün'],['Blau','Orange'],['Gelb','Violett']], h:'sxFarben', pts:3},
+    {t:'num', q:'Wie viele Farbfelder hat der Farbkreis nach Itten?', tr:{ru:'Сколько цветовых секторов в круге Иттена?',en:'How many color sections does Itten’s color wheel have?'}, a:12, h:'sxFarben', pts:1},
+    {t:'mc', q:'Wo liegen Komplementärfarben im Farbkreis?', tr:{ru:'Где в цветовом круге лежат дополнительные цвета?',en:'Where do complementary colors lie on the color wheel?'}, opts:['genau gegenüber','direkt nebeneinander','in der Mitte'], a:0, h:'sxFarben', pts:1},
+    {t:'mc', q:'Welche Farbe ist eine WARME Farbe?', tr:{ru:'Какой цвет ТЁПЛЫЙ?',en:'Which color is a WARM color?'}, opts:['Orange','Blau','Blaugrün'], a:0, h:'sxFarben', pts:1},
+    {t:'mc', q:'Welche Farbe ist eine KALTE Farbe?', tr:{ru:'Какой цвет ХОЛОДНЫЙ?',en:'Which color is a COLD color?'}, opts:['Blau','Rot','Gelb','Orange'], a:0, h:'sxFarben', pts:1},
+    {t:'mc', q:'Womit hellt man eine Farbe auf?', tr:{ru:'Чем осветляют цвет?',en:'What do you use to lighten a color?'}, opts:['mit Weiß','mit Schwarz','mit Braun'], a:0, h:'sxFarben', pts:1},
+    {t:'mc', q:'Was entsteht, wenn man die Komplementärfarben Rot und Grün mischt?', tr:{ru:'Что получится, если смешать дополнительные цвета красный и зелёный?',en:'What do you get when you mix the complementary colors red and green?'}, opts:['ein Graubraun','ein leuchtendes Gelb','ein helles Blau'], a:0, h:'sxFarben', pts:1},
+    {t:'mc', q:'Ein BLAUES Plakat soll besonders stark leuchten. Welche Schriftfarbe bildet den stärksten Kontrast (Komplementärfarbe)?', tr:{ru:'СИНИЙ плакат должен быть особенно ярким. Какой цвет букв даст самый сильный контраст (дополнительный цвет)?',en:'A BLUE poster should really glow. Which lettering color gives the strongest contrast (complementary color)?'}, opts:['Orange','Grün','Violett'], a:0, h:'sxFarben', pts:1},
+    {t:'tf', q:'Richtig oder falsch?\n„Die Grundfarben kann man aus anderen Farben mischen."', tr:{ru:'Верно ли: основные цвета можно получить смешиванием других?',en:'True or false: the primary colors can be mixed from other colors?'}, a:false, h:'sxFarben', pts:1},
   ]},
 
 { id:'sx5-bildaufbau', grade:5, subject:'kunst', icon:'🖼️',
@@ -2127,7 +2127,7 @@ Object.assign(VIDEOS, {
   sxRhythmus:{ de:[["NOTEN- & PAUSENWERTE! ALLES, was du wissen musst - in weniger als 8 MINUTEN – MusikDurchblick","https://www.youtube.com/watch?v=NPLLXfl8VIg"],
       ["TAKTARTEN - 3/4, 4/4, 6/8 ...einfach erklärt! – MusikDurchblick","https://www.youtube.com/watch?v=N3e5Jg7mrP0"]] },
   sxInstrumente:{ de:[["Instrumentenkunde: Einteilung der Instrumente Teil 1 – Andreas Lorson","https://www.youtube.com/watch?v=BmL2PtLoMPc"],
-      ["Sinfonieorchester: Instrumente, Aufbau, Organisation – hyperkulturell","https://www.youtube.com/watch?v=OVQA6iuAYfk"]] },
+      ["Sinfonieorchester: Instrumente, Aufbau, Organization – hyperkulturell","https://www.youtube.com/watch?v=OVQA6iuAYfk"]] },
   sxDynamik:{ de:[["Von PIANO bis FORTE 📣 Lautstärke = DYNAMIK in der Musik – MusikDurchblick","https://www.youtube.com/watch?v=5CCup_c0nzQ"],
       ["Musiktheorie: Musikalische Parameter - Lautstärke und Dynamik – Andreas Lorson","https://www.youtube.com/watch?v=5cqVZLGN3Tg"]] },
   sxDurMoll:{ de:[["DUR-Tonleiter und MOLL-Tonleiter - einfach verstehen! – MusikDurchblick","https://www.youtube.com/watch?v=kVUNEdGG9Ns"],

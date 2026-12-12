@@ -49,7 +49,7 @@ addWords([
   {id:'essen-honig', topic:'essen', e:'🍯', de:'der Honig', en:'honey', ru:'мёд', uk:'мед', ar:'عَسَل', tl:'ʿasal'},
   {id:'essen-torte', topic:'essen', e:'🎂', de:'die Torte', en:'cake', ru:'торт', uk:'торт', ar:'كَعْكَة', tl:'kaʿka'},
   {id:'essen-schokolade', topic:'essen', e:'🍫', de:'die Schokolade', en:'chocolate', ru:'шоколад', uk:'шоколад', ar:'شُوكُولَاتَة', tl:'shūkūlāta'},
-  {id:'essen-keks', topic:'essen', e:'🍪', de:'der Keks', en:'biscuit', ru:'печенье', uk:'печиво', ar:'بَسْكَوِيت', tl:'baskawīt'},
+  {id:'essen-keks', topic:'essen', e:'🍪', de:'der Keks', en:'cookie', ru:'печенье', uk:'печиво', ar:'بَسْكَوِيت', tl:'baskawīt'},
   {id:'essen-bonbon', topic:'essen', e:'🍬', de:'das Bonbon', en:'sweet', ru:'конфета', uk:'цукерка', ar:'حَلْوَى', tl:'ḥalwā'},
   {id:'essen-saft', topic:'essen', e:'🧃', de:'der Saft', en:'juice', ru:'сок', uk:'сік', ar:'عَصِير', tl:'ʿaṣīr'},
   {id:'essen-kaffee', topic:'essen', e:'☕', de:'der Kaffee', en:'coffee', ru:'кофе', uk:'кава', ar:'قَهْوَة', tl:'qahwa'},

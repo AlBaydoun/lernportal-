@@ -286,7 +286,7 @@ en:`📦 Solids – volume and surface:
 • CUBE: V = a³ · Surface = 6a²
 • CYLINDER: V = π·r²·h, π ≈ 3.14
 • PRISM: V = base area × height
-💡 1 litre = 1,000 cm³.`},
+💡 1 liter = 1,000 cm³.`},
 pythagoras:{
 de:`📏 Satz des Pythagoras:  a² + b² = c²
 Gilt NUR im rechtwinkligen Dreieck!
@@ -461,7 +461,7 @@ ru:`📚 Литература:
 en:`📚 Understanding literature:
 • POETRY: verses, stanzas, rhyme schemes (aabb, abab, abba).
 • PROSE: short story, novel, fable.
-• DRAMA: acts, scenes, dialogue, stage directions.
+• DRAMA: acts, scenes, dialog, stage directions.
 DEVICES: metaphor, simile (with "wie"), personification, alliteration, hyperbole.
 • FABLE: animals act like humans; it ends with a moral.`},
 zeichen:{
@@ -487,138 +487,138 @@ en:`✏️ German comma rules:
 5. With "um ... zu" infinitive groups.`},
 /* ---------- Englisch 6–10 ---------- */
 engPast:{
-de:`🇬🇧 Simple Past (einfache Vergangenheit):
+de:`🇺🇸 Simple Past (einfache Vergangenheit):
 Für abgeschlossene Handlungen in der Vergangenheit (yesterday, last week, in 2020, ago).
 • REGELMÄSSIG: Verb + ed → play → played, watch → watched.
   (Endung -e → nur +d · Konsonant+y → ied: study → studied)
 • UNREGELMÄSSIG: 2. Spalte auswendig lernen! go → went, see → saw, eat → ate.
 • Verneinung/Frage mit DID + Grundform: He didn't go. Did you see it?
 ❗ Nach did/didn't steht NIE die Vergangenheitsform!`,
-ru:`🇬🇧 Simple Past (простое прошедшее):
+ru:`🇺🇸 Simple Past (простое прошедшее):
 Для законченных действий в прошлом (yesterday, last week, ago).
 • ПРАВИЛЬНЫЕ: глагол + ed → played, watched (после согласной + y → ied: studied).
 • НЕПРАВИЛЬНЫЕ: учи вторую форму! go → went, see → saw.
 • Отрицание и вопрос через DID + начальная форма: He didn't go. Did you see it?
 ❗ После did/didn't прошедшая форма НЕ ставится!`,
-en:`🇬🇧 Simple Past:
+en:`🇺🇸 Simple Past:
 For finished actions in the past (yesterday, last week, ago).
 • REGULAR: verb + ed → played, watched (consonant + y → ied: studied).
 • IRREGULAR: learn the 2nd form! go → went, see → saw.
 • Negatives/questions with DID + base form: He didn't go. Did you see it?`},
 engPerfect:{
-de:`🇬🇧 Present Perfect:  have/has + 3. Form (past participle)
+de:`🇺🇸 Present Perfect:  have/has + 3. Form (past participle)
 Für Handlungen, die einen BEZUG ZUR GEGENWART haben:
 • Ergebnis zählt jetzt: „I have lost my key." (= ich habe ihn immer noch nicht)
 • Signalwörter: already, just, yet, ever, never, since, for.
 • he/she/it → HAS: She has finished.
 UNTERSCHIED zum Simple Past: Simple Past = Zeitpunkt VORBEI und genannt (yesterday!) · Present Perfect = Zeit noch offen oder Ergebnis wichtig.`,
-ru:`🇬🇧 Present Perfect: have/has + 3-я форма
+ru:`🇺🇸 Present Perfect: have/has + 3-я форма
 Для действий, СВЯЗАННЫХ с настоящим:
 • Важен результат сейчас: „I have lost my key."
 • Слова-сигналы: already, just, yet, ever, never, since, for.
 • he/she/it → HAS.
 ОТЛИЧИЕ от Simple Past: Simple Past – время названо и прошло (yesterday), Present Perfect – важен результат.`,
-en:`🇬🇧 Present Perfect: have/has + past participle
+en:`🇺🇸 Present Perfect: have/has + past participle
 For actions with a link to NOW:
 • The result matters now: "I have lost my key."
 • Signal words: already, just, yet, ever, never, since, for.
 • he/she/it → HAS.`},
 engProgressive:{
-de:`🇬🇧 Present Progressive (Verlaufsform):  am/is/are + verb-ing
+de:`🇺🇸 Present Progressive (Verlaufsform):  am/is/are + verb-ing
 Für Handlungen, die GERADE JETZT passieren: „I am reading a book."
 • Signalwörter: now, at the moment, look!, listen!
 • Schreibweise: make → making (e fällt weg) · sit → sitting (Konsonant verdoppeln)
 UNTERSCHIED: Simple Present = immer/regelmäßig (every day) · Present Progressive = genau jetzt.
 Past Progressive: was/were + ing → „I was watching TV when he came."`,
-ru:`🇬🇧 Present Progressive: am/is/are + verb-ing
+ru:`🇺🇸 Present Progressive: am/is/are + verb-ing
 Для действий ПРЯМО СЕЙЧАС: „I am reading a book."
 • Сигналы: now, at the moment, look!, listen!
 • Написание: make → making · sit → sitting.
 ОТЛИЧИЕ: Simple Present – всегда/регулярно · Progressive – сейчас.
 Past Progressive: was/were + ing.`,
-en:`🇬🇧 Present Progressive: am/is/are + verb-ing
+en:`🇺🇸 Present Progressive: am/is/are + verb-ing
 For what is happening RIGHT NOW: "I am reading a book."
 • Signal words: now, at the moment, look!, listen!
 • Spelling: make → making · sit → sitting.`},
 engFuture:{
-de:`🇬🇧 Zukunft im Englischen:
+de:`🇺🇸 Zukunft im Englischen:
 • WILL-FUTURE: spontane Entscheidungen, Vorhersagen, Versprechen. „I will help you."
 • GOING-TO-FUTURE: geplante Absichten, sichtbare Anzeichen. „I am going to visit my aunt." (schon geplant)
 • PRESENT PROGRESSIVE für feste Termine: „I am meeting Tom at 5."
 💡 Faustregel: Plan schon vorher gefasst → going to. Gerade entschieden → will.`,
-ru:`🇬🇧 Будущее время в английском:
+ru:`🇺🇸 Будущее время в английском:
 • WILL: спонтанные решения, прогнозы, обещания. „I will help you."
 • GOING TO: заранее запланированное. „I am going to visit my aunt."
 • PRESENT PROGRESSIVE для назначенных встреч: „I am meeting Tom at 5."
 💡 Планировал заранее → going to. Решил только что → will.`,
-en:`🇬🇧 Talking about the future:
+en:`🇺🇸 Talking about the future:
 • WILL: spontaneous decisions, predictions, promises.
 • GOING TO: plans and intentions, visible evidence.
 • PRESENT PROGRESSIVE for fixed arrangements.`},
 engIrregular:{
-de:`🇬🇧 Unregelmäßige Verben – die 3 Formen:
+de:`🇺🇸 Unregelmäßige Verben – die 3 Formen:
 Grundform – Simple Past – Past Participle
 go – went – gone · see – saw – seen · eat – ate – eaten · take – took – taken
 write – wrote – written · buy – bought – bought · think – thought – thought
 💡 Lerntipp: immer ALLE DREI Formen zusammen laut sprechen, in kleinen Gruppen (5 Verben pro Tag).
 Die 2. Form brauchst du fürs Simple Past, die 3. Form fürs Present Perfect (have + ...).`,
-ru:`🇬🇧 Неправильные глаголы – 3 формы:
+ru:`🇺🇸 Неправильные глаголы – 3 формы:
 инфинитив – Simple Past – Participle
 go – went – gone · see – saw – seen · take – took – taken · buy – bought – bought
 💡 Учи ВСЕ ТРИ формы вслух, по 5 глаголов в день.
 2-я форма нужна для Simple Past, 3-я – для Present Perfect.`,
-en:`🇬🇧 Irregular verbs – the 3 forms:
+en:`🇺🇸 Irregular verbs – the 3 forms:
 base – simple past – past participle
 go – went – gone · see – saw – seen · take – took – taken
 💡 Learn all three forms aloud, five verbs a day.`},
 engComp:{
-de:`🇬🇧 Steigerung der Adjektive:
+de:`🇺🇸 Steigerung der Adjektive:
 • KURZE Adjektive (1 Silbe): + er / + est → small – smaller – the smallest
   (Konsonant verdoppeln: big – bigger · y → ier: happy – happier)
 • LANGE Adjektive (2+ Silben): more / most → interesting – more interesting – the most interesting
 • UNREGELMÄSSIG: good – better – the best · bad – worse – the worst · much/many – more – the most
 • Vergleich mit „als" = than: „She is taller THAN me."
 • Gleichheit: as ... as → „as fast as".`,
-ru:`🇬🇧 Степени сравнения прилагательных:
+ru:`🇺🇸 Степени сравнения прилагательных:
 • КОРОТКИЕ (1 слог): + er / + est → small – smaller – the smallest (big – bigger, happy – happier)
 • ДЛИННЫЕ: more / most → more interesting – the most interesting
 • ИСКЛЮЧЕНИЯ: good – better – the best · bad – worse – the worst
 • Сравнение с than: „She is taller THAN me."
 • Равенство: as ... as.`,
-en:`🇬🇧 Comparison of adjectives:
+en:`🇺🇸 Comparison of adjectives:
 • SHORT adjectives: + er / + est → small – smaller – the smallest.
 • LONG adjectives: more / most.
 • IRREGULAR: good – better – best · bad – worse – worst.
 • Compare with than; equality with as ... as.`},
 engConditional:{
-de:`🇬🇧 If-Sätze (Conditionals):
+de:`🇺🇸 If-Sätze (Conditionals):
 • TYP I (real, kann passieren): If + Simple Present, will + Grundform.
   „If it rains, I will stay at home."
 • TYP II (unwahrscheinlich/Traum): If + Simple Past, would + Grundform.
   „If I had a million, I would buy a house."
 • TYP III (Vergangenheit, nicht mehr änderbar): If + Past Perfect, would have + 3. Form.
 ❗ Im if-Teil steht NIE „will"!`,
-ru:`🇬🇧 Условные предложения (if):
+ru:`🇺🇸 Условные предложения (if):
 • ТИП I (реально): If + Present Simple, will + инфинитив.
 • ТИП II (маловероятно/мечта): If + Past Simple, would + инфинитив.
 • ТИП III (прошлое, изменить нельзя): If + Past Perfect, would have + 3-я форма.
 ❗ В части с if НИКОГДА не пишем „will"!`,
-en:`🇬🇧 Conditional sentences:
+en:`🇺🇸 Conditional sentences:
 • TYPE I (real): If + present simple, will + base form.
 • TYPE II (unlikely): If + past simple, would + base form.
 • TYPE III (past, unchangeable): If + past perfect, would have + participle.
 ❗ Never "will" in the if-clause!`},
 engPassive:{
-de:`🇬🇧 Passive Voice:  form of "be" + past participle
+de:`🇺🇸 Passive Voice:  form of "be" + past participle
 • Aktiv: „Shakespeare wrote Hamlet." → Passiv: „Hamlet WAS WRITTEN by Shakespeare."
 • Present: is/are + 3. Form · Past: was/were + 3. Form · Present Perfect: has/have been + 3. Form
 • Wer es getan hat, kommt mit BY (oft weggelassen, wenn unwichtig).
 💡 Man nutzt Passiv, wenn die HANDLUNG wichtiger ist als der Täter (z. B. in Berichten).`,
-ru:`🇬🇧 Пассивный залог: форма "be" + 3-я форма глагола
+ru:`🇺🇸 Пассивный залог: форма "be" + 3-я форма глагола
 • Актив: „Shakespeare wrote Hamlet." → Пассив: „Hamlet was written by Shakespeare."
 • Present: is/are + V3 · Past: was/were + V3 · Perfect: has been + V3
 • Исполнитель – с BY (часто опускается).`,
-en:`🇬🇧 Passive voice: form of "be" + past participle
+en:`🇺🇸 Passive voice: form of "be" + past participle
 • Active: "Shakespeare wrote Hamlet." → Passive: "Hamlet was written by Shakespeare."
 • Present: is/are + V3 · Past: was/were + V3.`},
 /* ---------- Physik / Chemie / Geschichte / Politik / Französisch ---------- */
@@ -964,6 +964,6 @@ ru:`🏙️ География – город, село, экономика:
 • СТРУКТУРНЫЕ ИЗМЕНЕНИЯ в Рурской области: раньше уголь и сталь, теперь услуги и технологии.`,
 en:`🏙️ Geography – city, country, economy:
 • SECTORS: primary (farming, raw materials) · secondary (industry) · tertiary (services). Most Germans work in the tertiary sector.
-• City zones: centre, residential, industrial, outskirts.
+• City zones: center, residential, industrial, outskirts.
 • URBANISATION: more and more people live in cities.`},
 });

@@ -354,7 +354,7 @@ Tip: consonant at the end → mostly он; -а, -я → она; -о, -е → о�
 
 ⚠️ Traps:
 • папа, дедушка, дядя – masculine (they are men!).
-• Words ending in -ь must be learnt: день, дождь, словарь, учитель (он); ночь, дверь, тетрадь, мышь, осень (она).
+• Words ending in -ь must be learned: день, дождь, словарь, учитель (он); ночь, дверь, тетрадь, мышь, осень (она).
 • имя, время – neuter.
 • Russian gender is often different from German: книга (она) – das Buch; девочка (она) – das Mädchen; солнце (оно) – die Sonne.
 
@@ -963,7 +963,7 @@ X('rx5-zhishi','✍️',['жи-ши, ча-ща, чу-щу','Жи-ши, ча-ща
   L('щ_ка',['у','ю','и'],'rxZhiShi',['ein Fisch','рыба','a fish']),
   W(['ручка','ручька','рутчка'],'rxZhiShi'),
   W(['ночной','ночьной','ночъной'],'rxZhiShi'),
-  M('Welches Wort ist FALSCH geschrieben?','Какое слово написано НЕПРАВИЛЬНО?','Which word is spelt WRONGLY?',['чюдо','туча','лыжи','роща'],'rxZhiShi'),
+  M('Welches Wort ist FALSCH geschrieben?','Какое слово написано НЕПРАВИЛЬНО?','Which word is spelled WRONGLY?',['чюдо','туча','лыжи','роща'],'rxZhiShi'),
   P('Welcher Buchstabe fehlt? Ordne zu.','Какая буква пропущена? Соедини слово и букву.','Which letter is missing? Match word and letter.',[['ж_знь','и'],['ч_до','у'],['рощ_','а']],'rxZhiShi'),
   F('Nach ж und ш schreibt man и, auch wenn man [ы] hört.','После ж и ш пишем и, хотя слышим [ы].','After ж and ш you write и, even though you hear [ы].',true,'rxZhiShi'),
   M('Welche drei Wörter sind Ausnahmen (исключения) und werden mit «ю» geschrieben?','Какие три слова – исключения и пишутся с буквой «ю»?','Which three words are exceptions and are written with «ю»?',['жюри, брошюра, парашют','жук, шуба, шум','чудо, щука, чулок'],'rxZhiShi'),
@@ -1077,8 +1077,8 @@ X('rx5-reading','📖',['Lesen und Verstehen','Чтение и понимани�
   N(RQ('',TX_PIROG,'Wie viele Minuten stand der Kuchen im Ofen? (Schreibe die Zahl.)'),'Прочитай текст и ответь на вопрос: сколько минут пирог стоял в духовке? (Напиши число.)','Read the text and answer the question: how many minutes was the cake in the oven? (Write the number.)',40,'rxReading'),
   R('',TX_PIROG,'Wer hat die Äpfel gewaschen?','Кто помыл яблоки?','Who washed the apples?',['Мила','мама','бабушка'],'rxReading'),
   R('',TX_PIROG,'Welche Überschrift (заголовок) passt am besten zum GANZEN Text?','Какой заголовок лучше всего подходит ко ВСЕМУ тексту?','Which title fits the WHOLE text best?',['Пирог для бабушки','Мила моет яблоки','Сорок минут'],'rxReading'),
-  R('Белка',TX_BELKA,'Was macht das Eichhörnchen im Herbst?','Что делает белка осенью?','What does the squirrel do in autumn?',['собирает орехи и грибы','улетает на юг','спит весь день'],'rxReading'),
-  R('Белка',TX_BELKA,'Warum ist das graue Fell im Winter nützlich?','Чем полезна серая шубка зимой?','Why is the grey fur useful in winter?',['белку труднее заметить','белка быстрее бегает','белка находит больше орехов'],'rxReading'),
+  R('Белка',TX_BELKA,'Was macht das Eichhörnchen im Herbst?','Что делает белка осенью?','What does the squirrel do in fall?',['собирает орехи и грибы','улетает на юг','спит весь день'],'rxReading'),
+  R('Белка',TX_BELKA,'Warum ist das graue Fell im Winter nützlich?','Чем полезна серая шубка зимой?','Why is the gray fur useful in winter?',['белку труднее заметить','белка быстрее бегает','белка находит больше орехов'],'rxReading'),
   R('На велосипедах',TX_RAD,'Was ist der Hauptgedanke (главная мысль) des Textes?','Какая главная мысль текста?','What is the main idea of the text?',['В беде надо помогать друг другу.','На велосипеде ездить опасно.','К реке надо приезжать рано.'],'rxReading'),
   O(RQ('На велосипедах',TX_RAD,'Bringe die Ereignisse in die richtige Reihenfolge.'),'Прочитай текст и расставь события по порядку.','Read the text and put the events in the right order.',['поехали к реке','лопнула шина','починили колесо','приехали к реке'],'rxReading'),
 ]),

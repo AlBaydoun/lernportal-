@@ -33,7 +33,7 @@ function qRemainder(){
 }
 const WP_ITEMS = [
   {de:'Tablets', ru:'планшетов', en:'tablets', one:'Ein Tablet', unit:[150,420]},
-  {de:'Fußbälle', ru:'футбольных мячей', en:'footballs', one:'Ein Fußball', unit:[15,45]},
+  {de:'Fußbälle', ru:'футбольных мячей', en:'soccer balls', one:'Ein Fußball', unit:[15,45]},
   {de:'Bücher', ru:'книг', en:'books', one:'Ein Buch', unit:[8,24]},
   {de:'Stühle', ru:'стульев', en:'chairs', one:'Ein Stuhl', unit:[35,90]},
   {de:'Roller', ru:'самокатов', en:'scooters', one:'Ein Roller', unit:[60,180]},
@@ -177,7 +177,7 @@ function qDuration(){
   const p = n => String(n).padStart(2,'0');
   return {t:'num', q:`Ein Film beginnt um ${h1}:${p(m1)} Uhr und endet um ${h2}:${p(m2)} Uhr.\nWie viele MINUTEN dauert er?`,
     tr:{ru:`Фильм начинается в ${h1}:${p(m1)} и заканчивается в ${h2}:${p(m2)}. Сколько МИНУТ он длится?`,
-        en:`A film starts at ${h1}:${p(m1)} and ends at ${h2}:${p(m2)}. How many MINUTES does it last?`},
+        en:`A movie starts at ${h1}:${p(m1)} and ends at ${h2}:${p(m2)}. How many MINUTES does it last?`},
     a:total, unit:'min', h:'timeCalc', pts:2};
 }
 function qPerimeter(){
@@ -233,7 +233,7 @@ function qMental(){
     ()=>{const a=ri(6,12),b=ri(6,12);return [`${a} · ${b}`,a*b];},
   ];
   const k = pick(kinds)();
-  return {t:'num', q:`Kopfrechnen:  ${k[0]} = ?`, tr:{ru:`Устный счёт: ${k[0]} = ?`,en:`Mental maths: ${k[0]} = ?`}, a:k[1], h:'mental', pts:1};
+  return {t:'num', q:`Kopfrechnen:  ${k[0]} = ?`, tr:{ru:`Устный счёт: ${k[0]} = ?`,en:`Mental math: ${k[0]} = ?`}, a:k[1], h:'mental', pts:1};
 }
 function qTwoStep(){
   const kinds = [
@@ -292,7 +292,7 @@ function qMental5(){
     ()=>{const a=ri(25,75);return [`${a} · 11`,a*11];},
   ];
   const k=pick(kinds)();
-  return {t:'num', q:`Kopfrechnen:  ${k[0]} = ?`, tr:{ru:`Устный счёт: ${k[0]} = ?`,en:`Mental maths: ${k[0]} = ?`}, a:k[1], h:'mental', pts:1};
+  return {t:'num', q:`Kopfrechnen:  ${k[0]} = ?`, tr:{ru:`Устный счёт: ${k[0]} = ?`,en:`Mental math: ${k[0]} = ?`}, a:k[1], h:'mental', pts:1};
 }
 
 /* ---------- SVG figures ---------- */

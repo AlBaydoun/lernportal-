@@ -603,7 +603,7 @@ addTests([
       pairs:[['Globus','Modell der Erde als Kugel'],['Atlas','Buch mit vielen Karten'],['Luftbild','Foto von oben, z. B. aus dem Flugzeug'],['Diagramm','Zahlen als Bild, z. B. mit Säulen']], h:'teFach', pts:4},
     {t:'tf', q:'Richtig oder falsch?\n„Der Globus zeigt die Formen und Größen der Länder richtig.“', tr:{ru:'Верно или неверно: «Глобус правильно показывает формы и размеры стран».',en:'True or false: "The globe shows the shapes and sizes of countries correctly."'}, a:true, h:'teFach', pts:1},
     {t:'tf', q:'Richtig oder falsch?\n„Auf einem Globus kannst du alle Kontinente gleichzeitig sehen.“', tr:{ru:'Верно или неверно: «На глобусе можно увидеть все континенты одновременно».',en:'True or false: "On a globe you can see all the continents at the same time."'}, a:false, h:'teFach', pts:1},
-    {t:'mc', q:'Was erklärt die Zeichen und Farben einer Karte?', tr:{ru:'Что объясняет знаки и цвета карты?',en:'What explains the symbols and colours of a map?'},
+    {t:'mc', q:'Was erklärt die Zeichen und Farben einer Karte?', tr:{ru:'Что объясняет знаки и цвета карты?',en:'What explains the symbols and colors of a map?'},
       opts:['die Legende','der Maßstab','der Globus','das Luftbild'], a:0, h:'teFach', pts:1},
     {t:'text', q:'Wie heißt das kugelförmige Modell der Erde? Schreibe das Wort.', tr:{ru:'Как называется модель Земли в форме шара? Напиши слово по-немецки.',en:'What is the ball-shaped model of the Earth called? Write the German word.'},
       a:['Globus','der Globus','Erdglobus','der Erdglobus'], h:'teFach', pts:1},
@@ -757,7 +757,7 @@ Example: 6 °C, 10 °C, 14 °C, 10 °C → 6 + 10 + 14 + 10 = 40 → 40 : 4 = 10
 
 2️⃣ PRECIPITATION (Niederschlag) – rain, snow and hail
 • Instrument: RAIN GAUGE (Niederschlagsmesser), set up in the open, not under a tree.
-• Unit: millimetres (mm). 1 mm of precipitation = 1 litre of water on 1 square metre.
+• Unit: millimeters (mm). 1 mm of precipitation = 1 liter of water on 1 square meter.
 • The precipitation of a month is ADDED UP (monthly total).
 
 3️⃣ CLIMATE and CLIMATE GRAPH (Klimadiagramm)
@@ -790,7 +790,7 @@ addTests([
       opts:['mit dem Thermometer','mit dem Niederschlagsmesser','mit der Windfahne','mit dem Kompass'], a:0, h:'teWetter', pts:1},
     {t:'mc', q:'Wo misst man die Lufttemperatur richtig?', tr:{ru:'Где правильно измерять температуру воздуха?',en:'Where do you measure the air temperature correctly?'},
       opts:['im Schatten, etwa 2 m über dem Boden','in der prallen Sonne an einer Hauswand','direkt auf dem Boden im Gras'], a:0, h:'teWetter', pts:1},
-    {t:'tf', q:'Richtig oder falsch?\n„1 mm Niederschlag bedeutet: 1 Liter Wasser fiel auf 1 Quadratmeter.“', tr:{ru:'Верно или неверно: «1 мм осадков значит: на 1 квадратный метр выпал 1 литр воды».',en:'True or false: "1 mm of precipitation means 1 litre of water fell on 1 square metre."'}, a:true, h:'teWetter', pts:1},
+    {t:'tf', q:'Richtig oder falsch?\n„1 mm Niederschlag bedeutet: 1 Liter Wasser fiel auf 1 Quadratmeter.“', tr:{ru:'Верно или неверно: «1 мм осадков значит: на 1 квадратный метр выпал 1 литр воды».',en:'True or false: "1 mm of precipitation means 1 liter of water fell on 1 square meter."'}, a:true, h:'teWetter', pts:1},
     {t:'mc', q:'Was zählt NICHT zum Niederschlag?', tr:{ru:'Что НЕ относится к осадкам?',en:'What does NOT count as precipitation?'},
       opts:['Wind','Regen','Schnee','Hagel'], a:0, h:'teWetter', pts:1},
     {t:'num', q:'Gemessen wurden 4 °C, 8 °C, 12 °C und 8 °C. Wie hoch ist der Mittelwert?', tr:{ru:'Измерили 4 °C, 8 °C, 12 °C и 8 °C. Чему равно среднее значение?',en:'The readings were 4 °C, 8 °C, 12 °C and 8 °C. What is the mean?'}, a:8, unit:'°C', h:'teWetter', pts:1},
@@ -811,7 +811,7 @@ addTests([
       opts:['April','Juli','Dezember','Januar'], a:0, h:'teWetter', pts:1},
     {t:'tf', q:'Schau dir das Klimadiagramm an. Richtig oder falsch?\n„An diesem Ort fällt in jedem Monat Niederschlag.“', tr:{ru:'Посмотри на климатическую диаграмму. Верно или неверно: «В этом месте осадки выпадают каждый месяц».',en:'Look at the climate graph. True or false: "In this place there is precipitation in every month."'}, svg:SVG_TEST, a:true, h:'teWetter', pts:1},
     {t:'num', q:'Die zwölf Monatsmittel der Temperatur ergeben zusammen 120 °C. Wie hoch ist die Jahresmitteltemperatur?', tr:{ru:'Двенадцать средних месячных температур вместе дают 120 °C. Чему равна среднегодовая температура?',en:'The twelve monthly mean temperatures add up to 120 °C. What is the mean annual temperature?'}, a:10, unit:'°C', h:'teWetter', pts:1},
-    {t:'num', q:'Im Juli fielen 80 mm Niederschlag. Wie viele Liter Wasser sind auf 1 m² gefallen?', tr:{ru:'В июле выпало 80 мм осадков. Сколько литров воды выпало на 1 м²?',en:'In July 80 mm of precipitation fell. How many litres of water fell on 1 m²?'}, a:80, unit:'Liter', h:'teWetter', pts:1},
+    {t:'num', q:'Im Juli fielen 80 mm Niederschlag. Wie viele Liter Wasser sind auf 1 m² gefallen?', tr:{ru:'В июле выпало 80 мм осадков. Сколько литров воды выпало на 1 м²?',en:'In July 80 mm of precipitation fell. How many liters of water fell on 1 m²?'}, a:80, unit:'Liter', h:'teWetter', pts:1},
     {t:'order', q:'So beschreibst du ein Klimadiagramm. Ordne die Schritte.', tr:{ru:'Так описывают климатическую диаграмму. Расставь шаги по порядку.',en:'This is how you describe a climate graph. Put the steps in order.'},
       items:['Ort und Lage nennen','Temperatur beschreiben: wärmster und kältester Monat','Niederschlag beschreiben: feuchtester und trockenster Monat','Zusammenfassen: Wie ist das Klima dort?'], h:'teWetter', pts:2},
     {t:'mc', q:'Welcher Satz beschreibt das KLIMA und nicht das Wetter?', tr:{ru:'Какое предложение описывает КЛИМАТ, а не погоду?',en:'Which sentence describes the CLIMATE and not the weather?'},
@@ -948,7 +948,7 @@ About half of Germany's land is used for farming. Farmers (Landwirte) produce ou
 One more example: in the Altes Land near Hamburg a great many apples grow.
 
 3️⃣ From the field to the supermarket
-BREAD: the farmer sows wheat → the wheat ripens → the combine harvester (Mähdrescher) harvests it (it cuts the crop and separates the grains from the straw) → the mill grinds flour → the bakery bakes bread → the shop sells it.
+BREAD: the farmer sows wheat → the wheat ripens → the combine harvester (Mähdrescher) harvests it (it cuts the crop and separates the grains from the straw) → the mill grinds flour → the bakery bakes bread → the store sells it.
 MILK: the cow is milked → the milk is cooled in a tank → a milk tanker collects it → the dairy (Molkerei) heats and bottles it and also makes yoghurt, butter and cheese → supermarket.
 
 4️⃣ Farming is changing
@@ -997,7 +997,7 @@ addTests([
       opts:['in der Molkerei','in der Mühle','in der Bäckerei','im Gewächshaus'], a:0, h:'teLandwirtschaft', pts:1},
     {t:'mc', q:'Was ist ein Melkroboter?', tr:{ru:'Что такое доильный робот (Melkroboter)?',en:'What is a milking robot?'},
       opts:['eine Maschine, die die Kühe melkt, wenn sie von selbst hineingehen','ein Roboter, der Milch zu Käse macht','eine Maschine, die das Getreide erntet'], a:0, h:'teLandwirtschaft', pts:1},
-    {t:'mc', q:'Woran erkennst du Bio-Lebensmittel im Supermarkt?', tr:{ru:'Как узнать в супермаркете био-продукты?',en:'How can you recognise organic food in the supermarket?'},
+    {t:'mc', q:'Woran erkennst du Bio-Lebensmittel im Supermarkt?', tr:{ru:'Как узнать в супермаркете био-продукты?',en:'How can you recognize organic food in the supermarket?'},
       opts:['am Bio-Siegel auf der Packung','an der grünen Farbe der Packung','am höheren Gewicht'], a:0, h:'teLandwirtschaft', pts:1},
     {t:'tf', q:'Richtig oder falsch?\n„Bio-Landwirte verwenden keine chemisch-synthetischen Spritzmittel.“', tr:{ru:'Верно или неверно: «Био-фермеры не используют химико-синтетические ядохимикаты».',en:'True or false: "Organic farmers do not use synthetic chemical sprays."'}, a:true, h:'teLandwirtschaft', pts:1},
     {t:'mc', q:'Warum ist Bio-Fleisch meist teurer?', tr:{ru:'Почему био-мясо обычно дороже?',en:'Why is organic meat usually more expensive?'},
@@ -1132,8 +1132,8 @@ Example – a wooden table: the forester fells the tree (1) → the joinery make
 In Germany today about 3 in 4 working people work in the tertiary sector, but only about 1 in 100 in the primary sector.
 
 4️⃣ LOCATION FACTORS (Standortfaktoren) – why does a company build exactly here?
-• raw materials nearby • enough workers • good transport links (motorway, railway, river with a port, airport) • enough space • customers nearby
-A steelworks needs huge amounts of ore and coal → ideally on a river with a port, because ships carry heavy goods cheaply. A parcel warehouse mainly needs a motorway nearby.
+• raw materials nearby • enough workers • good transport links (highway, railway, river with a port, airport) • enough space • customers nearby
+A steelworks needs huge amounts of ore and coal → ideally on a river with a port, because ships carry heavy goods cheaply. A parcel warehouse mainly needs a highway nearby.
 
 5️⃣ STRUCTURAL CHANGE (Strukturwandel) in the Ruhr area
 • In the past: coal from the mines (Zechen) and steel from the steelworks. Hundreds of thousands of people worked there.

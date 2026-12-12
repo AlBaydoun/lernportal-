@@ -27,7 +27,7 @@ const TESTS_CORE_HIGH = [
     {t:'mc', q:'Wie nennt man einen Winkel von genau 90°?', tr:{ru:'Как называется угол ровно в 90°?',en:'What is a 90° angle called?'}, opts:['rechter Winkel','spitzer Winkel','stumpfer Winkel'], a:0, h:'angles', pts:1}]; } },
 
 { id:'m6-mix', grade:6, subject:'math', icon:'🎡', genTest:true,
-  title:{de:'Mathe-Mix Klasse 6',ru:'Микс по математике 6 класс',en:'Maths Mix Grade 6'},
+  title:{de:'Mathe-Mix Klasse 6',ru:'Микс по математике 6 класс',en:'Math Mix Grade 6'},
   desc:{de:'10 zufällige Aufgaben aus dem ganzen Schuljahr',ru:'10 случайных заданий за весь год',en:'10 random tasks from the whole year'},
   gen(){ const pool=[qFracSimplify,qFracOf,qFracAddSame,qDecAdd,qDecMul,qAngleTriangle,qArea,qUnit,qRound,qOrderOps];
     const qs=[]; for(let i=0;i<10;i++) qs.push(pick(pool)()); return qs; } },
@@ -73,7 +73,7 @@ const TESTS_CORE_HIGH = [
   gen(){ const a=ri(3,9); return [qVolumeQuader(),qVolumeQuader(),qCylinder(),
     {t:'num', q:`Ein Würfel hat die Kantenlänge ${a} cm. Berechne das Volumen.  (V = a³)`, tr:{ru:`Куб с ребром ${a} см. Найди объём. (V = a³)`,en:`A cube has edge ${a} cm. Find the volume.`}, a:a*a*a, unit:'cm³', h:'volume', pts:1},
     {t:'num', q:`Ein Würfel hat die Kantenlänge ${a} cm. Berechne die Oberfläche.  (O = 6 · a²)`, tr:{ru:`Куб с ребром ${a} см. Найди площадь поверхности. (S = 6a²)`,en:`A cube has edge ${a} cm. Find the surface area.`}, a:6*a*a, unit:'cm²', h:'volume', pts:2},
-    {t:'mc', q:'Wie viele cm³ sind 1 Liter?', tr:{ru:'Сколько см³ в 1 литре?',en:'How many cm³ are 1 litre?'}, opts:['1.000','100','10.000'], a:0, h:'volume', pts:1},
+    {t:'mc', q:'Wie viele cm³ sind 1 Liter?', tr:{ru:'Сколько см³ в 1 литре?',en:'How many cm³ are 1 liter?'}, opts:['1.000','100','10.000'], a:0, h:'volume', pts:1},
     qArea(), qPerimeter()]; } },
 
 { id:'m8-stat', grade:8, subject:'math', icon:'📊', genTest:true,
@@ -128,7 +128,7 @@ const TESTS_CORE_HIGH = [
 /* ================= DEUTSCH ================= */
 { id:'d6-satz', grade:6, subject:'german', icon:'🔗',
   title:{de:'Haupt- & Nebensätze',ru:'Главные и придаточные',en:'Main & Subordinate Clauses'},
-  desc:{de:'Satzgefüge erkennen und Kommas setzen',ru:'Сложные предложения и запятые',en:'Recognising clauses and setting commas'},
+  desc:{de:'Satzgefüge erkennen und Kommas setzen',ru:'Сложные предложения и запятые',en:'Recognizing clauses and setting commas'},
   qs:[
     {t:'mc', q:'„Ich bleibe zu Hause, weil ich krank bin."\nWelcher Teil ist der NEBENSATZ?', tr:{ru:'Какая часть – придаточное предложение?',en:'Which part is the subordinate clause?'}, opts:['weil ich krank bin','Ich bleibe zu Hause'], a:0, h:'satzgefuege', pts:1},
     {t:'mc', q:'Wo steht das Verb im Nebensatz?', tr:{ru:'Где стоит глагол в придаточном?',en:'Where is the verb in a subordinate clause?'}, opts:['am Ende','an zweiter Stelle','am Anfang'], a:0, h:'satzgefuege', pts:1},
@@ -236,8 +236,8 @@ const TESTS_CORE_HIGH = [
   desc:{de:'Die einfache Vergangenheit + unregelmäßige Verben',ru:'Прошедшее время и неправильные глаголы',en:'The simple past and irregular verbs'},
   gen(){ return [qIrregPast(),qIrregPast(),qIrregPast(),qIrregPast(),
     {t:'mc', q:'She ___ to school yesterday.', tr:{ru:'Выбери: She ___ to school yesterday.',en:'Choose: She ___ to school yesterday.'}, opts:['walked','walks','walk'], a:0, h:'engPast', pts:1},
-    {t:'mc', q:'Verneine richtig: „He played football." →', tr:{ru:'Отрицание: „He played football." →',en:'Negate: "He played football." →'}, opts:['He didn’t play football.','He didn’t played football.','He not played football.'], a:0, h:'engPast', pts:1},
-    {t:'mc', q:'Welche Frage ist richtig?', tr:{ru:'Какой вопрос правильный?',en:'Which question is correct?'}, opts:['Did you see the film?','Did you saw the film?','You did see the film?'], a:0, h:'engPast', pts:1},
+    {t:'mc', q:'Verneine richtig: „He played soccer." →', tr:{ru:'Отрицание: „He played soccer." →',en:'Negate: "He played soccer." →'}, opts:['He didn’t play soccer.','He didn’t played soccer.','He not played soccer.'], a:0, h:'engPast', pts:1},
+    {t:'mc', q:'Welche Frage ist richtig?', tr:{ru:'Какой вопрос правильный?',en:'Which question is correct?'}, opts:['Did you see the movie?','Did you saw the movie?','You did see the movie?'], a:0, h:'engPast', pts:1},
     {t:'text', q:'Simple Past von „study": I ___ for the test.', tr:{ru:'Simple Past глагола „study"?',en:'Simple past of "study"?'}, a:['studied'], h:'engPast', pts:1}]; } },
 
 { id:'e6-irreg', grade:6, subject:'english', icon:'📋', genTest:true,
@@ -251,7 +251,7 @@ const TESTS_CORE_HIGH = [
   qs:[
     {t:'mc', q:'Look! She ___ a book.', tr:{ru:'Выбери: Look! She ___ a book.',en:'Choose: Look! She ___ a book.'}, opts:['is reading','reads','read'], a:0, h:'engProgressive', pts:1},
     {t:'mc', q:'I ___ TV at the moment.', tr:{ru:'Выбери: I ___ TV at the moment.',en:'Choose: I ___ TV at the moment.'}, opts:['am watching','watch','watches'], a:0, h:'engProgressive', pts:1},
-    {t:'mc', q:'They ___ football now.', tr:{ru:'Выбери: They ___ football now.',en:'Choose: They ___ football now.'}, opts:['are playing','play','is playing'], a:0, h:'engProgressive', pts:1},
+    {t:'mc', q:'They ___ soccer now.', tr:{ru:'Выбери: They ___ soccer now.',en:'Choose: They ___ soccer now.'}, opts:['are playing','play','is playing'], a:0, h:'engProgressive', pts:1},
     {t:'text', q:'Schreibe die ing-Form von „make":', tr:{ru:'ing-форма глагола „make"?',en:'ing-form of "make"?'}, a:['making'], h:'engProgressive', pts:1},
     {t:'text', q:'Schreibe die ing-Form von „sit":', tr:{ru:'ing-форма глагола „sit"?',en:'ing-form of "sit"?'}, a:['sitting'], h:'engProgressive', pts:1},
     {t:'mc', q:'Welches Signalwort passt zum Present Progressive?', tr:{ru:'Какое слово-сигнал для Present Progressive?',en:'Which signal word fits the present progressive?'}, opts:['at the moment','every day','usually'], a:0, h:'engProgressive', pts:1},
@@ -274,7 +274,7 @@ const TESTS_CORE_HIGH = [
   desc:{de:'bigger, the biggest, more interesting ...',ru:'bigger, the biggest, more interesting',en:'bigger, the biggest, more interesting'},
   gen(){ return [qCompAdj(),qCompAdj(),qCompAdj(),qCompAdj(),
     {t:'mc', q:'She is ___ than her brother.', tr:{ru:'Выбери: She is ___ than her brother.',en:'Choose: She is ___ than her brother.'}, opts:['taller','tallest','more tall'], a:0, h:'engComp', pts:1},
-    {t:'mc', q:'This is ___ film I have ever seen.', tr:{ru:'Выбери: This is ___ film I have ever seen.',en:'Choose: This is ___ film I have ever seen.'}, opts:['the best','the better','the goodest'], a:0, h:'engComp', pts:1},
+    {t:'mc', q:'This is ___ movie I have ever seen.', tr:{ru:'Выбери: This is ___ movie I have ever seen.',en:'Choose: This is ___ movie I have ever seen.'}, opts:['the best','the better','the goodest'], a:0, h:'engComp', pts:1},
     {t:'mc', q:'My bag is as heavy ___ yours.', tr:{ru:'Выбери: My bag is as heavy ___ yours.',en:'Choose: My bag is as heavy ___ yours.'}, opts:['as','than','that'], a:0, h:'engComp', pts:1},
     {t:'mc', q:'Wie steigert man lange Adjektive?', tr:{ru:'Как сравнивают длинные прилагательные?',en:'How do you compare long adjectives?'}, opts:['mit more / most','mit -er / -est','gar nicht'], a:0, h:'engComp', pts:1}]; } },
 

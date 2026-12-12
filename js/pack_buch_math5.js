@@ -139,11 +139,11 @@ function svgTally(rows){
 }
 /* survey themes: [question de, ru, en, [[label de, ru, en], …]] */
 const SURVEYS=[
-  ['Lieblingssport','Любимый вид спорта','Favourite sport',[['Fußball','футбол','football'],['Schwimmen','плавание','swimming'],['Tanzen','танцы','dancing'],['Handball','гандбол','handball']]],
-  ['Lieblingsobst','Любимый фрукт','Favourite fruit',[['Apfel','яблоко','apple'],['Banane','банан','banana'],['Erdbeere','клубника','strawberry'],['Traube','виноград','grape']]],
+  ['Lieblingssport','Любимый вид спорта','Favorite sport',[['Fußball','футбол','soccer'],['Schwimmen','плавание','swimming'],['Tanzen','танцы','dancing'],['Handball','гандбол','handball']]],
+  ['Lieblingsobst','Любимый фрукт','Favorite fruit',[['Apfel','яблоко','apple'],['Banane','банан','banana'],['Erdbeere','клубника','strawberry'],['Traube','виноград','grape']]],
   ['Weg zur Schule','Дорога в школу','Way to school',[['Bus','автобус','bus'],['Fahrrad','велосипед','bike'],['zu Fuß','пешком','on foot'],['Auto','машина','car']]],
-  ['Lieblingsfarbe','Любимый цвет','Favourite colour',[['Blau','синий','blue'],['Rot','красный','red'],['Grün','зелёный','green'],['Gelb','жёлтый','yellow']]],
-  ['Lieblingsfach','Любимый предмет','Favourite subject',[['Sport','физкультура','PE'],['Mathe','математика','maths'],['Kunst','рисование','art'],['Englisch','английский','English']]],
+  ['Lieblingsfarbe','Любимый цвет','Favorite color',[['Blau','синий','blue'],['Rot','красный','red'],['Grün','зелёный','green'],['Gelb','жёлтый','yellow']]],
+  ['Lieblingsfach','Любимый предмет','Favorite subject',[['Sport','физкультура','PE'],['Mathe','математика','math'],['Kunst','рисование','art'],['Englisch','английский','English']]],
 ];
 function distinctNums(k,lo,hi){ const s=new Set(); while(s.size<k) s.add(ri(lo,hi)); return [...s]; }
 function gStrich(){
@@ -725,7 +725,7 @@ function gDezi(){
   const mitte=()=>{ const a=ri(1,8);
     return N(h,`Welche Zahl liegt genau in der Mitte zwischen 0,${a} und 0,${a+1}?`,`Какое число лежит ровно посередине между 0,${a} и 0,${a+1}?`,`Which number lies exactly in the middle between 0,${a} and 0,${a+1}?`,(a*10+5)/100); };
   const groesse=()=>{ const k=ri(0,2);
-    if(k===0){ const c=ri(105,995); return N(h,`Wie viele Zentimeter sind ${kom(c/100)} m?`,`Сколько сантиметров в ${kom(c/100)} m?`,`How many centimetres are ${kom(c/100)} m?`,c,'cm'); }
+    if(k===0){ const c=ri(105,995); return N(h,`Wie viele Zentimeter sind ${kom(c/100)} m?`,`Сколько сантиметров в ${kom(c/100)} m?`,`How many centimeters are ${kom(c/100)} m?`,c,'cm'); }
     if(k===1){ const g=50*ri(3,99); return N(h,`Wie viele Gramm sind ${kom(g/1000)} kg?`,`Сколько граммов в ${kom(g/1000)} kg?`,`How many grams are ${kom(g/1000)} kg?`,g,'g'); }
     const c=ri(105,999); return N(h,`Wie viele Cent sind ${(c/100).toFixed(2).replace('.',',')} €?`,`Сколько центов в ${(c/100).toFixed(2).replace('.',',')} €?`,`How many cents are ${(c/100).toFixed(2).replace('.',',')} €?`,c,'ct'); };
   const zehntel=()=>{ if(ri(0,1)){ const n=ri(11,49); return N(h,`Wie viele Zehntel sind ${kom(n/10)}?`,`Сколько десятых в числе ${kom(n/10)}?`,`How many tenths are ${kom(n/10)}?`,n); }
@@ -753,7 +753,7 @@ addTests([
       Q('order','spDezimal','Ordne die Zahlen. Beginne mit der kleinsten.','Расположи числа по порядку. Начни с самого маленького.','Order the numbers. Start with the smallest.',{items:['0,09','0,4','0,45','0,5'],pts:2}),
       N('spDezimal','Welche Ziffer steht in 6,284 an der Hundertstelstelle?','Какая цифра стоит в числе 6,284 в разряде сотых (Hundertstel)?','Which digit is in the hundredths place of 6,284?',8),
       Q('match','spDezimal','Welcher Bruch gehört zu welcher Dezimalzahl?','Какая дробь соответствует какой десятичной дроби?','Which fraction belongs to which decimal?',{pairs:[['1/2','0,5'],['1/4','0,25'],['3/4','0,75'],['1/5','0,2']],pts:4}),
-      N('spDezimal','Wie viele Zentimeter sind 1,35 m?','Сколько сантиметров в 1,35 m?','How many centimetres are 1,35 m?',135,'cm'),
+      N('spDezimal','Wie viele Zentimeter sind 1,35 m?','Сколько сантиметров в 1,35 m?','How many centimeters are 1,35 m?',135,'cm'),
       TF('spDezimal','0,47 ist größer als 0,5, weil 47 größer als 5 ist.','0,47 больше, чем 0,5, потому что 47 больше 5.','0,47 is larger than 0,5 because 47 is larger than 5.',false),
       N('spDezimal','Welche Zahl liegt genau in der Mitte zwischen 0,6 und 0,7?','Какое число лежит ровно посередине между 0,6 и 0,7?','Which number lies exactly in the middle between 0,6 and 0,7?',0.65),
       N('spDezimal','Wie viele Zehntel sind 1,8?','Сколько десятых в числе 1,8?','How many tenths are 1,8?',18),

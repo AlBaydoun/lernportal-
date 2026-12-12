@@ -3,10 +3,10 @@ const TESTS_ENGLISH = [
 
 /* ---------------- KLASSE 4 ---------------- */
 { id:'e4-first', grade:4, subject:'english', icon:'🌈',
-  title:{de:'Colours, Numbers & Animals',ru:'Цвета, числа и животные',en:'Colours, Numbers & Animals'},
+  title:{de:'Colors, Numbers & Animals',ru:'Цвета, числа и животные',en:'Colors, Numbers & Animals'},
   desc:{de:'Die wichtigsten ersten Wörter',ru:'Самые важные первые слова',en:'The most important first words'},
   qs:[
-    {t:'match', q:'Verbinde die Farben mit der deutschen Bedeutung:', tr:{ru:'Соедини цвета с переводом:',en:'Match the colours:'},
+    {t:'match', q:'Verbinde die Farben mit der deutschen Bedeutung:', tr:{ru:'Соедини цвета с переводом:',en:'Match the colors:'},
       pairs:[['red','rot'],['blue','blau'],['green','grün'],['yellow','gelb']], h:'engVocab', pts:4},
     {t:'mc', q:'Wie heißt die Zahl 7 auf Englisch?', tr:{ru:'Как по-английски число 7?',en:'What is 7 in English?'}, opts:['seven','six','eleven','seventeen'], a:0, h:'engVocab', pts:1},
     {t:'mc', q:'„twelve" bedeutet ...', tr:{ru:'„twelve" – это ...',en:'"twelve" means ...'}, opts:['12','20','2','11'], a:0, h:'engVocab', pts:1},
@@ -14,7 +14,7 @@ const TESTS_ENGLISH = [
     {t:'mc', q:'Welches Tier ist „der Vogel"?', tr:{ru:'Какое слово значит «птица»?',en:'Which animal is "der Vogel"?'}, opts:['bird','bear','bee','bat'], a:0, h:'engVocab', pts:1},
     {t:'match', q:'Verbinde die Zahlen:', tr:{ru:'Соедини числа:',en:'Match the numbers:'},
       pairs:[['three','3'],['five','5'],['eight','8'],['ten','10']], h:'engVocab', pts:4},
-    {t:'mc', q:'What colour is the sun?', tr:{ru:'Какого цвета солнце?',en:'What colour is the sun?'}, opts:['yellow','blue','green','black'], a:0, h:'engVocab', pts:1},
+    {t:'mc', q:'What color is the sun?', tr:{ru:'Какого цвета солнце?',en:'What color is the sun?'}, opts:['yellow','blue','green','black'], a:0, h:'engVocab', pts:1},
     {t:'mc', q:'Wie heißt „das Pferd" auf Englisch?', tr:{ru:'Как по-английски «лошадь»?',en:'What is "das Pferd" in English?'}, opts:['horse','house','mouse','hedgehog'], a:0, h:'engVocab', pts:1},
   ]},
 
@@ -41,8 +41,8 @@ const TESTS_ENGLISH = [
   qs:[
     {t:'match', q:'Verbinde die Schulsachen:', tr:{ru:'Соедини школьные предметы:',en:'Match the school things:'},
       pairs:[['pen','Stift'],['book','Buch'],['chair','Stuhl'],['table','Tisch']], h:'engVocab', pts:4},
-    {t:'mc', q:'Wie sagst du: „Ich spiele gern Fußball"?', tr:{ru:'Как сказать: «Я люблю играть в футбол»?',en:'How do you say: "I like playing football"?'},
-      opts:['I like playing football.','I like play football.','I am like football.'], a:0, h:'engVocab', pts:1},
+    {t:'mc', q:'Wie sagst du: „Ich spiele gern Fußball"?', tr:{ru:'Как сказать: «Я люблю играть в футбол»?',en:'How do you say: "I like playing soccer"?'},
+      opts:['I like playing soccer.','I like play soccer.','I am like soccer.'], a:0, h:'engVocab', pts:1},
     {t:'mc', q:'Wie heißt „Montag" auf Englisch?', tr:{ru:'Как по-английски «понедельник»?',en:'What is "Montag" in English?'}, opts:['Monday','Sunday','Money-day','Mayday'], a:0, h:'engVocab', pts:1},
     {t:'mc', q:'What day comes after Monday?', tr:{ru:'Какой день после понедельника?',en:'What day comes after Monday?'}, opts:['Tuesday','Thursday','Sunday','Friday'], a:0, h:'engVocab', pts:1},
     {t:'match', q:'Verbinde die Hobbys:', tr:{ru:'Соедини хобби:',en:'Match the hobbies:'},
@@ -87,7 +87,7 @@ const TESTS_ENGLISH = [
   title:{de:'Simple Present',ru:'Simple Present',en:'Simple Present'},
   desc:{de:'He, she, it – das s muss mit!',ru:'He, she, it – не забудь про s!',en:'He, she, it – add the s!'},
   qs:[
-    {t:'mc', q:'She ___ football every day.', tr:{ru:'Выбери: She ___ football every day.',en:'Choose: She ___ football every day.'}, opts:['plays','play','playing'], a:0, h:'engSimplePres', pts:1},
+    {t:'mc', q:'She ___ soccer every day.', tr:{ru:'Выбери: She ___ soccer every day.',en:'Choose: She ___ soccer every day.'}, opts:['plays','play','playing'], a:0, h:'engSimplePres', pts:1},
     {t:'mc', q:'I ___ to school at 8 o’clock.', tr:{ru:'Выбери: I ___ to school at 8 o’clock.',en:'Choose: I ___ to school at 8 o’clock.'}, opts:['go','goes','going'], a:0, h:'engSimplePres', pts:1},
     {t:'mc', q:'My dad ___ in an office.', tr:{ru:'Выбери: My dad ___ in an office.',en:'Choose: My dad ___ in an office.'}, opts:['works','work','worked'], a:0, h:'engSimplePres', pts:1},
     {t:'mc', q:'We ___ TV in the evening.', tr:{ru:'Выбери: We ___ TV in the evening.',en:'Choose: We ___ TV in the evening.'}, opts:['watch','watches','watching'], a:0, h:'engSimplePres', pts:1},
@@ -113,7 +113,7 @@ const TESTS_ENGLISH = [
     {t:'mc', q:'„___ are you sad?" – „Because I lost my pen."', tr:{ru:'„___ are you sad?" – „Because I lost my pen."',en:'"___ are you sad?" – "Because I lost my pen."'}, opts:['Why','When','Where','What'], a:0, h:'engQuestions', pts:1},
     {t:'mc', q:'„___ many brothers have you got?" – „Two."', tr:{ru:'„___ many brothers have you got?" – „Two."',en:'"___ many brothers have you got?" – "Two."'}, opts:['How','What','Who','Where'], a:0, h:'engQuestions', pts:1},
     {t:'mc', q:'Welche Wortstellung ist richtig?', tr:{ru:'Какой порядок слов правильный?',en:'Which word order is correct?'},
-      opts:['Where do you play football?','Where you do play football?','Where play you do football?'], a:0, h:'engQuestions', pts:1},
+      opts:['Where do you play soccer?','Where you do play soccer?','Where play you do soccer?'], a:0, h:'engQuestions', pts:1},
   ]},
 
 { id:'e5-vocab', grade:5, subject:'english', icon:'📚',
@@ -121,7 +121,7 @@ const TESTS_ENGLISH = [
   desc:{de:'Schule, Familie, Freizeit – und a oder an',ru:'Школа, семья, досуг – и a или an',en:'School, family, free time – and a or an'},
   qs:[
     {t:'match', q:'Verbinde die Schulfächer:', tr:{ru:'Соедини школьные предметы:',en:'Match the school subjects:'},
-      pairs:[['maths','Mathematik'],['history','Geschichte'],['science','Naturwissenschaften'],['art','Kunst']], h:'engVocab', pts:4},
+      pairs:[['math','Mathematik'],['history','Geschichte'],['science','Naturwissenschaften'],['art','Kunst']], h:'engVocab', pts:4},
     {t:'match', q:'Verbinde die Freizeitwörter:', tr:{ru:'Соедини слова о досуге:',en:'Match the free-time words:'},
       pairs:[['ride a bike','Fahrrad fahren'],['listen to music','Musik hören'],['meet friends','Freunde treffen'],['do sports','Sport machen']], h:'engVocab', pts:4},
     {t:'mc', q:'a oder an? „___ apple"', tr:{ru:'a или an? „___ apple"',en:'a or an? "___ apple"'}, opts:['an','a'], a:0, noshuffle:true, h:'engArticles', pts:1},
@@ -140,11 +140,11 @@ const TESTS_ENGLISH = [
     {t:'match', q:'Verbinde das Essen:', tr:{ru:'Соедини еду:',en:'Match the food:'},
       pairs:[['apple','Apfel'],['bread','Brot'],['milk','Milch'],['cheese','Käse']], h:'engVocab', pts:4},
     {t:'mc', q:'Wie heißt „das Wasser" auf Englisch?', tr:{ru:'Как по-английски «вода»?',en:'What is "das Wasser" in English?'}, opts:['water','juice','tea'], a:0, h:'engVocab', pts:1},
-    {t:'mc', q:'What do you eat for breakfast?', tr:{ru:'Что едят на завтрак? (выбери разумный ответ)',en:'What do you eat for breakfast?'}, opts:['cereal and toast','a football','my school bag'], a:0, h:'engVocab', pts:1},
+    {t:'mc', q:'What do you eat for breakfast?', tr:{ru:'Что едят на завтрак? (выбери разумный ответ)',en:'What do you eat for breakfast?'}, opts:['cereal and toast','a soccer','my school bag'], a:0, h:'engVocab', pts:1},
     {t:'mc', q:'Wie sagst du: „Ich mag Pizza"?', tr:{ru:'Как сказать: «Я люблю пиццу»?',en:'How do you say "Ich mag Pizza"?'}, opts:['I like pizza.','I am pizza.','I pizza like.'], a:0, h:'engVocab', pts:1},
     {t:'mc', q:'Wie sagst du: „Ich mag keinen Käse"?', tr:{ru:'Как сказать: «Я не люблю сыр»?',en:'How do you say "Ich mag keinen Käse"?'}, opts:['I don’t like cheese.','I no like cheese.','I like no cheese.'], a:0, h:'engVocab', pts:1},
-    {t:'match', q:'Verbinde die Getränke und Süßes:', tr:{ru:'Соедини напитки и сладкое:',en:'Match drinks and sweets:'},
-      pairs:[['orange juice','Orangensaft'],['ice cream','Eis'],['cake','Kuchen'],['sweets','Süßigkeiten']], h:'engVocab', pts:4},
+    {t:'match', q:'Verbinde die Getränke und Süßes:', tr:{ru:'Соедини напитки и сладкое:',en:'Match drinks and candy:'},
+      pairs:[['orange juice','Orangensaft'],['ice cream','Eis'],['cake','Kuchen'],['candy','Süßigkeiten']], h:'engVocab', pts:4},
     {t:'mc', q:'„I am hungry" bedeutet:', tr:{ru:'„I am hungry" значит:',en:'"I am hungry" means:'}, opts:['Ich habe Hunger.','Ich habe Durst.','Ich bin müde.'], a:0, h:'engVocab', pts:1},
   ]},
 
@@ -153,7 +153,7 @@ const TESTS_ENGLISH = [
   desc:{de:'Jahreszeiten, Monate und das Wetter',ru:'Времена года, месяцы и погода',en:'Seasons, months and the weather'},
   qs:[
     {t:'match', q:'Verbinde die Jahreszeiten:', tr:{ru:'Соедини времена года:',en:'Match the seasons:'},
-      pairs:[['spring','Frühling'],['summer','Sommer'],['autumn','Herbst'],['winter','Winter']], h:'engVocab', pts:4},
+      pairs:[['spring','Frühling'],['summer','Sommer'],['fall','Herbst'],['winter','Winter']], h:'engVocab', pts:4},
     {t:'mc', q:'Which is the first month of the year?', tr:{ru:'Какой первый месяц года?',en:'Which is the first month of the year?'}, opts:['January','February','December'], a:0, h:'engTime', pts:1},
     {t:'mc', q:'Wie heißt „der Regen" auf Englisch?', tr:{ru:'Как по-английски «дождь»?',en:'What is "der Regen" in English?'}, opts:['rain','snow','wind'], a:0, h:'engVocab', pts:1},
     {t:'mc', q:'„It is snowing" bedeutet:', tr:{ru:'„It is snowing" значит:',en:'"It is snowing" means:'}, opts:['Es schneit.','Es regnet.','Die Sonne scheint.'], a:0, h:'engVocab', pts:1},
@@ -196,18 +196,18 @@ const TESTS_ENGLISH = [
   title:{de:'Reading: My New School',ru:'Чтение: Моя новая школа',en:'Reading: My New School'},
   desc:{de:'Dein erster englischer Lesetext!',ru:'Твой первый текст на английском!',en:'Your first English reading text!'},
   reading:{title:'My New School',
-    text:`Hello! My name is Ben and I am eleven years old. I live in Paderborn with my mum, my dad and my little sister Mia. She is seven.
-My new school is great. My favourite subjects are maths and sport. We have six lessons every day. School starts at eight o'clock and finishes at one o'clock.
-In the big break I play football with my friends Tom and Leo. After school I do my homework. Then I can play computer games for thirty minutes – but only when my homework is finished!
+    text:`Hello! My name is Ben and I am eleven years old. I live in Paderborn with my mom, my dad and my little sister Mia. She is seven.
+My new school is great. My favorite subjects are math and sport. We have six lessons every day. School starts at eight o'clock and finishes at one o'clock.
+In the big break I play soccer with my friends Tom and Leo. After school I do my homework. Then I can play computer games for thirty minutes – but only when my homework is finished!
 On Saturdays I have no school. I ride my bike in the park or I visit my grandma. She makes the best pancakes in the world!`},
   qs:[
     {t:'num', q:'How old is Ben?', tr:{ru:'Сколько лет Бену?',en:'How old is Ben?'}, a:11, h:'lesen', pts:1},
-    {t:'mc', q:'Who is Mia?', tr:{ru:'Кто такая Миа?',en:'Who is Mia?'}, opts:['Ben’s little sister','Ben’s mum','Ben’s friend'], a:0, h:'lesen', pts:1},
-    {t:'mc', q:'What are Ben’s favourite subjects?', tr:{ru:'Какие любимые предметы у Бена?',en:'What are Ben’s favourite subjects?'}, opts:['maths and sport','English and art','music and history'], a:0, h:'lesen', pts:1},
+    {t:'mc', q:'Who is Mia?', tr:{ru:'Кто такая Миа?',en:'Who is Mia?'}, opts:['Ben’s little sister','Ben’s mom','Ben’s friend'], a:0, h:'lesen', pts:1},
+    {t:'mc', q:'What are Ben’s favorite subjects?', tr:{ru:'Какие любимые предметы у Бена?',en:'What are Ben’s favorite subjects?'}, opts:['math and sport','English and art','music and history'], a:0, h:'lesen', pts:1},
     {t:'mc', q:'When does school start?', tr:{ru:'Когда начинаются уроки?',en:'When does school start?'}, opts:['at eight o’clock','at one o’clock','at seven o’clock'], a:0, h:'lesen', pts:1},
-    {t:'mc', q:'What does Ben do in the big break?', tr:{ru:'Что Бен делает на большой перемене?',en:'What does Ben do in the big break?'}, opts:['He plays football.','He does his homework.','He rides his bike.'], a:0, h:'lesen', pts:1},
+    {t:'mc', q:'What does Ben do in the big break?', tr:{ru:'Что Бен делает на большой перемене?',en:'What does Ben do in the big break?'}, opts:['He plays soccer.','He does his homework.','He rides his bike.'], a:0, h:'lesen', pts:1},
     {t:'num', q:'How many minutes can Ben play computer games?', tr:{ru:'Сколько минут Бен может играть в компьютер?',en:'How many minutes can Ben play computer games?'}, a:30, h:'lesen', pts:1},
     {t:'tf', q:'True or false?\n„Ben has school on Saturdays."', tr:{ru:'Верно или неверно: «У Бена есть школа по субботам».',en:'True or false: "Ben has school on Saturdays."'}, a:false, h:'lesen', pts:1},
-    {t:'mc', q:'Who makes the best pancakes?', tr:{ru:'Кто печёт лучшие блины?',en:'Who makes the best pancakes?'}, opts:['Ben’s grandma','Ben’s mum','Ben’s sister'], a:0, h:'lesen', pts:1},
+    {t:'mc', q:'Who makes the best pancakes?', tr:{ru:'Кто печёт лучшие блины?',en:'Who makes the best pancakes?'}, opts:['Ben’s grandma','Ben’s mom','Ben’s sister'], a:0, h:'lesen', pts:1},
   ]},
 ];

@@ -560,7 +560,7 @@ A power is a short way of writing a multiplication with EQUAL factors.
 
 How to calculate: 2⁴ = 2 · 2 · 2 · 2 = 16 (step by step: 2 → 4 → 8 → 16).
 
-Square numbers (power 2) – best learnt by heart:
+Square numbers (power 2) – best learned by heart:
 1² = 1, 2² = 4, 3² = 9, 4² = 16, 5² = 25, 6² = 36, 7² = 49, 8² = 64, 9² = 81, 10² = 100,
 11² = 121, 12² = 144, 13² = 169, 14² = 196, 15² = 225, 20² = 400.
 
@@ -712,7 +712,7 @@ Decimal notation (German uses a comma):
 3,45 m = 3 m 45 cm = 345 cm (two places after the comma because 1 m = 100 cm)
 2,5 km = 2.500 m (three places: 2,500 km)
 0,8 cm = 8 mm
-⚠️ 4 m 7 cm = 4,07 m (not 4,7 m!) – the 7 cm are 07 hundredths of a metre.
+⚠️ 4 m 7 cm = 4,07 m (not 4,7 m!) – the 7 cm are 07 hundredths of a meter.
 
 Calculating with lengths: first change everything into the SAME unit, then calculate.
 2,5 m + 80 cm = 250 cm + 80 cm = 330 cm = 3,30 m.
@@ -788,11 +788,11 @@ Decimal notation (three places after the comma):
 Calculating: change into the same unit first.
 1,5 kg + 700 g = 1.500 g + 700 g = 2.200 g = 2,2 kg.
 
-For comparison: 1 g ≈ a paper clip · 100 g ≈ a bar of chocolate · 1 kg ≈ a litre of milk · 1 t ≈ a small car.
+For comparison: 1 g ≈ a paper clip · 100 g ≈ a bar of chocolate · 1 kg ≈ a liter of milk · 1 t ≈ a small car.
 Half a kilo = 500 g, a quarter kilo = 250 g. A German "Pfund" is 500 g.
 
 ⚠️ Typical mistake: converting with 100 instead of 1.000 (as with m and cm). Weights always have three zeros!
-💡 Remember: kilo means "thousand" – kilogram = 1.000 grams, kilometre = 1.000 metres.`},
+💡 Remember: kilo means "thousand" – kilogram = 1.000 grams, kilometre = 1.000 meters.`},
 
 mxZeit:{
 de:`⏱️ Zeiteinheiten und Zeitspannen
@@ -1379,7 +1379,7 @@ Decimal notation: every unit gets TWO places.
 Before calculating: bring the side lengths into the same unit.
 Rectangle 2 m long and 50 cm wide → 20 dm · 5 dm = 100 dm² = 1 m².
 
-For comparison: 1 cm² ≈ a fingernail · 1 dm² ≈ the palm of a hand · 1 m² ≈ one wing of the blackboard · 1 a ≈ a big classroom · 1 ha ≈ a bit more than a football pitch.
+For comparison: 1 cm² ≈ a fingernail · 1 dm² ≈ the palm of a hand · 1 m² ≈ one wing of the blackboard · 1 a ≈ a big classroom · 1 ha ≈ a bit more than a soccer pitch.
 
 ⚠️ Typical mistake: converting with 10 as for lengths. For areas it is 100!
 💡 Remember: lengths 10 – areas 100 – volumes 1.000.`},
@@ -1452,7 +1452,7 @@ V = 120 cm³, a = 5 cm, b = 4 cm → c = 120 : (5 · 4) = 6 cm.
 Units of volume:  mm³ → cm³ → dm³ → m³  – the conversion number is 1.000!
 1 cm³ = 1.000 mm³ · 1 dm³ = 1.000 cm³ · 1 m³ = 1.000 dm³
 
-Litres: 1 l = 1 dm³ = 1.000 cm³ · 1 ml = 1 cm³ · 1 l = 1.000 ml
+Liters: 1 l = 1 dm³ = 1.000 cm³ · 1 ml = 1 cm³ · 1 l = 1.000 ml
 
 Aquarium 60 cm · 30 cm · 40 cm = 72.000 cm³ = 72 dm³ = 72 l.
 
@@ -1462,7 +1462,7 @@ How to work:
 3. Add the unit "cubed".
 
 ⚠️ Typical mistakes: adding the edges instead of multiplying; writing cm² instead of cm³.
-💡 Remember: length 10 – area 100 – volume 1.000. And: 1 litre = 1 cubic decimetre (a cube with 10 cm edges).`},
+💡 Remember: length 10 – area 100 – volume 1.000. And: 1 liter = 1 cubic decimetre (a cube with 10 cm edges).`},
 
 mxPrim:{
 de:`🔢 Teiler, Vielfache und Primzahlen
@@ -2184,7 +2184,7 @@ ru:`💯 Проценты (Prozent) – знакомство
 en:`💯 Per cent – introduction
 Per cent means "out of a hundred" (hundredths). The sign is %.
 1 % = 1/100 = 0,01 · 37 % = 37/100 = 0,37 · 100 % = the whole.
-In a hundred square: 37 coloured cells out of 100 are 37 %.
+In a hundred square: 37 colored cells out of 100 are 37 %.
 
 Important percentages to learn by heart:
 50 % = 1/2 (half) · 25 % = 1/4 (a quarter) · 75 % = 3/4 · 10 % = 1/10 · 20 % = 1/5 · 1 % = 1/100
@@ -2664,7 +2664,7 @@ function gLaengen(){
     return Q('order',h,'Ordne die Längen von der kürzesten zur längsten.','Расположи длины от самой короткой к самой длинной.','Put the lengths in order from shortest to longest.',{items:vs.map(f),pts:2}); };
   const einheit=[['mc','Wie lang ist ein Bleistift ungefähr?','Какой примерно длины карандаш?','About how long is a pencil?','17 cm',['17 mm','17 dm','17 m']],
     ['mc','Wie hoch ist eine Zimmertür ungefähr?','Какой примерно высоты дверь в комнате?','About how high is a room door?','2 m',['2 cm','2 dm','20 m']],
-    ['mc','Wie lang ist ein Fußballfeld ungefähr?','Какой примерно длины футбольное поле?','About how long is a football pitch?','100 m',['100 cm','10 m','10 km']],
+    ['mc','Wie lang ist ein Fußballfeld ungefähr?','Какой примерно длины футбольное поле?','About how long is a soccer pitch?','100 m',['100 cm','10 m','10 km']],
     ['mc','Wie breit ist ein Fingernagel ungefähr?','Какой примерно ширины ноготь?','About how wide is a fingernail?','1 cm',['1 mm','1 dm','10 cm']],
     ['mc','Wie lang ist ein Auto ungefähr?','Какой примерно длины автомобиль?','About how long is a car?','4 m',['4 dm','40 m','40 cm']],
     ['mc','Wie dick ist eine Euromünze ungefähr?','Какой примерно толщины монета евро?','About how thick is a euro coin?','2 mm',['2 cm','2 dm','20 mm']]];
@@ -2688,7 +2688,7 @@ function gGewichte(){
     return MCF(h,`Was ist schwerer: ${A} oder ${B}?`,`Что тяжелее: ${A} или ${B}?`,`Which is heavier: ${dv(a,3)} kg or ${b} g?`,[A,B,'beide sind gleich schwer'],a>b?0:a<b?1:2); };
   const einheit=[['mc','Wie schwer ist eine Tafel Schokolade?','Сколько весит плитка шоколада?','How heavy is a bar of chocolate?','100 g',['100 mg','10 kg','1 kg']],
     ['mc','Wie schwer ist ein kleines Auto ungefähr?','Сколько примерно весит маленький автомобиль?','About how heavy is a small car?','1 t',['1 kg','100 kg','100 t']],
-    ['mc','Wie schwer ist ein Liter Milch ungefähr?','Сколько примерно весит литр молока?','About how heavy is a litre of milk?','1 kg',['1 g','100 g','10 kg']],
+    ['mc','Wie schwer ist ein Liter Milch ungefähr?','Сколько примерно весит литр молока?','About how heavy is a liter of milk?','1 kg',['1 g','100 g','10 kg']],
     ['mc','Wie schwer ist eine Büroklammer ungefähr?','Сколько примерно весит скрепка?','About how heavy is a paper clip?','1 g',['1 kg','100 g','1 t']],
     ['mc','Wie schwer ist ein Kind in der 5. Klasse ungefähr?','Сколько примерно весит пятиклассник?','About how heavy is a child in year 5?','40 kg',['40 g','4 kg','400 kg']],
     ['tf','1 kg = 100 g','1 kg = 100 g','1 kg = 100 g',false],
@@ -2710,7 +2710,7 @@ function gZeit(){
   const spanne=()=>{ const s=ri(6,11)*60+ri(0,11)*5, e=ri(12,19)*60+ri(0,11)*5;
     return N(h,`Wie viele Minuten sind es von ${tm(s)} Uhr bis ${tm(e)} Uhr?`,`Сколько минут проходит с ${tm(s)} до ${tm(e)}?`,`How many minutes are there from ${tm(s)} to ${tm(e)}?`,e-s,'min'); };
   const ende=()=>{ const s=ri(14,19)*60+ri(0,11)*5, d=pick([35,45,75,95,105,110,135]);
-    return MC(h,`Ein Film beginnt um ${tm(s)} Uhr und dauert ${d} Minuten. Wann ist er zu Ende?`,`Фильм начинается в ${tm(s)} и идёт ${d} минут. Когда он закончится?`,`A film starts at ${tm(s)} and lasts ${d} minutes. When does it end?`,`${tm(s+d)} Uhr`,[`${tm(s+d+60)} Uhr`,`${tm(s+d-20)} Uhr`,`${tm(s+d+15)} Uhr`]); };
+    return MC(h,`Ein Film beginnt um ${tm(s)} Uhr und dauert ${d} Minuten. Wann ist er zu Ende?`,`Фильм начинается в ${tm(s)} и идёт ${d} минут. Когда он закончится?`,`A movie starts at ${tm(s)} and lasts ${d} minutes. When does it end?`,`${tm(s+d)} Uhr`,[`${tm(s+d+60)} Uhr`,`${tm(s+d-20)} Uhr`,`${tm(s+d+15)} Uhr`]); };
   const nacht=()=>{ const s=ri(20,23)*60+ri(0,11)*5, e=ri(4,8)*60+ri(0,11)*5;
     return N(h,`Ein Nachtzug fährt um ${tm(s)} Uhr ab und kommt am nächsten Morgen um ${tm(e)} Uhr an. Wie viele Minuten dauert die Fahrt?`,`Ночной поезд отправляется в ${tm(s)} и прибывает на следующее утро в ${tm(e)}. Сколько минут длится поездка?`,`A night train leaves at ${tm(s)} and arrives the next morning at ${tm(e)}. How many minutes does the journey take?`,1440-s+e,'min'); };
   const bruch=()=>{ const e=pick([['3/4 h','min',45],['1/4 h','min',15],['1,5 h','min',90],['2,5 h','min',150],['1/2 h','min',30],['1/2 min','s',30],['1/4 Tag','h',6],['3 1/2 h','min',210],['1/2 Tag','h',12],['1 1/4 h','min',75]]);
@@ -2745,9 +2745,9 @@ function gGeld(){
     if(String(e).includes(String(z))) e=z===1?2:1;
     return MC(h,`Was bedeutet die Ziffer ${z} in ${e},${z}${c} €?`,`Что означает цифра ${z} в записи ${e},${z}${c} €?`,`What does the digit ${z} mean in ${e},${z}${c} €?`,`${z*10} ct`,[`${z} ct`,`${z} €`,`${z*100} ct`]); };
   const andere=()=>{ const a=ri(1,9), k=ri(0,2);
-    if(k===0){ const b=ri(5,95); return N(h,`${dc(a*1000+b,3)} km = ${a} km und wie viele Meter?`,`${dc(a*1000+b,3)} km = ${a} km и сколько метров?`,`${dv(a*1000+b,3)} km = ${a} km and how many metres?`,b,'m'); }
+    if(k===0){ const b=ri(5,95); return N(h,`${dc(a*1000+b,3)} km = ${a} km und wie viele Meter?`,`${dc(a*1000+b,3)} km = ${a} km и сколько метров?`,`${dv(a*1000+b,3)} km = ${a} km and how many meters?`,b,'m'); }
     if(k===1){ const b=ri(1,9); return N(h,`${dc(a*10+b,1)} kg = ${a} kg und wie viele Gramm?`,`${dc(a*10+b,1)} kg = ${a} kg и сколько граммов?`,`${dv(a*10+b,1)} kg = ${a} kg and how many grams?`,b*100,'g'); }
-    const b=ri(1,9); return N(h,`${a},0${b} m = ${a} m und wie viele Zentimeter?`,`${a},0${b} m = ${a} m и сколько сантиметров?`,`${a}.0${b} m = ${a} m and how many centimetres?`,b,'cm'); };
+    const b=ri(1,9); return N(h,`${a},0${b} m = ${a} m und wie viele Zentimeter?`,`${a},0${b} m = ${a} m и сколько сантиметров?`,`${a}.0${b} m = ${a} m and how many centimeters?`,b,'cm'); };
   return [schreib(),zuCt(),zuEuro(),summe(),summe(),rueck(),mal(),teilen(),ziffer(),andere()];
 }
 
@@ -2912,7 +2912,7 @@ function gFlaechen(){
     return N(h,`Ein Rechteck ist ${a} m lang und ${b*10} cm breit. Wie groß ist sein Flächeninhalt in dm²? (Erst beide Seiten in dm umwandeln!)`,`Прямоугольник длиной ${a} m и шириной ${b*10} cm. Какова его площадь в dm²? (Сначала переведи обе стороны в dm!)`,`A rectangle is ${a} m long and ${b*10} cm wide. What is its area in dm²? (Change both sides into dm first!)`,a*10*b,'dm²'); };
   const rows=[['mc','Wie groß ist ein Klassenzimmer ungefähr?','Какова примерно площадь класса?','About how big is a classroom?','60 m²',['60 cm²','60 dm²','60 ha']],
     ['mc','Wie groß ist eine Briefmarke ungefähr?','Какова примерно площадь почтовой марки?','About how big is a stamp?','6 cm²',['6 mm²','6 dm²','6 m²']],
-    ['mc','Wie groß ist ein Fußballfeld ungefähr?','Какова примерно площадь футбольного поля?','About how big is a football pitch?','7.000 m²',['70 m²','700 cm²','7 km²']],
+    ['mc','Wie groß ist ein Fußballfeld ungefähr?','Какова примерно площадь футбольного поля?','About how big is a soccer pitch?','7.000 m²',['70 m²','700 cm²','7 km²']],
     ['mc','In welcher Einheit gibt man die Fläche eines Bundeslandes an?','В каких единицах указывают площадь федеральной земли?','In which unit is the area of a federal state given?','km²',['m²','a','cm²']],
     ['mc','Wie groß ist ein Fingernagel ungefähr?','Какова примерно площадь ногтя?','About how big is a fingernail?','1 cm²',['1 mm²','1 dm²','1 m²']],
     ['tf','1 m² = 10 dm²','1 m² = 10 dm²','1 m² = 10 dm²',false],
@@ -2938,10 +2938,10 @@ function gVolumen(){
   const schicht=()=>{ const a=ri(3,9), b=ri(2,6), c=ri(2,6);
     return N(h,`In die unterste Schicht einer Schachtel passen ${a} · ${b} Würfel (je 1 cm³). Es passen ${c} Schichten übereinander. Wie viele Würfel passen insgesamt hinein?`,`В нижний слой коробки помещается ${a} · ${b} кубиков (по 1 cm³). В высоту помещается ${c} слоёв. Сколько кубиков поместится всего?`,`The bottom layer of a box holds ${a} · ${b} cubes (1 cm³ each). ${c} layers fit on top of each other. How many cubes fit in altogether?`,a*b*c); };
   const aquarium=()=>{ const a=ri(3,10)*10, b=ri(2,5)*10, c=ri(2,6)*10;
-    return N(h,`Ein Aquarium ist ${a} cm lang, ${b} cm breit und ${c} cm hoch. Wie viele Liter Wasser passen hinein? (1 l = 1.000 cm³)`,`Аквариум имеет длину ${a} cm, ширину ${b} cm и высоту ${c} cm. Сколько литров воды в него помещается? (1 l = 1.000 cm³)`,`An aquarium is ${a} cm long, ${b} cm wide and ${c} cm high. How many litres of water fit in? (1 l = 1,000 cm³)`,a*b*c/1000,'l'); };
+    return N(h,`Ein Aquarium ist ${a} cm lang, ${b} cm breit und ${c} cm hoch. Wie viele Liter Wasser passen hinein? (1 l = 1.000 cm³)`,`Аквариум имеет длину ${a} cm, ширину ${b} cm и высоту ${c} cm. Сколько литров воды в него помещается? (1 l = 1.000 cm³)`,`An aquarium is ${a} cm long, ${b} cm wide and ${c} cm high. How many liters of water fit in? (1 l = 1,000 cm³)`,a*b*c/1000,'l'); };
   const tfs=[['tf','1 l = 1 dm³','1 l = 1 dm³','1 l = 1 dm³',true],['tf','1 m³ = 100 dm³','1 m³ = 100 dm³','1 m³ = 100 dm³',false],['tf','1 cm³ = 1 ml','1 cm³ = 1 ml','1 cm³ = 1 ml',true],
     ['tf','Das Volumen eines Quaders berechnet man mit a + b + c.','Объём Quader вычисляют по формуле a + b + c.','The volume of a cuboid is calculated with a + b + c.',false],
-    ['tf','Ein Würfel mit 10 cm Kantenlänge fasst genau 1 Liter.','Куб с ребром 10 cm вмещает ровно 1 литр.','A cube with 10 cm edges holds exactly 1 litre.',true],
+    ['tf','Ein Würfel mit 10 cm Kantenlänge fasst genau 1 Liter.','Куб с ребром 10 cm вмещает ровно 1 литр.','A cube with 10 cm edges holds exactly 1 liter.',true],
     ['tf','Bei Raumeinheiten ist die Umrechnungszahl 1.000.','У единиц объёма переводное число 1.000.','For units of volume the conversion number is 1,000.',true],
     ['tf','Das Volumen gibt man in cm² an.','Объём указывают в cm².','Volume is given in cm².',false]];
   return [quader(),quader(),wuerfel(),einh(),einh(),einh(),kante(),schicht(),aquarium(),P(h,pick(tfs))];
@@ -3006,7 +3006,7 @@ const BASEF=[[1,2],[1,3],[2,3],[1,4],[3,4],[2,5],[3,5],[1,6],[5,6],[3,7],[3,8],[
 function gBruch(){
   const h='mxBruchteile';
   const bild=()=>{ const n=pick([3,4,5,6,8,10]); let k=ri(1,n-1); if(2*k===n) k--;
-    return MC(h,'Welcher Bruchteil des Streifens ist gefärbt?','Какая часть полоски закрашена?','Which fraction of the strip is coloured?',`${k}/${n}`,[`${n-k}/${n}`,`${k}/${n-k}`,`${n}/${k}`,`${k}/${n+1}`],{svg:svgBar(n,k)}); };
+    return MC(h,'Welcher Bruchteil des Streifens ist gefärbt?','Какая часть полоски закрашена?','Which fraction of the strip is colored?',`${k}/${n}`,[`${n-k}/${n}`,`${k}/${n-k}`,`${n}/${k}`,`${k}/${n+1}`],{svg:svgBar(n,k)}); };
   const von=()=>{ const q=pick([2,3,4,5,6,8,10]), p=ri(1,q-1), n=q*ri(2,12), u=pick(['€','m','kg','km']);
     return N(h,`Berechne:  ${p}/${q} von ${n} ${u}`,`Вычисли: ${p}/${q} от ${n} ${u}`,`Calculate: ${p}/${q} of ${n} ${u}`,n/q*p,u); };
   const einh=()=>{ const e=pick([['3/4 h','min',45],['1/4 h','min',15],['1/2 kg','g',500],['1/5 kg','g',200],['3/10 m','cm',30],['1/4 km','m',250],['3/4 kg','g',750],['2/5 m','cm',40],['1/10 l','ml',100],['3/4 m','cm',75],['1/8 kg','g',125],['1/2 m','cm',50]]);
@@ -3050,7 +3050,7 @@ function gSach(){
   const zug=()=>{ const wg=ri(6,10), pl=pick([56,64,72,80]), bes=ri(200,wg*pl-30);
     return N(h,`Ein Zug hat ${wg} Wagen mit je ${pl} Sitzplätzen. ${bes} Plätze sind besetzt. Wie viele Plätze sind noch frei?`,`В поезде ${wg} вагонов по ${pl} мест. ${bes} мест занято. Сколько мест ещё свободно?`,`A train has ${wg} carriages with ${pl} seats each. ${bes} seats are taken. How many seats are still free?`,wg*pl-bes); };
   const antwort=()=>{ const km=ri(12,40);
-    return MC(h,`Frage: „Wie viele Kilometer fährt Herr Kaya in 5 Tagen insgesamt?"\nRechnung: 5 · ${km} km = ${5*km} km\nWelcher Antwortsatz passt am besten?`,`Вопрос: сколько километров господин Кая проезжает за 5 дней? Вычисление: 5 · ${km} km = ${5*km} km. Какое предложение-ответ подходит лучше всего?`,`Question: how many kilometres does Mr Kaya drive in 5 days altogether? Calculation: 5 · ${km} km = ${5*km} km. Which answer sentence fits best?`,`Herr Kaya fährt in 5 Tagen insgesamt ${5*km} km.`,[`Herr Kaya braucht ${5*km} Minuten.`,`Herr Kaya fährt jeden Tag ${5*km} km.`,`Herr Kaya fährt ${km} Tage lang.`]); };
+    return MC(h,`Frage: „Wie viele Kilometer fährt Herr Kaya in 5 Tagen insgesamt?"\nRechnung: 5 · ${km} km = ${5*km} km\nWelcher Antwortsatz passt am besten?`,`Вопрос: сколько километров господин Кая проезжает за 5 дней? Вычисление: 5 · ${km} km = ${5*km} km. Какое предложение-ответ подходит лучше всего?`,`Question: how many kilometers does Mr Kaya drive in 5 days altogether? Calculation: 5 · ${km} km = ${5*km} km. Which answer sentence fits best?`,`Herr Kaya fährt in 5 Tagen insgesamt ${5*km} km.`,[`Herr Kaya braucht ${5*km} Minuten.`,`Herr Kaya fährt jeden Tag ${5*km} km.`,`Herr Kaya fährt ${km} Tage lang.`]); };
   const rueck=()=>{ const n=ri(2,4), p=ri(12,39)*10;
     return N(h,`Mia kauft ${n} Eisbecher zu je ${euro(p)}. Sie bezahlt mit einem 20-€-Schein. Wie viel Rückgeld bekommt sie?`,`Миа покупает ${n} порции мороженого по ${euro(p)}. Она платит купюрой в 20 €. Сколько сдачи она получит?`,`Mia buys ${n} ice-cream sundaes at ${euro(p)} each. She pays with a 20 € note. How much change does she get?`,(2000-n*p)/100,'€'); };
   return [kauf(),ausflug(),boote(),ueberfl(),rechnung(),schritte(),sparen(),zug(),antwort(),rueck()];
@@ -3194,7 +3194,7 @@ function gProzent(){
     return N(h,`Berechne:  ${p} % von ${fmt(G)} ${u}`,`Вычисли: ${p} % от ${fmt(G)} ${u}`,`Calculate: ${p} % of ${fmt(G)} ${u}`,G*p/100,u); };
   const anteil=()=>{ const base=pick([10,20,25,50,200]), p=base===25?pick([20,40,60,80]):pick([10,20,30,40,60,70,80,90]);
     return N(h,`${base*p/100} von ${base} Kindern kommen mit dem Fahrrad zur Schule. Wie viel Prozent sind das?`,`${base*p/100} из ${base} детей приезжают в школу на велосипеде. Сколько это процентов?`,`${base*p/100} out of ${base} children come to school by bike. What percentage is that?`,p,'%'); };
-  const hundert=()=>{ const k=ri(3,97); return N(h,'Wie viel Prozent des Hunderterfeldes sind gefärbt?','Сколько процентов поля из 100 клеток закрашено?','What percentage of the hundred square is coloured?',k,'%',{svg:svgHundred(k)}); };
+  const hundert=()=>{ const k=ri(3,97); return N(h,'Wie viel Prozent des Hunderterfeldes sind gefärbt?','Сколько процентов поля из 100 клеток закрашено?','What percentage of the hundred square is colored?',k,'%',{svg:svgHundred(k)}); };
   const rabatt=()=>{ const p=pick([10,20,25,50]), price=20*ri(2,12);
     return ri(0,1) ? N(h,`Eine Jacke kostet ${price} €. Im Schlussverkauf gibt es ${p} % Rabatt. Wie viel Euro spart man?`,`Куртка стоит ${price} €. На распродаже скидка ${p} %. Сколько евро экономит покупатель?`,`A jacket costs ${price} €. In the sale there is a ${p} % discount. How many euros do you save?`,price*p/100,'€')
                    : N(h,`Eine Jacke kostet ${price} €. Im Schlussverkauf gibt es ${p} % Rabatt. Wie viel kostet die Jacke jetzt?`,`Куртка стоит ${price} €. На распродаже скидка ${p} %. Сколько куртка стоит теперь?`,`A jacket costs ${price} €. In the sale there is a ${p} % discount. How much does the jacket cost now?`,price-price*p/100,'€'); };
@@ -3233,7 +3233,7 @@ function gMittel(){
 const one=(g,n)=>samp(g(),n||1);
 const T=(id,grade,icon,key,gen,dde,dru,den)=>({id,grade,subject:'math',icon,genTest:true,title:LESSONS[key].title,desc:{de:dde,ru:dru,en:den},gen});
 addTests([
-  T('mx5-grosse-zahlen',5,'🏛️','mxGrosseZahlen',gGross,'Stellenwerte bis zur Milliarde, Zahlen schreiben, Vorgänger und Nachfolger','Разряды до миллиарда, запись чисел, соседние числа','Place value to billions, writing numbers, neighbours'),
+  T('mx5-grosse-zahlen',5,'🏛️','mxGrosseZahlen',gGross,'Stellenwerte bis zur Milliarde, Zahlen schreiben, Vorgänger und Nachfolger','Разряды до миллиарда, запись чисел, соседние числа','Place value to billions, writing numbers, neighbors'),
   T('mx5-zahlenstrahl',5,'📏','mxZahlenstrahl',gStrahl,'Zahlen am Zahlenstrahl ablesen, vergleichen und ordnen','Читаем числовой луч, сравниваем и упорядочиваем числа','Read the number line, compare and order numbers'),
   T('mx5-runden',5,'🎯','mxRunden',gRunden,'Große Zahlen runden und Ergebnisse überschlagen','Округляем большие числа и делаем прикидку','Round large numbers and estimate results'),
   T('mx5-roemisch',5,'🏺','mxRoemisch',gRoem,'Römische Zahlen lesen und schreiben','Читаем и пишем римские числа','Read and write Roman numerals'),
@@ -3249,36 +3249,36 @@ addTests([
   T('mx5-geld',5,'💶','mxGeldKomma',gGeld,'Euro und Cent mit Komma, Rückgeld, Preise berechnen','Евро и центы с запятой, сдача, цены','Euros and cents with decimals, change, prices'),
   T('mx5-massstab',5,'🗺️','mxMassstab',gMassstab,'Karte und Wirklichkeit: mit dem Maßstab rechnen','Карта и действительность: считаем с масштабом','Map and reality: calculating with scale'),
   T('mx5-geo-grund',5,'📏','mxGeoGrund',gGeo,'Strecke, Strahl, Gerade, parallel, senkrecht und Abstand','Отрезок, луч, прямая, параллельность, перпендикуляр, расстояние','Segment, ray, line, parallel, perpendicular, distance'),
-  T('mx5-vierecke',5,'🔷','mxVierecke',gVierecke,'Vierecke erkennen und ihre Eigenschaften kennen','Узнаём четырёхугольники и их свойства','Recognise quadrilaterals and know their properties'),
+  T('mx5-vierecke',5,'🔷','mxVierecke',gVierecke,'Vierecke erkennen und ihre Eigenschaften kennen','Узнаём четырёхугольники и их свойства','Recognize quadrilaterals and know their properties'),
   T('mx5-symmetrie',5,'🦋','mxSymmetrie',gSym,'Symmetrieachsen zählen und Punkte spiegeln','Считаем оси симметрии и отражаем точки','Count lines of symmetry and reflect points'),
   T('mx5-koerper',5,'🧊','mxKoerper',gKoerper,'Ecken, Kanten, Flächen, Würfelnetze und Schrägbild','Вершины, рёбра, грани, развёртки куба и Schrägbild','Corners, edges, faces, cube nets and oblique drawings'),
   T('mx5-flaecheneinheiten',5,'🟩','mxFlaechenEinh',gFlaechen,'mm² bis km² umrechnen – die Umrechnungszahl 100','Переводим от mm² до km² – переводное число 100','Convert mm² to km² – the conversion number 100'),
-  T('mx5-volumen',5,'📦','mxVolumen',gVolumen,'Volumen von Quader und Würfel, cm³, dm³ und Liter','Объём Quader и куба, cm³, dm³ и литры','Volume of cuboid and cube, cm³, dm³ and litres'),
+  T('mx5-volumen',5,'📦','mxVolumen',gVolumen,'Volumen von Quader und Würfel, cm³, dm³ und Liter','Объём Quader и куба, cm³, dm³ и литры','Volume of cuboid and cube, cm³, dm³ and liters'),
   T('mx5-primzahlen',5,'🔢','mxPrim',gPrim,'Teiler, Vielfache, Primzahlen und Primfaktoren','Делители, кратные, простые числа и простые множители','Factors, multiples, primes and prime factors'),
   T('mx5-ggt-kgv',5,'🤝','mxGgtKgv',gGgt,'Größter gemeinsamer Teiler und kleinstes gemeinsames Vielfaches','Наибольший общий делитель и наименьшее общее кратное','Greatest common divisor and least common multiple'),
-  T('mx5-bruchteile',5,'🍕','mxBruchteile',gBruch,'Bruchteile erkennen und berechnen, erweitern und kürzen','Находим доли, расширяем и сокращаем дроби','Recognise and calculate fractions, expand and simplify'),
+  T('mx5-bruchteile',5,'🍕','mxBruchteile',gBruch,'Bruchteile erkennen und berechnen, erweitern und kürzen','Находим доли, расширяем и сокращаем дроби','Recognize and calculate fractions, expand and simplify'),
   T('mx5-sachaufgaben',5,'📝','mxSachaufgaben',gSach,'Textaufgaben mit Frage – Rechnung – Antwort lösen','Решаем текстовые задачи: вопрос – вычисление – ответ','Solve word problems: question – calculation – answer'),
   T('mx6-bruch-plusminus',6,'➕','mxBruchPlus',gBruchPlus,'Gleichnamige und ungleichnamige Brüche addieren und subtrahieren','Сложение и вычитание дробей с одинаковыми и разными знаменателями','Add and subtract fractions with equal and different denominators'),
   T('mx6-bruch-mal',6,'✖️','mxBruchMal',gBruchMal,'Brüche mit Zahlen und Brüchen multiplizieren, vorher kürzen','Умножаем дроби на числа и на дроби, сокращаем заранее','Multiply fractions by numbers and fractions, simplify first'),
   T('mx6-dezimal',6,'🔟','mxDezimal',gDez,'Dezimalzahlen addieren, subtrahieren und multiplizieren','Сложение, вычитание и умножение десятичных дробей','Add, subtract and multiply decimals'),
-  T('mx6-winkel',6,'📐','mxWinkel',gWinkel,'Winkelarten erkennen, Winkel schätzen und berechnen','Узнаём виды углов, оцениваем и вычисляем углы','Recognise types of angles, estimate and calculate angles'),
+  T('mx6-winkel',6,'📐','mxWinkel',gWinkel,'Winkelarten erkennen, Winkel schätzen und berechnen','Узнаём виды углов, оцениваем и вычисляем углы','Recognize types of angles, estimate and calculate angles'),
   T('mx6-negativ',6,'🌡️','mxNegativ',gNeg,'Temperaturen, Zahlengerade und erste Rechnungen unter null','Температура, числовая прямая и первые вычисления ниже нуля','Temperatures, number line and first sums below zero'),
   T('mx6-prozent',6,'💯','mxProzent',gProzent,'Prozent, Bruch und Dezimalzahl – einfache Prozentaufgaben','Проценты, дроби и десятичные дроби – простые задачи','Per cent, fraction and decimal – simple percentage tasks'),
   T('mx6-durchschnitt',6,'📊','mxMittelwert',gMittel,'Durchschnitt berechnen, fehlende Werte und Spannweite','Находим среднее, неизвестные значения и размах','Calculate averages, missing values and range'),
   { id:'mx5-mix-zahlen', grade:5, subject:'math', icon:'🎲', genTest:true,
-    title:{de:'Mathe-Mix 5: Zahlen & Rechnen',ru:'Микс 5: числа и вычисления',en:'Maths mix 5: numbers & arithmetic'},
+    title:{de:'Mathe-Mix 5: Zahlen & Rechnen',ru:'Микс 5: числа и вычисления',en:'Math mix 5: numbers & arithmetic'},
     desc:{de:'Je eine Aufgabe aus 10 Themen: große Zahlen, Runden, schriftliches Rechnen, Potenzen, Terme',ru:'По одной задаче из 10 тем: большие числа, округление, столбик, степени, выражения',en:'One task from each of 10 topics: large numbers, rounding, written arithmetic, powers, terms'},
     gen(){ return [gGross,gStrahl,gRunden,gRoem,gPM,gMal,gGeteilt,gGesetze,gPot,gTerme].map(g=>one(g)[0]); } },
   { id:'mx5-mix-groessen', grade:5, subject:'math', icon:'🎲', genTest:true,
-    title:{de:'Mathe-Mix 5: Größen & Maßstab',ru:'Микс 5: величины и масштаб',en:'Maths mix 5: quantities & scale'},
+    title:{de:'Mathe-Mix 5: Größen & Maßstab',ru:'Микс 5: величины и масштаб',en:'Math mix 5: quantities & scale'},
     desc:{de:'Längen, Gewichte, Zeit, Geld, Maßstab, Flächen- und Raumeinheiten gemischt',ru:'Длины, массы, время, деньги, масштаб, единицы площади и объёма вперемешку',en:'Lengths, weights, time, money, scale, units of area and volume mixed'},
     gen(){ return [].concat(one(gLaengen,2),one(gGewichte,1),one(gZeit,2),one(gGeld,1),one(gMassstab,1),one(gFlaechen,2),one(gVolumen,1)); } },
   { id:'mx5-mix-geometrie', grade:5, subject:'math', icon:'🎲', genTest:true,
-    title:{de:'Mathe-Mix 5: Geometrie',ru:'Микс 5: геометрия',en:'Maths mix 5: geometry'},
+    title:{de:'Mathe-Mix 5: Geometrie',ru:'Микс 5: геометрия',en:'Math mix 5: geometry'},
     desc:{de:'Geraden, Vierecke, Symmetrie, Körper und Volumen gemischt',ru:'Прямые, четырёхугольники, симметрия, тела и объём вперемешку',en:'Lines, quadrilaterals, symmetry, solids and volume mixed'},
     gen(){ return [].concat(one(gGeo,2),one(gVierecke,2),one(gSym,2),one(gKoerper,2),one(gVolumen,2)); } },
   { id:'mx5-mix-teiler-brueche', grade:5, subject:'math', icon:'🎲', genTest:true,
-    title:{de:'Mathe-Mix 5: Teiler, Brüche & Sachaufgaben',ru:'Микс 5: делители, дроби и задачи',en:'Maths mix 5: factors, fractions & word problems'},
+    title:{de:'Mathe-Mix 5: Teiler, Brüche & Sachaufgaben',ru:'Микс 5: делители, дроби и задачи',en:'Math mix 5: factors, fractions & word problems'},
     desc:{de:'Primzahlen, ggT und kgV, Bruchteile und Textaufgaben gemischt',ru:'Простые числа, ggT и kgV, доли и текстовые задачи вперемешку',en:'Primes, ggT and kgV, fractions and word problems mixed'},
     gen(){ return [].concat(one(gPrim,3),one(gGgt,2),one(gBruch,3),one(gSach,2)); } },
   { id:'mx6-mix-vorschau', grade:6, subject:'math', icon:'🚀', genTest:true,

@@ -403,7 +403,7 @@ ru:`📊 Флаер, таблица, диаграмма – находим и с
 
 💡 Запомни: сначала вопрос, потом целенаправленный поиск – строка и столбец встречаются на ответе.`,
 en:`📊 Flyer, table, chart – finding and comparing information
-Not every text is made of sentences that you read from top to bottom. Flyers, tables, timetables, charts and price lists show information in boxes, columns, numbers and pictures. (Technical term: diskontinuierliche Texte = “non-continuous” texts.)
+Not every text is made of sentences that you read from top to bottom. Flyers, tables, schedules, charts and price lists show information in boxes, columns, numbers and pictures. (Technical term: diskontinuierliche Texte = “non-continuous” texts.)
 
 📄 FLYER: advertises an offer. Look for: What? Where? When (Öffnungszeiten = opening hours)? How much? For whom?
 📋 TABELLE (table): ROWS (Zeilen) run across (→), COLUMNS (Spalten) run down (↓). The header row (Kopfzeile) says what is in each column. How to read: find the row → find the column → the value is where they meet.

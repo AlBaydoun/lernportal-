@@ -45,7 +45,7 @@ ru:`🌱 Признаки живого (Kennzeichen des Lebendigen) – как �
 
 ⚠️ Частая ошибка: «Растения не живые, потому что не ходят». Неверно! Растения, животные, грибы и бактерии – живые существа.
 💡 Всегда проверяй: есть ли ВСЕ признаки? Одного мало.`,
-en:`🌱 Signs of life (Kennzeichen des Lebendigen) – how do you recognise a living thing (Lebewesen)?
+en:`🌱 Signs of life (Kennzeichen des Lebendigen) – how do you recognize a living thing (Lebewesen)?
 A living thing shows ALL of these signs together:
 1. MOVEMENT (Bewegung) by its own power (plants too: flowers open, leaves turn towards the light).
 2. METABOLISM (Stoffwechsel): taking in substances, changing them and getting rid of waste. This includes feeding and breathing.
@@ -54,7 +54,7 @@ A living thing shows ALL of these signs together:
 5. SENSITIVITY (Reizbarkeit): they react to stimuli (Reize) such as light, warmth or touch (the mimosa folds its leaves).
 6. They are made of CELLS (Zellen).
 
-Example: a car moves and "eats" petrol – but it does not grow, has no babies and is not made of cells → not a living thing. A candle flame also moves and gets bigger, but it is not alive.
+Example: a car moves and "eats" gasoline – but it does not grow, has no babies and is not made of cells → not a living thing. A candle flame also moves and gets bigger, but it is not alive.
 
 ⚠️ Typical mistake: "Plants are not alive because they cannot walk." Wrong! Plants, animals, fungi and bacteria are living things.
 💡 Always check: does it show ALL the signs? One alone is not enough.`},
@@ -108,7 +108,7 @@ All living things are made of cells. Most cells are so small that you need a MIC
 BOTH animal and plant cells have:
 • CELL MEMBRANE (Zellmembran) – a thin skin that controls what goes in and out.
 • CYTOPLASM (Zellplasma) – a thick liquid that fills the cell.
-• NUCLEUS (Zellkern) – the "control centre", holds the genetic information.
+• NUCLEUS (Zellkern) – the "control center", holds the genetic information.
 
 ONLY the plant cell (Pflanzenzelle) also has:
 • CELL WALL (Zellwand) – firm, gives shape and support (that is why plant cells look angular).
@@ -212,12 +212,12 @@ ru:`🌸 Цветок (Blüte), опыление (Bestäubung) и оплодот
 en:`🌸 Flower (Blüte), pollination (Bestäubung) and fertilisation (Befruchtung)
 Parts of a flower (from outside to inside), example cherry blossom:
 1. SEPALS (Kelchblätter) – green, protect the bud.
-2. PETALS (Kronblätter) – colourful, attract insects.
+2. PETALS (Kronblätter) – colorful, attract insects.
 3. STAMENS (Staubblätter) – the male part: filament (Staubfaden) + anther (Staubbeutel). The POLLEN is made in the anther.
 4. PISTIL (Stempel, Fruchtblatt) – the female part in the middle: the sticky STIGMA (Narbe) on top, then the STYLE (Griffel), and the OVARY (Fruchtknoten) at the bottom with the ovule (Samenanlage) holding the egg cell.
 
 Step 1 – POLLINATION (Bestäubung): pollen lands on the stigma of a flower of the same species.
-• By insects: bees look for nectar and pollen sticks to them (colourful, scented flowers).
+• By insects: bees look for nectar and pollen sticks to them (colorful, scented flowers).
 • By wind: the wind carries huge amounts of light pollen (hazel, grasses; plain flowers).
 Step 2 – FERTILISATION (Befruchtung): a pollen tube (Pollenschlauch) grows from the pollen grain down through the style to the ovule. There the male sex cell fuses with the egg cell.
 Step 3: the ovary becomes the FRUIT (Frucht), the ovule becomes the SEED (Samen). The petals fall off.
@@ -321,8 +321,8 @@ ru:`🌳 Деревья и лес (Wald)
 en:`🌳 Trees and the forest (Wald)
 A tree has a ROOT (Wurzel), a TRUNK (Stamm) and a CROWN (Krone). Every year one more ANNUAL RING (Jahresring) grows in the trunk – count the rings to find the tree's age.
 
-DECIDUOUS TREES (Laubbäume: beech, oak, maple, birch): broad leaves, dropped in autumn.
-CONIFERS (Nadelbäume: spruce – Fichte, fir – Tanne, pine – Kiefer): narrow needles, mostly evergreen. Exception: the larch (Lärche) loses its needles in autumn.
+DECIDUOUS TREES (Laubbäume: beech, oak, maple, birch): broad leaves, dropped in fall.
+CONIFERS (Nadelbäume: spruce – Fichte, fir – Tanne, pine – Kiefer): narrow needles, mostly evergreen. Exception: the larch (Lärche) loses its needles in fall.
 Spruce or fir? "Die Fichte sticht, die Tanne nicht" (spruce pricks, fir does not). Spruce cones HANG, fir cones STAND upright.
 
 The forest is like a house with STOREYS (Stockwerke), from bottom to top:
@@ -378,7 +378,7 @@ PIG (Schwein) – descended from the wild boar (Wildschwein). An OMNIVORE (Alles
 
 CHICKEN (Huhn) – descended from the red junglefowl (Bankivahuhn) of South-East Asia. It scratches and pecks, takes dust baths and sleeps on raised perches. In a group there is a PECKING ORDER (Hackordnung).
 
-SPECIES-APPROPRIATE KEEPING (artgerechte Haltung) means the animal can show its natural behaviour (space, outdoor run, daylight, companions).
+SPECIES-APPROPRIATE KEEPING (artgerechte Haltung) means the animal can show its natural behavior (space, outdoor run, daylight, companions).
 The first digit on an egg tells you how the hen lives: 0 = organic, 1 = free range, 2 = barn, 3 = cage.
 
 ⚠️ Typical mistake: "A cow has only one stomach" or "Cows always give milk."
@@ -521,7 +521,7 @@ ru:`🐝 Насекомые (Insekten) и медоносная пчела (Honig
 ⚠️ Частая ошибка: «Пауки – насекомые». Неверно – у пауков 8 ног и только 2 части тела.
 💡 Насекомое = 3 части тела + 6 ног. Считай ноги!`,
 en:`🐝 Insects (Insekten) and the honeybee (Honigbiene)
-How to recognise an insect:
+How to recognize an insect:
 • The body has THREE parts: HEAD (Kopf: antennae, compound eyes, mouthparts), THORAX (Brust: the 6 legs and usually 4 wings sit here), ABDOMEN (Hinterleib).
 • Always SIX legs!
 • No bones, but an outer skeleton (Außenskelett) made of CHITIN.
@@ -637,14 +637,14 @@ The path of food:
 1. MOUTH (Mund) – teeth crush it, saliva (Speichel) makes it slippery and starts turning starch into sugar.
 2. GULLET (Speiseröhre) – muscles push the bite to the stomach (this even works lying down).
 3. STOMACH (Magen) – gastric juice with hydrochloric acid kills germs; the food becomes a mash and protein digestion begins.
-4. SMALL INTESTINE (Dünndarm, several metres long) – bile and pancreatic juice finish breaking down the nutrients. Through the VILLI (Darmzotten) they pass into the BLOOD.
+4. SMALL INTESTINE (Dünndarm, several meters long) – bile and pancreatic juice finish breaking down the nutrients. Through the VILLI (Darmzotten) they pass into the BLOOD.
 5. LARGE INTESTINE (Dickdarm) – water is taken out of what is left.
 6. RECTUM/ANUS (Enddarm, After) – the indigestible rest leaves the body.
 
 TEETH: milk teeth = 20, permanent teeth = 32 (including wisdom teeth).
 • Incisors (Schneidezähne) cut, canines (Eckzähne) hold and tear, molars (Backenzähne) grind.
 • Structure: crown (Zahnkrone, visible), neck (Zahnhals), root (Zahnwurzel, in the jaw). Outside is ENAMEL (Zahnschmelz) – the hardest substance in the body –, beneath it dentine (Zahnbein), inside the pulp cavity with nerves and blood vessels.
-• TOOTH DECAY (Karies): bacteria in plaque turn sugar into acid, and the acid attacks the enamel. So: brush twice a day, eat few sweets.
+• TOOTH DECAY (Karies): bacteria in plaque turn sugar into acid, and the acid attacks the enamel. So: brush twice a day, eat few candy.
 
 ⚠️ Typical mistake: "Nutrients enter the blood in the stomach." No – that happens in the SMALL INTESTINE.
 💡 Order: Mund – Speiseröhre – Magen – Dünndarm – Dickdarm – After.`},
@@ -697,9 +697,9 @@ The path is always the same: STIMULUS → SENSE ORGAN → NERVE → BRAIN (Gehir
 
 EYE (Auge):
 • CORNEA (Hornhaut) – clear protective layer at the front.
-• IRIS (Regenbogenhaut) – the coloured ring; it makes the PUPIL (Pupille, the opening) small in bright light and large in the dark.
+• IRIS (Regenbogenhaut) – the colored ring; it makes the PUPIL (Pupille, the opening) small in bright light and large in the dark.
 • LENS (Linse) – focuses the light so that a sharp image forms.
-• RETINA (Netzhaut) – the sensory cells sit here: rods (Stäbchen) for light and dark, cones (Zapfen) for colours. The image on the retina is upside down; the brain "turns" it round.
+• RETINA (Netzhaut) – the sensory cells sit here: rods (Stäbchen) for light and dark, cones (Zapfen) for colors. The image on the retina is upside down; the brain "turns" it round.
 • OPTIC NERVE (Sehnerv) – carries the signals to the brain.
 Protection: eyebrows, eyelashes, eyelids, tears.
 
@@ -741,7 +741,7 @@ ru:`❄️ Животные зимой (Tiere im Winter)
 en:`❄️ Animals in winter (Tiere im Winter)
 In winter it is cold and food is scarce. Animals have different strategies:
 
-1. HIBERNATION (Winterschlaf: hedgehog, bat, marmot, dormouse): the animal builds up fat in autumn and sleeps for months. Body temperature drops a lot (in a hedgehog from about 36 °C to about 5 °C), heartbeat and breathing become very slow. It eats nothing and lives on its fat.
+1. HIBERNATION (Winterschlaf: hedgehog, bat, marmot, dormouse): the animal builds up fat in fall and sleeps for months. Body temperature drops a lot (in a hedgehog from about 36 °C to about 5 °C), heartbeat and breathing become very slow. It eats nothing and lives on its fat.
 2. WINTER REST (Winterruhe: squirrel, badger, brown bear): the animal sleeps a lot, but its body temperature hardly drops. It wakes up often and eats from its stores.
 3. WINTER TORPOR (Winterstarre: frog, lizard, snake, insects, snails): these animals are cold-blooded. Their body temperature falls with the surroundings, they become completely stiff and cannot wake up by themselves. They need a frost-free hiding place.
 4. ACTIVE IN WINTER (winteraktiv: deer, fox, hare, wild boar): thick winter coat, saving energy.
@@ -888,17 +888,17 @@ en:`🗺️ Using an atlas, types of maps and contour lines (Höhenlinien)
 An ATLAS is a book full of maps. How to find things quickly:
 • TABLE OF CONTENTS (Inhaltsverzeichnis, front): maps sorted by region.
 • INDEX (Register, back): all names in alphabetical order with page and grid square, e.g. "Paderborn 24 C3" = page 24, square C3.
-• KEY (Legende): explains the colours and symbols of a map. Always read it first!
+• KEY (Legende): explains the colors and symbols of a map. Always read it first!
 
 TYPES OF MAPS:
-• PHYSICAL MAP (physische Karte) – shows the landscape: heights in colours (green = lowland, yellow = hills, brown = mountains, blue = water), plus rivers and towns.
-• POLITICAL MAP (politische Karte) – shows countries or federal states as coloured areas, with borders and capitals.
+• PHYSICAL MAP (physische Karte) – shows the landscape: heights in colors (green = lowland, yellow = hills, brown = mountains, blue = water), plus rivers and towns.
+• POLITICAL MAP (politische Karte) – shows countries or federal states as colored areas, with borders and capitals.
 • THEMATIC MAP (thematische Karte) – shows ONE topic, e.g. climate, population, economy, land use.
 
 CONTOUR LINES (Höhenlinien) join all points at the same height above sea level.
 • Lines CLOSE together → STEEP slope.
 • Lines FAR apart → FLAT ground.
-• Heights are given in metres above sea level (m ü. NHN), e.g. Zugspitze 2962 m.
+• Heights are given in meters above sea level (m ü. NHN), e.g. Zugspitze 2962 m.
 
 ⚠️ Typical mistake: "Green on a physical map means forest." No – green means LOW-lying land.
 💡 Looking for a place? Index first, then the page, then the grid square.`},
@@ -1029,10 +1029,10 @@ ru:`🏙️ Жизнь в городе и в деревне – и сельск�
 ⚠️ Частая ошибка: «Био – это просто полезнее». Главное здесь – защита природы и животных при производстве.
 💡 Fruchtfolge (севооборот) = каждый год на поле другое растение – так почва остаётся здоровой.`,
 en:`🏙️ Life in town and country – and farming (Landwirtschaft)
-TOWN/CITY (Stadt): many people in a small space, tall buildings, many jobs, schools, doctors, shops, buses and trains. Downsides: noise, traffic, high rents, little green.
-COUNTRYSIDE (Land, Dorf): few inhabitants, family houses, fields and nature, quiet. Downsides: few shops and doctors, long distances. Many people are COMMUTERS (Pendler): they live in the country and travel to work in the city.
+TOWN/CITY (Stadt): many people in a small space, tall buildings, many jobs, schools, doctors, stores, buses and trains. Downsides: noise, traffic, high rents, little green.
+COUNTRYSIDE (Land, Dorf): few inhabitants, family houses, fields and nature, quiet. Downsides: few stores and doctors, long distances. Many people are COMMUTERS (Pendler): they live in the country and travel to work in the city.
 Sizes: small town (Kleinstadt, 5,000–20,000 inhabitants), medium-sized town (Mittelstadt, 20,000–100,000), CITY (Großstadt, 100,000 or more), city of over a million (Berlin, Hamburg, Munich, Cologne). Paderborn has over 150,000 inhabitants → Großstadt.
-City districts: centre (Innenstadt, City) with a pedestrian zone, residential areas, business and industrial areas, recreation areas (parks).
+City districts: center (Innenstadt, City) with a pedestrian zone, residential areas, business and industrial areas, recreation areas (parks).
 
 FARMING produces our food:
 • ARABLE FARMING (Ackerbau): cereals (wheat, rye, barley, maize), potatoes, sugar beet, rapeseed. The best soils (loess) are in the BÖRDEN, e.g. Soester Börde.
@@ -1098,11 +1098,11 @@ The HIGHER, the COLDER: the temperature drops by about 0.6 °C per 100 m (about 
 4. ROCK and scree
 5. SNOW and ICE (above the snow line): GLACIERS (Gletscher)
 
-ALPINE FARMING (Almwirtschaft): in summer the cows graze up on the Alm (Almauftrieb), in autumn they come back down to the valley (Almabtrieb).
+ALPINE FARMING (Almwirtschaft): in summer the cows graze up on the Alm (Almauftrieb), in fall they come back down to the valley (Almabtrieb).
 
 TOURISM: skiing in winter, hiking in summer.
 + Jobs and income for the mountain villages.
-− Forest is cleared for ski runs (more AVALANCHES and landslides), lots of traffic and rubbish, snow cannons need a lot of water and electricity.
+− Forest is cleared for ski runs (more AVALANCHES and landslides), lots of traffic and trash, snow cannons need a lot of water and electricity.
 GENTLE TOURISM (sanfter Tourismus) respects nature: arrive by train, stay on the paths, small guesthouses instead of huge hotels.
 PROTECTION FOREST (Bannwald) shields villages from avalanches.
 
@@ -1277,7 +1277,7 @@ de:`🔥 Wärmeausbreitung: Leitung, Strömung, Strahlung
 Wärme geht von selbst immer vom WARMEN zum KALTEN Körper. Dafür gibt es drei Wege:
 
 1. WÄRMELEITUNG – die Wärme wandert DURCH einen Stoff, der Stoff selbst bleibt an seinem Platz. Beispiel: Der Metalllöffel im heißen Tee wird am Griff heiß.
-• Gute Wärmeleiter: Metalle (Kupfer, Aluminium, Eisen).
+• Gute Wärmeleiter: Metalle (Kupfer, Aluminum, Eisen).
 • Schlechte Wärmeleiter (= gute Dämmstoffe): Holz, Kunststoff, Glas, Wolle, Styropor und vor allem ruhende LUFT.
 
 2. WÄRMESTRÖMUNG (Konvektion) – der warme Stoff bewegt sich SELBST und nimmt die Wärme mit. Nur in Flüssigkeiten und Gasen. Warme Luft und warmes Wasser steigen nach oben, kalte sinken nach unten. Beispiele: Heizung im Zimmer, Warmwasserheizung, Golfstrom.
@@ -1307,7 +1307,7 @@ en:`🔥 How heat travels: conduction, convection, radiation
 By itself heat always moves from the WARM to the COLD object. There are three ways:
 
 1. CONDUCTION (Wärmeleitung) – heat travels THROUGH a material while the material itself stays in place. Example: a metal spoon in hot tea gets hot at the handle.
-• Good conductors: metals (copper, aluminium, iron).
+• Good conductors: metals (copper, aluminum, iron).
 • Poor conductors (= good insulators): wood, plastic, glass, wool, polystyrene and above all still AIR.
 
 2. CONVECTION (Wärmeströmung) – the warm material ITSELF moves and carries the heat along. Only in liquids and gases. Warm air and warm water rise, cold ones sink. Examples: a radiator heating a room, hot-water heating, the Gulf Stream.
@@ -1321,7 +1321,7 @@ INSULATION (Wärmedämmung): a down jacket and fur trap air; double glazing has 
 
 nxMagnet:{
 de:`🧲 Magnetismus: Pole und Kompass
-Ein Magnet zieht nur bestimmte Stoffe an: EISEN, NICKEL und KOBALT (und Stahl, weil er Eisen enthält). NICHT angezogen werden Aluminium, Kupfer, Gold, Holz, Kunststoff, Glas.
+Ein Magnet zieht nur bestimmte Stoffe an: EISEN, NICKEL und KOBALT (und Stahl, weil er Eisen enthält). NICHT angezogen werden Aluminum, Kupfer, Gold, Holz, Kunststoff, Glas.
 
 Jeder Magnet hat zwei POLE: NORDPOL (meist rot) und SÜDPOL (meist grün). An den Polen ist die Kraft am stärksten, in der Mitte am schwächsten.
 POLREGEL:
@@ -1334,7 +1334,7 @@ Magnetisieren: Streicht man mit einem Magneten mehrmals in dieselbe Richtung üb
 
 Die ERDE ist ein riesiger Magnet. Die KOMPASSNADEL ist ein kleiner, drehbarer Magnet und stellt sich in Nord-Süd-Richtung ein; ihr Nordpol zeigt nach Norden. Eisen oder Magnete in der Nähe stören den Kompass.
 
-⚠️ Typischer Fehler: „Magnete ziehen alle Metalle an." Falsch – eine Getränkedose aus Aluminium oder ein Kupferdraht bleibt nicht hängen.
+⚠️ Typischer Fehler: „Magnete ziehen alle Metalle an." Falsch – eine Getränkedose aus Aluminum oder ein Kupferdraht bleibt nicht hängen.
 💡 Gleich und gleich stößt sich ab, Gegensätze ziehen sich an.`,
 ru:`🧲 Магнетизм: полюса (Pole) и компас
 Магнит притягивает только некоторые вещества: ЖЕЛЕЗО (Eisen), НИКЕЛЬ и КОБАЛЬТ (и сталь – Stahl, потому что в ней есть железо). НЕ притягиваются алюминий, медь, золото, дерево, пластик, стекло.
@@ -1353,7 +1353,7 @@ ru:`🧲 Магнетизм: полюса (Pole) и компас
 ⚠️ Частая ошибка: «Магниты притягивают все металлы». Неверно – алюминиевая банка или медная проволока не прилипнут.
 💡 Одинаковые отталкиваются, противоположности притягиваются.`,
 en:`🧲 Magnetism: poles and the compass
-A magnet attracts only certain materials: IRON (Eisen), NICKEL and COBALT (and steel, because it contains iron). NOT attracted: aluminium, copper, gold, wood, plastic, glass.
+A magnet attracts only certain materials: IRON (Eisen), NICKEL and COBALT (and steel, because it contains iron). NOT attracted: aluminum, copper, gold, wood, plastic, glass.
 
 Every magnet has two POLES: NORTH POLE (usually red) and SOUTH POLE (usually green). The force is strongest at the poles and weakest in the middle.
 POLE RULE:
@@ -1366,7 +1366,7 @@ Magnetising: stroke an iron nail several times in the same direction with a magn
 
 The EARTH is a giant magnet. A COMPASS NEEDLE is a small magnet that can turn freely; it lines up north–south and its north pole points north. Iron or magnets nearby disturb the compass.
 
-⚠️ Typical mistake: "Magnets attract all metals." Wrong – an aluminium can or a copper wire will not stick.
+⚠️ Typical mistake: "Magnets attract all metals." Wrong – an aluminum can or a copper wire will not stick.
 💡 Like repels like, opposites attract.`},
 
 nxStromkreis:{
@@ -1377,7 +1377,7 @@ Strom fließt nur in einem GESCHLOSSENEN Stromkreis. Dazu gehören:
 • GERÄT (Lampe, Motor, Klingel)
 • SCHALTER – er schließt oder unterbricht den Stromkreis.
 
-LEITER leiten den Strom: alle Metalle (Kupfer, Eisen, Aluminium), Graphit (Bleistiftmine), Salzwasser – und der menschliche Körper!
+LEITER leiten den Strom: alle Metalle (Kupfer, Eisen, Aluminum), Graphit (Bleistiftmine), Salzwasser – und der menschliche Körper!
 NICHTLEITER (Isolatoren) leiten ihn nicht: Kunststoff, Gummi, Glas, Porzellan, trockenes Holz, Luft. Darum ist ein Kabel innen aus Kupfer und außen aus Kunststoff.
 
 SCHALTZEICHEN (für Schaltpläne): Leitung = gerader Strich • Lampe = Kreis mit Kreuz • Batterie = ein langer dünner (+) und ein kurzer dicker (−) Strich • Schalter = Strich mit einer schräg geöffneten Stelle.
@@ -1417,7 +1417,7 @@ Current flows only in a CLOSED circuit. It needs:
 • a DEVICE (lamp, motor, bell)
 • a SWITCH (Schalter) – it closes or breaks the circuit.
 
-CONDUCTORS (Leiter) carry the current: all metals (copper, iron, aluminium), graphite (pencil lead), salt water – and the human body!
+CONDUCTORS (Leiter) carry the current: all metals (copper, iron, aluminum), graphite (pencil lead), salt water – and the human body!
 INSULATORS (Nichtleiter, Isolatoren) do not: plastic, rubber, glass, porcelain, dry wood, air. That is why a cable is copper inside and plastic outside.
 
 CIRCUIT SYMBOLS (Schaltzeichen): wire = straight line • lamp = circle with a cross • battery = one long thin (+) and one short thick (−) line • switch = a line with a slanted open gap.
@@ -1586,7 +1586,7 @@ T('nx5-leben',5,'bio','🌱',['Kennzeichen des Lebendigen','Признаки ж�
   mc('Welches ist KEIN Kennzeichen des Lebendigen?','Что НЕ является признаком живого?','Which is NOT a sign of life?',['Farbe','Wachstum','Fortpflanzung','Stoffwechsel']),
   mc('Was gehört zum Stoffwechsel?','Что относится к обмену веществ?','What belongs to metabolism?',['Ernährung und Atmung','Laufen und Springen','Sehen und Hören']),
   tf('Pflanzen sind Lebewesen.','Растения – живые существа.','Plants are living things.',true),
-  tf('Ein Auto ist ein Lebewesen, weil es sich bewegt und Benzin verbraucht.','Машина – живое существо, потому что двигается и расходует бензин.','A car is a living thing because it moves and uses petrol.',false),
+  tf('Ein Auto ist ein Lebewesen, weil es sich bewegt und Benzin verbraucht.','Машина – живое существо, потому что двигается и расходует бензин.','A car is a living thing because it moves and uses gasoline.',false),
   mc('Die Mimose klappt bei Berührung ihre Blätter ein. Welches Kennzeichen zeigt sie damit?','Мимоза складывает листья при прикосновении. Какой это признак?','The mimosa folds its leaves when touched. Which sign of life is this?',['Reizbarkeit','Fortpflanzung','Wachstum']),
   mc('Woraus bestehen alle Lebewesen?','Из чего состоят все живые существа?','What are all living things made of?',['aus Zellen','aus Metall','aus Kristallen']),
   ma('Verbinde Beispiel und Kennzeichen:','Соедини пример и признак:','Match example and sign of life:',[['Ein Küken wird zum Huhn.','Wachstum und Entwicklung'],['Eine Katze bekommt Junge.','Fortpflanzung'],['Ein Hund frisst und atmet.','Stoffwechsel'],['Eine Schnecke zieht bei Berührung die Fühler ein.','Reizbarkeit']]),
@@ -1622,7 +1622,7 @@ T('nx5-pflanze',5,'bio','🌿',['Blütenpflanze & Fotosynthese','Растени�
   tx('Wie heißt der Vorgang, bei dem Pflanzen mit Hilfe von Licht Traubenzucker herstellen?','Как называется процесс, когда растения с помощью света делают глюкозу? (по-немецки)','What is the process called in which plants make glucose with the help of light? (German word)',['Fotosynthese','die Fotosynthese','Photosynthese','die Photosynthese']),
 ]),
 T('nx5-bluete',5,'bio','🌸',['Blüte, Bestäubung, Befruchtung','Цветок, опыление, оплодотворение','Flower, pollination, fertilisation'],['Von der Kirschblüte zur Kirsche','От цветка вишни до вишни','From cherry blossom to cherry'],'nxBluete',[
-  mc('Welcher Teil der Blüte lockt mit seinen Farben Insekten an?','Какая часть цветка приманивает насекомых цветом?','Which part of the flower attracts insects with its colours?',['die Kronblätter','die Kelchblätter','der Fruchtknoten']),
+  mc('Welcher Teil der Blüte lockt mit seinen Farben Insekten an?','Какая часть цветка приманивает насекомых цветом?','Which part of the flower attracts insects with its colors?',['die Kronblätter','die Kelchblätter','der Fruchtknoten']),
   mc('Wo entsteht der Pollen?','Где образуется пыльца?','Where is the pollen made?',['im Staubbeutel','in der Narbe','im Fruchtknoten']),
   mc('Was ist Bestäubung?','Что такое опыление?','What is pollination?',['Pollen gelangt auf die Narbe.','Eine männliche Geschlechtszelle verschmilzt mit der Eizelle.','Der reife Samen fällt auf die Erde.']),
   mc('Was passiert bei der Befruchtung?','Что происходит при оплодотворении?','What happens at fertilisation?',['Eine männliche Geschlechtszelle verschmilzt mit der Eizelle.','Die Biene trinkt Nektar.','Die Kronblätter fallen ab.']),
@@ -1650,7 +1650,7 @@ T('nx5-samen',5,'bio','🫘',['Samen, Keimung & Verbreitung','Семена, пр
 T('nx5-wald',5,'bio','🌳',['Bäume & Wald','Деревья и лес','Trees and the forest'],['Stockwerke des Waldes, Laub- und Nadelbäume','Ярусы леса, лиственные и хвойные деревья','Forest storeys, deciduous trees and conifers'],'nxWald',[
   od('Ordne die Stockwerke des Waldes von unten nach oben:','Расположи ярусы леса снизу вверх:','Order the forest storeys from bottom to top:',['Wurzelschicht','Moosschicht','Krautschicht','Strauchschicht','Baumschicht']),
   mc('Welcher Baum ist ein Nadelbaum?','Какое дерево хвойное?','Which tree is a conifer?',['Fichte','Buche','Eiche','Birke']),
-  mc('Welcher Nadelbaum verliert im Herbst seine Nadeln?','Какое хвойное дерево осенью теряет хвою?','Which conifer loses its needles in autumn?',['Lärche','Fichte','Tanne','Kiefer']),
+  mc('Welcher Nadelbaum verliert im Herbst seine Nadeln?','Какое хвойное дерево осенью теряет хвою?','Which conifer loses its needles in fall?',['Lärche','Fichte','Tanne','Kiefer']),
   mc('Woran erkennst du das Alter eines gefällten Baumes?','Как узнать возраст срубленного дерева?','How can you tell the age of a felled tree?',['an den Jahresringen','an der Farbe der Rinde','an der Zahl der Äste']),
   nu('Ein Baumstumpf hat 85 Jahresringe. Wie alt wurde der Baum?','На пне 85 годовых колец. Сколько лет было дереву?','A tree stump has 85 annual rings. How old was the tree?',85,'Jahre'),
   tf('Die Zapfen der Fichte hängen nach unten.','Шишки ели висят вниз.','Spruce cones hang downwards.',true),
@@ -1658,7 +1658,7 @@ T('nx5-wald',5,'bio','🌳',['Bäume & Wald','Деревья и лес','Trees a
   ma('Verbinde Stockwerk und Beispiel:','Соедини ярус и пример:','Match storey and example:',[['Moosschicht','Moose und Pilze'],['Krautschicht','Farne und Gräser'],['Strauchschicht','Haselnuss und Holunder'],['Baumschicht','Kronen von Buche und Eiche']]),
   mc('In welchem Stockwerk kommt am meisten Licht an?','В каком ярусе больше всего света?','Which storey gets the most light?',['in der Baumschicht','in der Krautschicht','in der Moosschicht']),
   mc('Welche Aufgabe hat der Wald NICHT?','Какой задачи у леса НЕТ?','Which job does the forest NOT have?',['Er erzeugt Erdöl.','Er liefert Sauerstoff.','Er speichert Wasser.','Er ist Lebensraum für Tiere.']),
-  mc('Was machen Laubbäume im Herbst?','Что делают лиственные деревья осенью?','What do deciduous trees do in autumn?',['Sie werfen ihre Blätter ab.','Sie bekommen Nadeln.','Sie beginnen zu blühen.']),
+  mc('Was machen Laubbäume im Herbst?','Что делают лиственные деревья осенью?','What do deciduous trees do in fall?',['Sie werfen ihre Blätter ab.','Sie bekommen Nadeln.','Sie beginnen zu blühen.']),
 ]),
 T('nx5-nutztiere',5,'bio','🐄',['Nutztiere: Rind, Schwein, Huhn','Корова, свинья, курица','Farm animals: cattle, pig, chicken'],['Wiederkäuer, Allesfresser und artgerechte Haltung','Жвачные, всеядные и правильное содержание','Ruminants, omnivores and species-appropriate keeping'],'nxNutztiere',[
   mc('Von welchem Tier stammt das Rind ab?','От какого животного произошла корова?','Which animal are cattle descended from?',['vom Auerochsen','vom Wildschwein','vom Wildpferd']),
@@ -1744,7 +1744,7 @@ T('nx5-verdauung',5,'bio','🍎',['Verdauung & Zähne','Пищеварение �
 T('nx6-sinne',6,'bio','👁️',['Sinnesorgane','Органы чувств','Sense organs'],['Auge, Ohr und Haut','Глаз, ухо и кожа','Eye, ear and skin'],'nxSinne',[
   ma('Verbinde Sinnesorgan und Reiz:','Соедини орган чувств и раздражитель:','Match sense organ and stimulus:',[['Auge','Licht'],['Ohr','Schall'],['Nase','Duftstoffe'],['Zunge','Geschmacksstoffe'],['Haut','Druck und Temperatur']]),
   od('Ordne den Weg vom Reiz zur Wahrnehmung:','Расположи путь от раздражителя до восприятия:','Order the path from stimulus to perception:',['Reiz','Sinnesorgan','Nerv','Gehirn']),
-  mc('Welcher Teil des Auges ist farbig (blau, braun, grün)?','Какая часть глаза цветная?','Which part of the eye is coloured?',['die Iris','die Pupille','die Linse','die Netzhaut']),
+  mc('Welcher Teil des Auges ist farbig (blau, braun, grün)?','Какая часть глаза цветная?','Which part of the eye is colored?',['die Iris','die Pupille','die Linse','die Netzhaut']),
   mc('Was passiert mit der Pupille bei hellem Licht?','Что происходит со зрачком на ярком свету?','What happens to the pupil in bright light?',['Sie wird kleiner.','Sie wird größer.','Sie bleibt gleich.']),
   mc('Wo sitzen die Sinneszellen des Auges?','Где находятся чувствительные клетки глаза?','Where are the sensory cells of the eye?',['in der Netzhaut','in der Hornhaut','in der Linse']),
   mc('Wofür sind die Zapfen in der Netzhaut zuständig?','За что отвечают колбочки в сетчатке?','What are the cones in the retina responsible for?',['für das Farbensehen','für das Sehen im Dunkeln','für das Gleichgewicht']),
@@ -1762,7 +1762,7 @@ T('nx5-winter',5,'bio','❄️',['Tiere im Winter','Животные зимой'
   mc('Welche Tiere fallen in Winterstarre?','Какие животные впадают в оцепенение (Winterstarre)?','Which animals go into winter torpor (Winterstarre)?',['wechselwarme Tiere wie Frösche und Eidechsen','Vögel wie Amsel und Meise','Säugetiere wie Reh und Fuchs']),
   tf('Das Eichhörnchen hält Winterschlaf.','Белка впадает в зимнюю спячку (Winterschlaf).','The squirrel hibernates (Winterschlaf).',false),
   tf('Ein Tier in Winterstarre kann nicht von selbst aufwachen, solange es kalt ist.','Животное в оцепенении не может проснуться само, пока холодно.','An animal in winter torpor cannot wake up by itself while it is cold.',true),
-  mc('Warum fliegen Zugvögel im Herbst in den Süden?','Почему перелётные птицы осенью улетают на юг?','Why do migratory birds fly south in autumn?',['Weil sie hier im Winter kein Futter finden.','Weil sie im Süden ihre Federn wechseln.','Weil sie den Schnee nicht mögen.']),
+  mc('Warum fliegen Zugvögel im Herbst in den Süden?','Почему перелётные птицы осенью улетают на юг?','Why do migratory birds fly south in fall?',['Weil sie hier im Winter kein Futter finden.','Weil sie im Süden ihre Federn wechseln.','Weil sie den Schnee nicht mögen.']),
   mc('Warum darf man Winterschläfer nicht wecken?','Почему нельзя будить животных в спячке?','Why must you not wake hibernating animals?',['Das Aufwachen kostet viel Energie – das Tier kann verhungern.','Das Tier schläft dann nie wieder ein.','Das Tier vergisst dann sein Versteck.']),
   mc('Welcher Vogel ist ein Standvogel und bleibt im Winter hier?','Какая птица оседлая и остаётся зимой здесь?','Which bird is a resident and stays here in winter?',['Amsel','Storch','Schwalbe','Kuckuck']),
   mc('Wovon lebt der Igel während des Winterschlafs?','За счёт чего ёж живёт во время спячки?','What does the hedgehog live on during hibernation?',['von seinem Fettpolster','von gesammelten Nüssen','von Schnee']),
@@ -1801,7 +1801,7 @@ T('nx5-gradnetz',5,'geo','🌐',['Das Gradnetz','Градусная сетка',
 T('nx5-atlas',5,'geo','🗺️',['Atlas, Kartentypen & Höhenlinien','Атлас, типы карт и горизонтали','Atlas, map types & contour lines'],['Schnell finden und Karten richtig lesen','Быстро находить и правильно читать карты','Finding things quickly and reading maps correctly'],'nxAtlas',[
   mc('Wo steht im Atlas die alphabetische Liste aller Ortsnamen?','Где в атласе алфавитный список всех названий?','Where in the atlas is the alphabetical list of all place names?',['im Register (hinten)','im Inhaltsverzeichnis (vorn)','in der Legende']),
   mc('Was erklärt die Legende einer Karte?','Что объясняет легенда карты?','What does the key of a map explain?',['die Farben und Zeichen der Karte','die Geschichte des Landes','den Weg zur Schule']),
-  mc('Welche Karte zeigt Staaten als Farbflächen mit Grenzen und Hauptstädten?','Какая карта показывает государства цветом, с границами и столицами?','Which map shows countries as coloured areas with borders and capitals?',['die politische Karte','die physische Karte','die thematische Karte']),
+  mc('Welche Karte zeigt Staaten als Farbflächen mit Grenzen und Hauptstädten?','Какая карта показывает государства цветом, с границами и столицами?','Which map shows countries as colored areas with borders and capitals?',['die politische Karte','die physische Karte','die thematische Karte']),
   mc('Was bedeutet Grün auf einer physischen Karte?','Что означает зелёный цвет на физической карте?','What does green mean on a physical map?',['Tiefland (niedrig gelegenes Land)','Wald','Wiesen und Weiden']),
   mc('Was bedeutet Braun auf einer physischen Karte?','Что означает коричневый цвет на физической карте?','What does brown mean on a physical map?',['Gebirge','Wüste','Ackerland']),
   mc('Die Karte zeigt zwei Berge mit Höhenlinien. Welcher Berg hat die steileren Hänge?','На карте два холма с горизонталями. У какого склоны круче?','The map shows two hills with contour lines. Which hill has the steeper slopes?',['Berg A','Berg B','Beide sind gleich steil.'],svgHoehe),
@@ -1815,14 +1815,14 @@ T('nx5-atlas',5,'geo','🗺️',['Atlas, Kartentypen & Höhenlinien','Атлас
 T('nx5-landschaften',5,'geo','🏞️',['Großlandschaften Deutschlands','Крупные ландшафты Германии','Germany\'s major landscapes'],['Vom Tiefland bis zu den Alpen','От низменности до Альп','From the lowlands to the Alps'],'nxLandschaften',[
   od('Ordne die Großlandschaften von Nord nach Süd:','Расположи ландшафты с севера на юг:','Order the landscapes from north to south:',['Norddeutsches Tiefland','Mittelgebirge','Alpenvorland','Alpen']),
   mc('Wie heißt der höchste Berg Deutschlands?','Как называется самая высокая гора Германии?','What is Germany\'s highest mountain called?',['Zugspitze','Brocken','Feldberg']),
-  nu('Wie hoch ist die Zugspitze (in Metern)?','Какова высота Цугшпитце (в метрах)?','How high is the Zugspitze (in metres)?',2962,'m'),
+  nu('Wie hoch ist die Zugspitze (in Metern)?','Какова высота Цугшпитце (в метрах)?','How high is the Zugspitze (in meters)?',2962,'m'),
   mc('Welches ist ein Mittelgebirge?','Что из этого – среднегорье?','Which is a low mountain range?',['Harz','Alpen','Lüneburger Heide','Bodensee']),
   mc('Welcher große Fluss fließt nach Osten ins Schwarze Meer?','Какая большая река течёт на восток в Чёрное море?','Which big river flows east into the Black Sea?',['Donau','Rhein','Elbe','Weser']),
   mc('In welches Meer mündet die Oder?','В какое море впадает Одер?','Which sea does the Oder flow into?',['in die Ostsee','in die Nordsee','ins Schwarze Meer']),
   tf('Das Norddeutsche Tiefland ist überwiegend flach.','Северогерманская низменность в основном плоская.','The North German Plain is mostly flat.',true),
   tf('Die Mittelgebirge sind höher als die Alpen.','Среднегорье выше Альп.','The low mountain ranges are higher than the Alps.',false),
   ma('Verbinde:','Соедини:','Match:',[['Brocken','Harz'],['Feldberg','Schwarzwald'],['Zugspitze','Alpen'],['Bodensee','Alpenvorland']]),
-  mc('Woran erkennt man ein Mittelgebirge?','По чему узнают среднегорье?','How do you recognise a low mountain range?',['runde, bewaldete Berge bis etwa 1500 m','schroffe Felsgipfel über 2000 m','flaches Land unter 200 m']),
+  mc('Woran erkennt man ein Mittelgebirge?','По чему узнают среднегорье?','How do you recognize a low mountain range?',['runde, bewaldete Berge bis etwa 1500 m','schroffe Felsgipfel über 2000 m','flaches Land unter 200 m']),
   mc('Welche Flüsse münden in die Nordsee?','Какие реки впадают в Северное море?','Which rivers flow into the North Sea?',['Rhein, Weser und Elbe','Donau und Oder','nur die Donau']),
 ]),
 T('nx5-kueste',5,'geo','🌊',['Nordsee & Wattenmeer','Северное море и ватты','North Sea & Wadden Sea'],['Ebbe, Flut und Küstenschutz','Отлив, прилив и защита берега','Tides and coastal protection'],'nxKueste',[
@@ -1844,7 +1844,7 @@ T('nx5-stadtland',5,'geo','🏙️',['Stadt, Land & Landwirtschaft','Город,
   mc('Was sind Pendler?','Кто такие Pendler?','What are Pendler (commuters)?',['Menschen, die regelmäßig zwischen Wohnort und Arbeitsort fahren','Landwirte mit sehr vielen Kühen','Touristen, die eine Stadt besuchen']),
   mc('Was ist ein Vorteil des Lebens in der Stadt?','Какой плюс у жизни в городе?','What is an advantage of living in a city?',['viele Arbeitsplätze, Geschäfte und Ärzte in der Nähe','viel Ruhe und Natur','niedrige Mieten']),
   mc('Paderborn hat über 150 000 Einwohner. Was ist es?','В Падерборне больше 150 000 жителей. Что это?','Paderborn has over 150,000 inhabitants. What is it?',['eine Großstadt','eine Mittelstadt','eine Kleinstadt','eine Millionenstadt']),
-  mc('Was findet man typischerweise in der Innenstadt (City)?','Что обычно есть в центре города?','What do you typically find in the city centre?',['Fußgängerzone und viele Geschäfte','große Ackerflächen','Kuhweiden']),
+  mc('Was findet man typischerweise in der Innenstadt (City)?','Что обычно есть в центре города?','What do you typically find in the city center?',['Fußgängerzone und viele Geschäfte','große Ackerflächen','Kuhweiden']),
   ma('Verbinde:','Соедини:','Match:',[['Ackerbau','Weizen und Kartoffeln'],['Viehhaltung','Rinder und Schweine'],['Sonderkulturen','Wein und Hopfen'],['Grünland','Wiesen und Weiden']]),
   mc('Auf welchen Böden wächst Weizen besonders gut?','На каких почвах пшеница растёт особенно хорошо?','On which soils does wheat grow especially well?',['auf Lössböden in den Börden','auf nassen Moorböden','auf steilen Berghängen']),
   mc('Was ist typisch für die ökologische Landwirtschaft?','Что типично для экологического сельского хозяйства?','What is typical of organic farming?',['kein Kunstdünger und keine chemisch-synthetischen Spritzmittel','möglichst viele Tiere auf engem Raum','jedes Jahr dieselbe Pflanze auf demselben Feld']),

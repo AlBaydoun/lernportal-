@@ -12,7 +12,7 @@ const TESTS_LANG = [
     {t:'mc', q:'I get up ___ 7 o’clock.', tr:{ru:'Выбери: I get up ___ 7 o’clock.',en:'Choose: I get up ___ 7 o’clock.'}, opts:['at','on','in'], a:0, h:'engPrepositions', pts:1},
     {t:'mc', q:'We have sports ___ Monday.', tr:{ru:'Выбери: We have sports ___ Monday.',en:'Choose: We have sports ___ Monday.'}, opts:['on','at','in'], a:0, h:'engPrepositions', pts:1},
     {t:'mc', q:'My birthday is ___ May.', tr:{ru:'Выбери: My birthday is ___ May.',en:'Choose: My birthday is ___ May.'}, opts:['in','on','at'], a:0, h:'engPrepositions', pts:1},
-    {t:'mc', q:'The shop is ___ the bank and the café. (zwischen)', tr:{ru:'Выбери: между банком и кафе.',en:'Choose: between the bank and the café.'}, opts:['between','behind','in front of'], a:0, h:'engPrepositions', pts:1},
+    {t:'mc', q:'The store is ___ the bank and the café. (zwischen)', tr:{ru:'Выбери: между банком и кафе.',en:'Choose: between the bank and the café.'}, opts:['between','behind','in front of'], a:0, h:'engPrepositions', pts:1},
     {t:'match', q:'Verbinde Präposition und Bedeutung:', tr:{ru:'Соедини предлог и значение:',en:'Match preposition and meaning:'},
       pairs:[['under','unter'],['behind','hinter'],['in front of','vor'],['next to','neben']], h:'engPrepositions', pts:4},
   ]},
@@ -41,7 +41,7 @@ const TESTS_LANG = [
     {t:'mc', q:'Welches Wort passt für Personen UND Dinge?', tr:{ru:'Какое слово подходит и для людей, и для вещей?',en:'Which word works for people AND things?'}, opts:['that','who','which'], a:0, h:'engRelative', pts:1},
     {t:'mc', q:'This is the house ___ we lived in.', tr:{ru:'Выбери форму.',en:'Choose the form.'}, opts:['which','who','whose'], a:0, h:'engRelative', pts:1},
     {t:'tf', q:'Richtig oder falsch?\n„Im notwendigen Relativsatz steht im Englischen ein Komma."', tr:{ru:'Верно ли: в определительном придаточном в английском ставится запятая?',en:'True or false: defining relative clauses take a comma in English?'}, a:false, h:'engRelative', pts:1},
-    {t:'mc', q:'The film ___ we watched yesterday was boring.', tr:{ru:'Выбери форму.',en:'Choose the form.'}, opts:['that','who','whose'], a:0, h:'engRelative', pts:1},
+    {t:'mc', q:'The movie ___ we watched yesterday was boring.', tr:{ru:'Выбери форму.',en:'Choose the form.'}, opts:['that','who','whose'], a:0, h:'engRelative', pts:1},
     {t:'mc', q:'Do you know the boy ___ won the race?', tr:{ru:'Выбери форму.',en:'Choose the form.'}, opts:['who','which','whose'], a:0, h:'engRelative', pts:1},
   ]},
 
@@ -50,7 +50,7 @@ const TESTS_LANG = [
   desc:{de:'Wiedergeben, was jemand gesagt hat',ru:'Передаём чужие слова',en:'Reporting what someone said'},
   qs:[
     {t:'mc', q:'"I am tired." → He said he ___ tired.', tr:{ru:'"I am tired." → He said he ___ tired.',en:'"I am tired." → He said he ___ tired.'}, opts:['was','is','has been'], a:0, h:'engReported', pts:1},
-    {t:'mc', q:'"I saw the film." → She said she ___ the film.', tr:{ru:'Выбери форму.',en:'Choose the form.'}, opts:['had seen','saw','has seen'], a:0, h:'engReported', pts:2},
+    {t:'mc', q:'"I saw the movie." → She said she ___ the movie.', tr:{ru:'Выбери форму.',en:'Choose the form.'}, opts:['had seen','saw','has seen'], a:0, h:'engReported', pts:2},
     {t:'mc', q:'"I will call you." → He said he ___ call me.', tr:{ru:'Выбери форму.',en:'Choose the form.'}, opts:['would','will','should'], a:0, h:'engReported', pts:1},
     {t:'mc', q:'"I can swim." → She said she ___ swim.', tr:{ru:'Выбери форму.',en:'Choose the form.'}, opts:['could','can','will'], a:0, h:'engReported', pts:1},
     {t:'mc', q:'"Where do you live?" → He asked where I ___.', tr:{ru:'Выбери форму.',en:'Choose the form.'}, opts:['lived','did live','do live'], a:0, h:'engReported', pts:2},
@@ -105,7 +105,7 @@ const TESTS_LANG = [
 
 { id:'fr6-vocab', grade:6, subject:'franz', icon:'🥖',
   title:{de:'Alltagswortschatz',ru:'Повседневные слова',en:'Everyday Vocabulary'},
-  desc:{de:'Familie, Schule, Essen, Farben',ru:'Семья, школа, еда, цвета',en:'Family, school, food, colours'},
+  desc:{de:'Familie, Schule, Essen, Farben',ru:'Семья, школа, еда, цвета',en:'Family, school, food, colors'},
   qs:[
     {t:'match', q:'Verbinde die Familie:', tr:{ru:'Соедини членов семьи:',en:'Match the family:'},
       pairs:[['la mère','die Mutter'],['le père','der Vater'],['la sœur','die Schwester'],['le frère','der Bruder']], h:'frVocabDaily', pts:4},
@@ -160,11 +160,11 @@ const TESTS_LANG = [
 
 { id:'es6-vocab', grade:6, subject:'spanisch', icon:'🍎',
   title:{de:'Grundwortschatz',ru:'Базовая лексика',en:'Core Vocabulary'},
-  desc:{de:'Familie, Schule, Essen, Farben',ru:'Семья, школа, еда, цвета',en:'Family, school, food, colours'},
+  desc:{de:'Familie, Schule, Essen, Farben',ru:'Семья, школа, еда, цвета',en:'Family, school, food, colors'},
   qs:[
     {t:'match', q:'Verbinde die Familie:', tr:{ru:'Соедини членов семьи:',en:'Match the family:'},
       pairs:[['la madre','die Mutter'],['el padre','der Vater'],['la hermana','die Schwester'],['el hermano','der Bruder']], h:'esVocab', pts:4},
-    {t:'match', q:'Verbinde die Farben:', tr:{ru:'Соедини цвета:',en:'Match the colours:'},
+    {t:'match', q:'Verbinde die Farben:', tr:{ru:'Соедини цвета:',en:'Match the colors:'},
       pairs:[['rojo','rot'],['azul','blau'],['verde','grün'],['negro','schwarz']], h:'esVocab', pts:4},
     {t:'mc', q:'Was bedeutet „el libro"?', tr:{ru:'Что значит „el libro"?',en:'What does "el libro" mean?'}, opts:['das Buch','der Stift','die Schule'], a:0, h:'esVocab', pts:1},
     {t:'mc', q:'Was bedeutet „el agua"?', tr:{ru:'Что значит „el agua"?',en:'What does "el agua" mean?'}, opts:['das Wasser','das Brot','die Milch'], a:0, h:'esVocab', pts:1},
@@ -229,7 +229,7 @@ const TESTS_LANG = [
 
 { id:'ru6-vocab', grade:6, subject:'russisch', icon:'📚',
   title:{de:'Grundwortschatz',ru:'Базовая лексика',en:'Core Vocabulary'},
-  desc:{de:'Familie, Schule, Essen, Farben',ru:'Семья, школа, еда, цвета',en:'Family, school, food, colours'},
+  desc:{de:'Familie, Schule, Essen, Farben',ru:'Семья, школа, еда, цвета',en:'Family, school, food, colors'},
   qs:[
     {t:'match', q:'Verbinde Familie (Russisch ↔ Deutsch):', tr:{ru:'Соедини (русский ↔ немецкий):',en:'Match family words:'},
       pairs:[['мама','die Mutter'],['папа','der Vater'],['брат','der Bruder'],['сестра','die Schwester']], h:'ruVocab', pts:4},
@@ -250,7 +250,7 @@ const TESTS_LANG = [
     {t:'mc', q:'Was ist der ASPEKT im Russischen?', tr:{ru:'Что такое ВИД глагола?',en:'What is verbal ASPECT?'}, opts:['unvollendet (читать) und vollendet (прочитать)','Vergangenheit und Zukunft','männlich und weiblich'], a:0, h:'ruVerbs', pts:2},
     {t:'mc', q:'Welches Verb ist VOLLENDET (fertig gemacht)?', tr:{ru:'Какой глагол совершенного вида?',en:'Which verb is perfective?'}, opts:['прочитать','читать','делать'], a:0, h:'ruVerbs', pts:1},
     {t:'mc', q:'„Она читала" – wer hat gelesen?', tr:{ru:'«Она читала» – кто читал?',en:'"Она читала" – who was reading?'}, opts:['eine Frau/ein Mädchen','ein Mann','mehrere Personen'], a:0, h:'ruVerbs', pts:1},
-    {t:'mc', q:'Woran erkennt man im Russischen die Vergangenheit?', tr:{ru:'Как узнать прошедшее время?',en:'How do you recognise the past tense?'}, opts:['an der Endung -л (читал, читала, читали)','am Artikel','an der Wortstellung'], a:0, h:'ruVerbs', pts:1},
+    {t:'mc', q:'Woran erkennt man im Russischen die Vergangenheit?', tr:{ru:'Как узнать прошедшее время?',en:'How do you recognize the past tense?'}, opts:['an der Endung -л (читал, читала, читали)','am Artikel','an der Wortstellung'], a:0, h:'ruVerbs', pts:1},
   ]},
 
 { id:'ru8-cases', grade:8, subject:'russisch', icon:'❓',

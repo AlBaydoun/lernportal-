@@ -10,13 +10,13 @@ function qMentalEasy(){
     ()=>{const a=ri(2,9);return [`${a} · 10`,a*10];},
   ];
   const k=pick(kinds)();
-  return {t:'num', q:`Kopfrechnen:  ${k[0]} = ?`, tr:{ru:`Устный счёт: ${k[0]} = ?`,en:`Mental maths: ${k[0]} = ?`}, a:k[1], h:'mental', pts:1};
+  return {t:'num', q:`Kopfrechnen:  ${k[0]} = ?`, tr:{ru:`Устный счёт: ${k[0]} = ?`,en:`Mental math: ${k[0]} = ?`}, a:k[1], h:'mental', pts:1};
 }
 
 const LEVEL_TESTS = [
 { id:'lv-easy-1', grade:4, subject:'math', icon:'🌱', genTest:true, levelOnly:true,
   title:{de:'Warm-up: Zahlen-Zauber',ru:'Разминка: магия чисел',en:'Warm-up: Number Magic'},
-  desc:{de:'Leichte Kopfrechen-Aufgaben zum Aufwärmen',ru:'Лёгкие примеры для разминки',en:'Easy mental maths to warm up'},
+  desc:{de:'Leichte Kopfrechen-Aufgaben zum Aufwärmen',ru:'Лёгкие примеры для разминки',en:'Easy mental math to warm up'},
   gen(){ const qs=[]; for(let i=0;i<10;i++) qs.push(qMentalEasy()); return qs; } },
 
 { id:'lv-easy-2', grade:4, subject:'german', icon:'🌱', levelOnly:true,
@@ -34,8 +34,8 @@ const LEVEL_TESTS = [
   ]},
 
 { id:'lv-champ-1', grade:5, subject:'math', icon:'🔥', genTest:true, levelOnly:true,
-  title:{de:'Champion-Prüfung: Mathematik',ru:'Чемпионский экзамен: математика',en:'Champion Exam: Maths'},
-  desc:{de:'Die härteste Mathe-Prüfung – zeig, was du kannst!',ru:'Самый сложный экзамен по математике!',en:'The toughest maths exam – show your skills!'},
+  title:{de:'Champion-Prüfung: Mathematik',ru:'Чемпионский экзамен: математика',en:'Champion Exam: Math'},
+  desc:{de:'Die härteste Mathe-Prüfung – zeig, was du kannst!',ru:'Самый сложный экзамен по математике!',en:'The toughest math exam – show your skills!'},
   gen(){ return [qLongDiv(),qLongDiv(),qMultWritten(),qOrderOps(),qOrderOps(),
     ...qCompareOffers(), qPerimeter(),qArea(),qDivisible(),qDivisible(),qTwoStep(),qDuration(),qChange()]; } },
 
@@ -47,7 +47,7 @@ const LEVEL_TESTS = [
     {t:'mc', q:'„Wir haben gewonnen!"\nIn welcher Zeitform steht der Satz?', tr:{ru:'В каком времени стоит предложение?',en:'Which tense is the sentence in?'}, opts:['Perfekt','Präsens','Präteritum','Futur I'], a:0, h:'zeiten', pts:1},
     {t:'mc', q:'„Ich danke dem Champion."\nIn welchem Fall steht „dem Champion"?', tr:{ru:'В каком падеже стоит „dem Champion"?',en:'Which case is "dem Champion" in?'}, opts:['Dativ','Akkusativ','Nominativ','Genitiv'], a:0, h:'faelle', pts:1},
     {t:'mc', q:'Wie schreibt man richtig?\n„Das ___ macht mich stark."', tr:{ru:'Как правильно: „Das ___ macht mich stark."?',en:'Which is correct: "Das ___ macht mich stark."?'}, opts:['Üben','üben'], a:0, h:'grossklein', pts:1},
-    {t:'mc', q:'She ___ football every Saturday.', tr:{ru:'Выбери: She ___ football every Saturday.',en:'Choose: She ___ football every Saturday.'}, opts:['plays','play','playing'], a:0, h:'engSimplePres', pts:1},
+    {t:'mc', q:'She ___ soccer every Saturday.', tr:{ru:'Выбери: She ___ soccer every Saturday.',en:'Choose: She ___ soccer every Saturday.'}, opts:['plays','play','playing'], a:0, h:'engSimplePres', pts:1},
     {t:'mc', q:'___ you swim? – Yes, I ___!', tr:{ru:'Выбери: ___ you swim? – Yes, I ___!',en:'Choose: ___ you swim? – Yes, I ___!'}, opts:['Can / can','Do / can','Can / do'], a:0, h:'engCan', pts:1},
     {t:'mc', q:'Wie heißt die Landeshauptstadt von Nordrhein-Westfalen?', tr:{ru:'Столица земли Северный Рейн-Вестфалия?',en:'What is the state capital of NRW?'}, opts:['Düsseldorf','Köln','Paderborn'], a:0, h:'geoGermany', pts:1},
     {t:'mc', q:'Was ist ein Algorithmus?', tr:{ru:'Что такое алгоритм?',en:'What is an algorithm?'}, opts:['eine Schritt-für-Schritt-Anleitung','ein Passwort','ein Computerspiel'], a:0, h:'infoScratch', pts:1},

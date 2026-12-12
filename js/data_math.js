@@ -7,7 +7,7 @@ const TESTS_MATH = [
   title:{de:'Lernzielkontrolle '+v,ru:'Контрольная работа '+v,en:'Class Test '+v},
   desc:{de:'Die große Mathe-Arbeit: Division, Sachaufgaben, Angebote, Reste, Geometrie',
         ru:'Большая контрольная: деление, задачи, сравнение цен, остатки, геометрия',
-        en:'The big maths test: division, word problems, offers, remainders, geometry'},
+        en:'The big math test: division, word problems, offers, remainders, geometry'},
   gen(){
     const qs = [];
     // Aufgabe 1: schriftliche Division + Stellen
@@ -111,7 +111,7 @@ const TESTS_MATH = [
   gen(){ return [...qWordDivSetup(), qTwoStep(), qTwoStep(), qTwoStep(), ...qCompareOffers()]; } },
 
 { id:'m4-blitz', grade:4, subject:'math', icon:'⚡', genTest:true,
-  title:{de:'Kopfrechnen-Blitz',ru:'Молниеносный устный счёт',en:'Mental Maths Blitz'},
+  title:{de:'Kopfrechnen-Blitz',ru:'Молниеносный устный счёт',en:'Mental Math Blitz'},
   desc:{de:'12 schnelle Aufgaben – Einmaleins & Co.',ru:'12 быстрых примеров – таблица умножения и не только',en:'12 quick tasks – times tables & more'},
   gen(){ const qs=[]; for(let i=0;i<12;i++) qs.push(qMental()); return qs; } },
 
@@ -190,7 +190,7 @@ const TESTS_MATH = [
         tr:{ru:'В каких единицах измеряют площадь?',en:'Which unit measures area?'},
         opts:['cm²','cm','kg','Liter'], a:0, h:'periArea', pts:1},
       {t:'num', q:'Ein rechteckiger Garten ist 20 m lang und 15 m breit. Wie viel Meter Zaun braucht man für den Umfang?',
-        tr:{ru:'Прямоугольный сад 20 м в длину и 15 м в ширину. Сколько метров забора нужно?',en:'A rectangular garden is 20 m long and 15 m wide. How many metres of fence are needed?'},
+        tr:{ru:'Прямоугольный сад 20 м в длину и 15 м в ширину. Сколько метров забора нужно?',en:'A rectangular garden is 20 m long and 15 m wide. How many meters of fence are needed?'},
         a:70, unit:'m', h:'periArea', pts:2}];
   } },
 
@@ -224,13 +224,13 @@ const TESTS_MATH = [
     qTwoStep()]; } },
 
 { id:'m4-mix-a', grade:4, subject:'math', icon:'🎡', genTest:true,
-  title:{de:'Großer Mathe-Mix A',ru:'Большой микс A',en:'Big Maths Mix A'},
+  title:{de:'Großer Mathe-Mix A',ru:'Большой микс A',en:'Big Math Mix A'},
   desc:{de:'10 zufällige Aufgaben aus ALLEN Themen',ru:'10 случайных заданий из ВСЕХ тем',en:'10 random tasks from ALL topics'},
   gen(){ const pool=[qLongDiv,qMultWritten,qAddBig,qSubBig,qRound,qPlace,qUnit,qRemainder,qDuration,qTwoStep,qMental,qCompareNums,qChange];
     const qs=[]; for(let i=0;i<10;i++) qs.push(pick(pool)()); return qs; } },
 
 { id:'m4-mix-b', grade:4, subject:'math', icon:'🎠', genTest:true,
-  title:{de:'Großer Mathe-Mix B',ru:'Большой микс B',en:'Big Maths Mix B'},
+  title:{de:'Großer Mathe-Mix B',ru:'Большой микс B',en:'Big Math Mix B'},
   desc:{de:'Noch einmal 10 Überraschungs-Aufgaben',ru:'Ещё 10 заданий-сюрпризов',en:'Another 10 surprise tasks'},
   gen(){ const pool=[qLongDiv,qMultWritten,qAddBig,qSubBig,qRound,qPlace,qUnit,qRemainder,qDuration,qTwoStep,qMental,qCompareNums,qPriceSum];
     const qs=[]; for(let i=0;i<10;i++) qs.push(pick(pool)()); return qs; } },
@@ -246,7 +246,7 @@ const TESTS_MATH = [
   gen(){ return [qDivisible(),qDivisible(),qDivisible(),qPerimeter(),qArea(),...qQuadStatements(3),qOrderOps(),qTwoStep(),qDuration()]; } },
 
 { id:'m5-mental', grade:5, subject:'math', icon:'🚀', genTest:true,
-  title:{de:'Kopfrechnen-Raketen (Kl. 5)',ru:'Ракеты устного счёта (5 кл.)',en:'Mental Maths Rockets (Gr. 5)'},
+  title:{de:'Kopfrechnen-Raketen (Kl. 5)',ru:'Ракеты устного счёта (5 кл.)',en:'Mental Math Rockets (Gr. 5)'},
   desc:{de:'12 schnelle Aufgaben mit größeren Zahlen',ru:'12 быстрых примеров с большими числами',en:'12 quick tasks with bigger numbers'},
   gen(){ const qs=[]; for(let i=0;i<12;i++) qs.push(qMental5()); return qs; } },
 ];

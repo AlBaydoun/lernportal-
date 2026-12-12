@@ -59,8 +59,8 @@ Object.assign(I18N, {
 
 const LANGS = ['de','ru','en','ar'];
 const LANG_NAME = {de:'Deutsch', ru:'Русский', en:'English', ar:'عربي'};
-const LANG_FLAG = {de:'de', ru:'ru', en:'gb', ar:'lb'};
-const TTS = {de:'de-DE', ru:'ru-RU', en:'en-GB', ar:'ar-SA', uk:'uk-UA'};
+const LANG_FLAG = {de:'de', ru:'ru', en:'us', ar:'lb'};
+const TTS = {de:'de-DE', ru:'ru-RU', en:'en-US', ar:'ar-SA', uk:'uk-UA'};
 const CAT = {
   schule:['🎒','#5b4bff','#19c3f0',{de:'Schule',ru:'Школа',en:'School'}], aufgaben:['📝','#7c3aed','#ec4899',{de:'Aufgaben-Wörter',ru:'Слова из заданий',en:'Task words'}],
   mathe:['➗','#2563eb','#22d3ee',{de:'Mathe',ru:'Математика',en:'Maths'}], geometrie:['📐','#0e7490','#34d399',{de:'Geometrie',ru:'Геометрия',en:'Geometry'}],

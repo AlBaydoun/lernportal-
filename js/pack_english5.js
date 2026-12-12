@@ -4,7 +4,7 @@ Object.assign(HELP, {
 
 /* ================= GRAMMATIK KLASSE 5 ================= */
 exPronouns:{
-de:`🇬🇧 Personalpronomen – wer tut etwas, und wen/wem?
+de:`🇺🇸 Personalpronomen – wer tut etwas, und wen/wem?
 
 SUBJEKT-Form (steht VOR dem Verb – wer?):
 I · you · he · she · it · we · you · they
@@ -26,7 +26,7 @@ Beispiele:
 • Nicht „Me and Tom play" – richtig: Tom and I play.
 
 💡 Merktrick: Die Objektform ist die „mich/mir-Form": me = mich/mir, him = ihn/ihm, her = sie/ihr, us = uns, them = sie/ihnen.`,
-ru:`🇬🇧 Личные местоимения – кто делает и кого/кому?
+ru:`🇺🇸 Личные местоимения – кто делает и кого/кому?
 
 Форма ПОДЛЕЖАЩЕГО (Subjekt, стоит ПЕРЕД глаголом – кто?):
 I · you · he · she · it · we · you · they
@@ -48,7 +48,7 @@ me · you · him · her · it · us · you · them
 • Не «Me and Tom play», а Tom and I play.
 
 💡 Запомни пары: I–me, he–him, she–her, we–us, they–them.`,
-en:`🇬🇧 Personal pronouns – who does it, and to whom?
+en:`🇺🇸 Personal pronouns – who does it, and to whom?
 
 SUBJECT form (BEFORE the verb – who?):
 I · you · he · she · it · we · you · they
@@ -72,7 +72,7 @@ Examples:
 💡 Learn the pairs: I–me, he–him, she–her, we–us, they–them.`},
 
 exPossessive:{
-de:`🇬🇧 Possessivbegleiter – wem gehört etwas?
+de:`🇺🇸 Possessivbegleiter – wem gehört etwas?
 
 I → my (mein) · you → your (dein/euer) · he → his (sein) · she → her (ihr)
 it → its (sein/ihr, bei Sachen und Tieren) · we → our (unser) · they → their (ihr, Mehrzahl)
@@ -93,7 +93,7 @@ Beispiele:
 • your (dein) ≠ you're (= you are).
 
 💡 Merktrick: Zeige in Gedanken auf den Besitzer: Junge → his, Mädchen → her.`,
-ru:`🇬🇧 Притяжательные слова (Possessivbegleiter) – чьё это?
+ru:`🇺🇸 Притяжательные слова (Possessivbegleiter) – чьё это?
 
 I → my (мой) · you → your (твой/ваш) · he → his (его) · she → her (её)
 it → its (его/её – про вещи и животных) · we → our (наш) · they → their (их)
@@ -115,7 +115,7 @@ it → its (его/её – про вещи и животных) · we → our (
 • your (твой) ≠ you're (= you are).
 
 💡 Мысленно покажи пальцем на хозяина: мальчик → his, девочка → her.`,
-en:`🇬🇧 Possessive determiners – whose is it?
+en:`🇺🇸 Possessive determiners – whose is it?
 
 I → my · you → your · he → his · she → her · it → its · we → our · they → their
 
@@ -137,7 +137,7 @@ Examples:
 💡 Trick: point at the owner in your head: boy → his, girl → her.`},
 
 exGenitive:{
-de:`🇬🇧 Der s-Genitiv ('s) – wem gehört etwas?
+de:`🇺🇸 Der s-Genitiv ('s) – wem gehört etwas?
 
 Im Deutschen: „Toms Fahrrad" oder „das Fahrrad von Tom". Im Englischen: Tom's bike – MIT Apostroph!
 
@@ -150,7 +150,7 @@ Regeln:
 Frage danach mit WHOSE: Whose bag is this? – It's Lisa's.
 
 Beispiele:
-• This is my mum's car. (das Auto meiner Mutter)
+• This is my mom's car. (das Auto meiner Mutter)
 • Ben's friends are nice. (Bens Freunde)
 
 ❗ Typische Fehler:
@@ -159,7 +159,7 @@ Beispiele:
 • Bei Dingen meistens „of": the door of the house.
 
 💡 Merktrick: Der Apostroph zeigt wie ein kleiner Haken auf den Besitzer.`,
-ru:`🇬🇧 Притяжательный падеж с 's (s-Genitiv) – чьё это?
+ru:`🇺🇸 Притяжательный падеж с 's (s-Genitiv) – чьё это?
 
 По-русски: «велосипед Тома». По-английски наоборот: сначала хозяин, потом вещь – Tom's bike. Обязательно с апострофом!
 
@@ -172,7 +172,7 @@ ru:`🇬🇧 Притяжательный падеж с 's (s-Genitiv) – чь�
 Вопрос – WHOSE (чей?): Whose bag is this? – It's Lisa's.
 
 Примеры:
-• This is my mum's car. (машина моей мамы)
+• This is my mom's car. (машина моей мамы)
 • Ben's friends are nice. (друзья Бена)
 
 ❗ Частые ошибки:
@@ -181,7 +181,7 @@ ru:`🇬🇧 Притяжательный падеж с 's (s-Genitiv) – чь�
 • Для вещей обычно of: the door of the house.
 
 💡 Апостроф – как крючок, который показывает на хозяина.`,
-en:`🇬🇧 The possessive 's – whose is it?
+en:`🇺🇸 The possessive 's – whose is it?
 
 Rules:
 1. ONE owner: name/noun + 's → Tom's bike · my sister's room · the dog's ball.
@@ -192,7 +192,7 @@ Rules:
 Ask with WHOSE: Whose bag is this? – It's Lisa's.
 
 Examples:
-• This is my mum's car.
+• This is my mom's car.
 • Ben's friends are nice.
 
 ❗ Typical mistakes:
@@ -203,7 +203,7 @@ Examples:
 💡 Trick: the apostrophe is a little hook pointing at the owner.`},
 
 exDemonstr:{
-de:`🇬🇧 this, that, these, those – auf etwas zeigen
+de:`🇺🇸 this, that, these, those – auf etwas zeigen
 
             NAH (hier)      FERN (dort)
 Einzahl:    this            that
@@ -226,7 +226,7 @@ Beispiele:
 
 💡 Merktrick: THis und THese haben ein i/e wie „hIEr" → nah. THAt und THOse → dort, weit weg.
 Signalwörter: here → this/these · over there → that/those.`,
-ru:`🇬🇧 this, that, these, those – указываем на предметы
+ru:`🇺🇸 this, that, these, those – указываем на предметы
 
                       БЛИЗКО (здесь)    ДАЛЕКО (там)
 Единственное число:   this (этот)       that (тот)
@@ -249,7 +249,7 @@ ru:`🇬🇧 this, that, these, those – указываем на предмет
 
 💡 Запомни: this/these – как русские «этот/эти» (близко), that/those – «тот/те» (далеко).
 Слова-подсказки: here → this/these · over there → that/those.`,
-en:`🇬🇧 this, that, these, those – pointing at things
+en:`🇺🇸 this, that, these, those – pointing at things
 
             NEAR (here)     FAR (over there)
 Singular:   this            that
@@ -273,7 +273,7 @@ Examples:
 💡 Signal words: here → this/these · over there → that/those.`},
 
 exThereIs:{
-de:`🇬🇧 there is / there are – „es gibt"
+de:`🇺🇸 there is / there are – „es gibt"
 
 Damit sagst du, WAS es an einem Ort gibt.
 • there is (there's) + EINZAHL: There is a book on the desk.
@@ -287,7 +287,7 @@ Verneinung:
 • There isn't a TV in my room. · There aren't any posters.
 Frage (umdrehen!) und Kurzantwort:
 • Is there a park near here? – Yes, there is. / No, there isn't.
-• Are there any shops? – Yes, there are. / No, there aren't.
+• Are there any stores? – Yes, there are. / No, there aren't.
 
 ❗ Typische Fehler:
 • Nicht wörtlich übersetzen: „Es gibt" ist NICHT „it gives"!
@@ -295,7 +295,7 @@ Frage (umdrehen!) und Kurzantwort:
 • there (dort) ≠ their (ihr).
 
 💡 Merktrick: Erst sagst du mit „there is/are", dass etwas da ist – danach redest du mit it/they weiter: There is a dog. IT is big.`,
-ru:`🇬🇧 there is / there are – «есть, имеется, находится»
+ru:`🇺🇸 there is / there are – «есть, имеется, находится»
 
 Так говорят, ЧТО есть в каком-то месте.
 • there is (there's) + ОДИН предмет: There is a book on the desk. (На парте лежит книга.)
@@ -309,14 +309,14 @@ ru:`🇬🇧 there is / there are – «есть, имеется, находит
 • There isn't a TV in my room. · There aren't any posters.
 Вопрос (меняем местами!) и краткий ответ:
 • Is there a park near here? – Yes, there is. / No, there isn't.
-• Are there any shops? – Yes, there are. / No, there aren't.
+• Are there any stores? – Yes, there are. / No, there aren't.
 
 ❗ Важно: в русском глагола часто нет («В комнате два окна»), а в английском there is/are обязательно! Переводи с конца: «В комнате два окна» → There are two windows in the room.
 
 ❗ Не путай: THERE ARE two cats (есть две кошки) – THEY ARE black (они чёрные). there (там) ≠ their (их).
 
 💡 Сначала there is/are – сообщаем, что предмет есть. Потом it/they: There is a dog. IT is big.`,
-en:`🇬🇧 there is / there are
+en:`🇺🇸 there is / there are
 
 Use it to say WHAT exists in a place.
 • there is (there's) + SINGULAR: There is a book on the desk.
@@ -330,7 +330,7 @@ Negative:
 • There isn't a TV in my room. · There aren't any posters.
 Question (swap!) and short answer:
 • Is there a park near here? – Yes, there is. / No, there isn't.
-• Are there any shops? – Yes, there are. / No, there aren't.
+• Are there any stores? – Yes, there are. / No, there aren't.
 
 ❗ Typical mistakes:
 • Don't mix it up with "they are": THERE ARE two cats in the garden. THEY ARE black.
@@ -339,7 +339,7 @@ Question (swap!) and short answer:
 💡 First say that something exists with there is/are – then go on with it/they: There is a dog. IT is big.`},
 
 exPrepPlace:{
-de:`🇬🇧 Präpositionen des Ortes – WO ist etwas?
+de:`🇺🇸 Präpositionen des Ortes – WO ist etwas?
 
 in – in (in the box, in the kitchen, in London)
 on – auf (on the table, on the wall, on the floor)
@@ -364,7 +364,7 @@ Beispiele:
 • at home, at school – ohne „the".
 
 💡 Merktrick: Nimm einen Stift und ein Mäppchen und lege den Stift in, on, under, next to, behind das Mäppchen – sprich laut dazu!`,
-ru:`🇬🇧 Предлоги места – ГДЕ находится предмет?
+ru:`🇺🇸 Предлоги места – ГДЕ находится предмет?
 
 in – в (in the box, in the kitchen, in London)
 on – на (on the table, on the wall, on the floor)
@@ -390,7 +390,7 @@ at – у, в (точка: at the bus stop, at school, at home)
 • После предлога слово не меняется – падежей нет: under the table, on the table.
 
 💡 Возьми ручку и пенал и клади ручку in, on, under, next to, behind пенал – и говори вслух!`,
-en:`🇬🇧 Prepositions of place – WHERE is it?
+en:`🇺🇸 Prepositions of place – WHERE is it?
 
 in (in the box, in the kitchen, in London)
 on (on the table, on the wall, on the floor)
@@ -417,7 +417,7 @@ Examples:
 💡 Trick: take a pen and a pencil case and put the pen in, on, under, next to, behind the case – and say it aloud!`},
 
 exPrepTime:{
-de:`🇬🇧 Präpositionen der Zeit: at – on – in
+de:`🇺🇸 Präpositionen der Zeit: at – on – in
 
 AT + genauer Zeitpunkt:
 at seven o'clock · at half past two · at night · at the weekend · at Christmas
@@ -435,7 +435,7 @@ So gehst du vor:
 
 Beispiele:
 • School starts at eight o'clock.
-• We play football on Saturday.
+• We play soccer on Saturday.
 • My birthday is in March. It is on 5th March.
 
 ❗ Typische Fehler:
@@ -444,7 +444,7 @@ Beispiele:
 • Ohne Präposition: today, tomorrow, yesterday, every day, last week, next Monday.
 
 💡 Merktrick: Die Zeit wird immer größer: AT = ein Punkt (Uhrzeit) → ON = ein Tag → IN = ein großer Kasten (Monat, Jahr), in den viele Tage passen.`,
-ru:`🇬🇧 Предлоги времени: at – on – in
+ru:`🇺🇸 Предлоги времени: at – on – in
 
 AT + точное время:
 at seven o'clock · at half past two · at night · at the weekend · at Christmas
@@ -462,7 +462,7 @@ in May · in summer · in 2026 · in the morning / in the afternoon / in the eve
 
 Примеры:
 • School starts at eight o'clock.
-• We play football on Saturday.
+• We play soccer on Saturday.
 • My birthday is in March. It is on 5th March.
 
 ❗ Частые ошибки:
@@ -471,7 +471,7 @@ in May · in summer · in 2026 · in the morning / in the afternoon / in the eve
 • Без предлога: today, tomorrow, yesterday, every day, last week, next Monday.
 
 💡 Время растёт: AT – точка (время на часах) → ON – один день → IN – большая коробка (месяц, год), куда помещается много дней.`,
-en:`🇬🇧 Prepositions of time: at – on – in
+en:`🇺🇸 Prepositions of time: at – on – in
 
 AT + exact time:
 at seven o'clock · at half past two · at night · at the weekend · at Christmas
@@ -489,7 +489,7 @@ How to choose:
 
 Examples:
 • School starts at eight o'clock.
-• We play football on Saturday.
+• We play soccer on Saturday.
 • My birthday is in March. It is on 5th March.
 
 ❗ Typical mistakes:
@@ -499,7 +499,7 @@ Examples:
 💡 Trick: time gets bigger: AT = a point (clock time) → ON = one day → IN = a big box (month, year) with many days inside.`},
 
 exProgressive:{
-de:`🇬🇧 Present Progressive (Verlaufsform) – was passiert GERADE JETZT?
+de:`🇺🇸 Present Progressive (Verlaufsform) – was passiert GERADE JETZT?
 
 BILDUNG: am / is / are + Verb mit -ing
 I am playing · you are playing · he/she/it is playing · we/they are playing
@@ -523,7 +523,7 @@ Signalwörter: now · right now · at the moment · Look! · Listen!
 • Kein do/does in Frage und Verneinung!
 
 💡 Merktrick: Zwei Teile gehören zusammen wie zwei Räder am Fahrrad: BE + ING. Fehlt eins, fährt der Satz nicht.`,
-ru:`🇬🇧 Present Progressive (Verlaufsform) – что происходит ПРЯМО СЕЙЧАС?
+ru:`🇺🇸 Present Progressive (Verlaufsform) – что происходит ПРЯМО СЕЙЧАС?
 
 ОБРАЗОВАНИЕ: am / is / are + глагол с -ing
 I am playing · you are playing · he/she/it is playing · we/they are playing
@@ -547,7 +547,7 @@ Is he sleeping? – Yes, he is. / No, he isn't.
 • В вопросе и отрицании НЕТ do/does!
 
 💡 Две части всегда вместе, как два колеса велосипеда: BE + ING.`,
-en:`🇬🇧 Present Progressive – what is happening RIGHT NOW?
+en:`🇺🇸 Present Progressive – what is happening RIGHT NOW?
 
 FORM: am / is / are + verb with -ing
 I am playing · you are playing · he/she/it is playing · we/they are playing
@@ -573,14 +573,14 @@ Signal words: now · right now · at the moment · Look! · Listen!
 💡 Trick: two parts belong together like the two wheels of a bike: BE + ING.`},
 
 exPresVsProg:{
-de:`🇬🇧 Simple Present oder Present Progressive?
+de:`🇺🇸 Simple Present oder Present Progressive?
 
 SIMPLE PRESENT = immer, regelmäßig, Gewohnheiten, Tatsachen
-• Tom plays football every Saturday. · My dad works in a hospital.
+• Tom plays soccer every Saturday. · My dad works in a hospital.
 Signalwörter: always, usually, often, sometimes, never, every day/week, on Mondays, at the weekend.
 
 PRESENT PROGRESSIVE = genau jetzt, in diesem Moment (oder nur heute)
-• Look! Tom is playing football. · Mum is cooking at the moment.
+• Look! Tom is playing soccer. · Mom is cooking at the moment.
 Signalwörter: now, right now, at the moment, today, Look!, Listen!
 
 So gehst du vor:
@@ -598,14 +598,14 @@ Beispiel im Vergleich:
 • like, love, hate, want, know, need stehen fast nie in der -ing-Form: I like pizza. (nicht: I am liking)
 
 💡 Merktrick: Simple present = dein STUNDENPLAN (immer gleich). Progressive = ein FOTO von diesem Moment.`,
-ru:`🇬🇧 Simple Present или Present Progressive?
+ru:`🇺🇸 Simple Present или Present Progressive?
 
 SIMPLE PRESENT = всегда, регулярно, привычки, факты
-• Tom plays football every Saturday. · My dad works in a hospital.
+• Tom plays soccer every Saturday. · My dad works in a hospital.
 Слова-сигналы: always, usually, often, sometimes, never, every day/week, on Mondays, at the weekend.
 
 PRESENT PROGRESSIVE = прямо сейчас, в этот момент (или только сегодня)
-• Look! Tom is playing football. · Mum is cooking at the moment.
+• Look! Tom is playing soccer. · Mom is cooking at the moment.
 Слова-сигналы: now, right now, at the moment, today, Look!, Listen!
 
 Как действовать:
@@ -623,14 +623,14 @@ PRESENT PROGRESSIVE = прямо сейчас, в этот момент (или 
 • like, love, hate, want, know, need почти никогда не стоят с -ing: I like pizza.
 
 💡 Simple present – это твоё РАСПИСАНИЕ (всегда одинаково). Progressive – ФОТОГРАФИЯ этого момента.`,
-en:`🇬🇧 Simple Present or Present Progressive?
+en:`🇺🇸 Simple Present or Present Progressive?
 
 SIMPLE PRESENT = always, regularly, habits, facts
-• Tom plays football every Saturday. · My dad works in a hospital.
+• Tom plays soccer every Saturday. · My dad works in a hospital.
 Signal words: always, usually, often, sometimes, never, every day/week, on Mondays, at the weekend.
 
 PRESENT PROGRESSIVE = right now, at this moment (or only today)
-• Look! Tom is playing football. · Mum is cooking at the moment.
+• Look! Tom is playing soccer. · Mom is cooking at the moment.
 Signal words: now, right now, at the moment, today, Look!, Listen!
 
 How to choose:
@@ -646,10 +646,10 @@ Compare:
 • Mixed forms: "She is plays" ✗ / "He playing every day" ✗.
 • like, love, hate, want, know, need are almost never used with -ing: I like pizza.
 
-💡 Trick: simple present = your TIMETABLE (always the same). Progressive = a PHOTO of this moment.`},
+💡 Trick: simple present = your SCHEDULE (always the same). Progressive = a PHOTO of this moment.`},
 
 exDoDoes:{
-de:`🇬🇧 Simple Present: Verneinung, Fragen und Kurzantworten mit do / does
+de:`🇺🇸 Simple Present: Verneinung, Fragen und Kurzantworten mit do / does
 
 VERNEINUNG: don't / doesn't + Grundform
 • I/you/we/they DON'T like spinach.
@@ -662,19 +662,19 @@ Mit Fragewort – das Fragewort steht ganz vorn:
 
 KURZANTWORT (nie nur „Yes" – das klingt unhöflich):
 • Do you like pizza? – Yes, I do. / No, I don't.
-• Does he play football? – Yes, he does. / No, he doesn't.
+• Does he play soccer? – Yes, he does. / No, he doesn't.
 
 So gehst du vor:
-1. Wer ist die Person? he/she/it (oder ein Name, my mum, the dog) → does/doesn't. Sonst → do/don't.
+1. Wer ist die Person? he/she/it (oder ein Name, my mom, the dog) → does/doesn't. Sonst → do/don't.
 2. Das Verb danach steht in der GRUNDFORM – ohne -s!
 
 ❗ Typische Fehler:
 • „She doesn't likes" ✗ → She doesn't LIKE ✓ (das -s steckt schon in doeS).
-• „Play you football?" ✗ (deutsche Wortstellung) → DO you play football? ✓
+• „Play you soccer?" ✗ (deutsche Wortstellung) → DO you play soccer? ✓
 • Bei to be, can, have got KEIN do: Are you tired? Can you swim? Have you got a pen?
 
 💡 Merktrick: Das -s wandert. He playS → DoeS he play? → He doeSn't play. Es gibt immer nur EIN s!`,
-ru:`🇬🇧 Simple Present: отрицание, вопросы и краткие ответы с do / does
+ru:`🇺🇸 Simple Present: отрицание, вопросы и краткие ответы с do / does
 
 ОТРИЦАНИЕ: don't / doesn't + начальная форма
 • I/you/we/they DON'T like spinach.
@@ -687,19 +687,19 @@ ru:`🇬🇧 Simple Present: отрицание, вопросы и кратки�
 
 КРАТКИЙ ОТВЕТ (просто «Yes» звучит невежливо):
 • Do you like pizza? – Yes, I do. / No, I don't.
-• Does he play football? – Yes, he does. / No, he doesn't.
+• Does he play soccer? – Yes, he does. / No, he doesn't.
 
 Как действовать:
-1. Кто подлежащее? he/she/it (или имя, my mum, the dog) → does/doesn't. Иначе → do/don't.
+1. Кто подлежащее? he/she/it (или имя, my mom, the dog) → does/doesn't. Иначе → do/don't.
 2. Глагол после них – в НАЧАЛЬНОЙ форме, без -s!
 
 ❗ Частые ошибки:
 • «She doesn't likes» ✗ → She doesn't LIKE ✓ (буква s уже есть в doeS).
-• «You play football?» или «Play you football?» ✗ → DO you play football? ✓ В русском вопрос делается интонацией, в английском нужен помощник do/does!
+• «You play soccer?» или «Play you soccer?» ✗ → DO you play soccer? ✓ В русском вопрос делается интонацией, в английском нужен помощник do/does!
 • С to be, can, have got do НЕ нужен: Are you tired? Can you swim? Have you got a pen?
 
 💡 Буква s «переезжает»: He playS → DoeS he play? → He doeSn't play. В предложении всегда только ОДНА s!`,
-en:`🇬🇧 Simple Present: negatives, questions and short answers with do / does
+en:`🇺🇸 Simple Present: negatives, questions and short answers with do / does
 
 NEGATIVE: don't / doesn't + base form
 • I/you/we/they DON'T like spinach.
@@ -712,29 +712,29 @@ With a question word – it comes first:
 
 SHORT ANSWER (just "Yes" sounds rude):
 • Do you like pizza? – Yes, I do. / No, I don't.
-• Does he play football? – Yes, he does. / No, he doesn't.
+• Does he play soccer? – Yes, he does. / No, he doesn't.
 
 How to do it:
-1. Who is the person? he/she/it (or a name, my mum, the dog) → does/doesn't. Otherwise → do/don't.
+1. Who is the person? he/she/it (or a name, my mom, the dog) → does/doesn't. Otherwise → do/don't.
 2. The verb after it is the BASE FORM – no -s!
 
 ❗ Typical mistakes:
 • "She doesn't likes" ✗ → She doesn't LIKE ✓ (the s is already in doeS).
-• "Play you football?" ✗ → DO you play football? ✓
+• "Play you soccer?" ✗ → DO you play soccer? ✓
 • No do with to be, can, have got: Are you tired? Can you swim? Have you got a pen?
 
 💡 Trick: the s moves. He playS → DoeS he play? → He doeSn't play. There is only ever ONE s!`},
 
 exWordOrder:{
-de:`🇬🇧 Satzstellung & Häufigkeitsadverbien
+de:`🇺🇸 Satzstellung & Häufigkeitsadverbien
 
 1) Die feste Reihenfolge: S – V – O
-Subjekt – Verb – Objekt: Tom (S) plays (V) football (O).
-Im Deutschen darf man umstellen („Heute spielt Tom Fußball"), im Englischen bleibt S-V-O IMMER: Today Tom plays football.
+Subjekt – Verb – Objekt: Tom (S) plays (V) soccer (O).
+Im Deutschen darf man umstellen („Heute spielt Tom Fußball"), im Englischen bleibt S-V-O IMMER: Today Tom plays soccer.
 
 2) Ort vor Zeit
-Tom plays football | in the park (WO?) | on Saturdays (WANN?).
-Die Zeit darf auch ganz an den Anfang: On Saturdays Tom plays football in the park.
+Tom plays soccer | in the park (WO?) | on Saturdays (WANN?).
+Die Zeit darf auch ganz an den Anfang: On Saturdays Tom plays soccer in the park.
 
 3) Häufigkeitsadverbien – wie oft?
 always (immer, 100 %) · usually (normalerweise) · often (oft) · sometimes (manchmal) · never (nie, 0 %)
@@ -745,19 +745,19 @@ always (immer, 100 %) · usually (normalerweise) · often (oft) · sometimes (ma
 Lange Zeitangaben (every day, on Mondays, twice a week) stehen am Satzende.
 
 ❗ Typische Fehler:
-• „I play often football" ✗ → I often play football ✓ (Verb und Objekt bleiben zusammen!)
-• „Today play I football" ✗ → Today I play football ✓
+• „I play often soccer" ✗ → I often play soccer ✓ (Verb und Objekt bleiben zusammen!)
+• „Today play I soccer" ✗ → Today I play soccer ✓
 
 💡 Merktrick: Verb und Objekt sind beste Freunde – nichts darf sich dazwischen drängen. Und: „Place before time" – Ort vor Zeit, wie P vor T im Alphabet.`,
-ru:`🇬🇧 Порядок слов и наречия частоты
+ru:`🇺🇸 Порядок слов и наречия частоты
 
 1) Строгий порядок: S – V – O
-Подлежащее (Subjekt) – сказуемое (Verb) – дополнение (Objekt): Tom (S) plays (V) football (O).
-В русском слова можно переставлять («В футбол играет Том»), в английском порядок S-V-O ВСЕГДА один: Today Tom plays football.
+Подлежащее (Subjekt) – сказуемое (Verb) – дополнение (Objekt): Tom (S) plays (V) soccer (O).
+В русском слова можно переставлять («В футбол играет Том»), в английском порядок S-V-O ВСЕГДА один: Today Tom plays soccer.
 
 2) Место перед временем
-Tom plays football | in the park (ГДЕ?) | on Saturdays (КОГДА?).
-Время можно поставить и в самое начало: On Saturdays Tom plays football in the park.
+Tom plays soccer | in the park (ГДЕ?) | on Saturdays (КОГДА?).
+Время можно поставить и в самое начало: On Saturdays Tom plays soccer in the park.
 
 3) Наречия частоты – как часто?
 always (всегда, 100 %) · usually (обычно) · often (часто) · sometimes (иногда) · never (никогда, 0 %)
@@ -768,19 +768,19 @@ always (всегда, 100 %) · usually (обычно) · often (часто) · 
 Длинные указания времени (every day, on Mondays, twice a week) стоят в конце.
 
 ❗ Частые ошибки:
-• «I play often football» ✗ → I often play football ✓ (глагол и дополнение – вместе!)
+• «I play often soccer» ✗ → I often play soccer ✓ (глагол и дополнение – вместе!)
 • С never второе «не» не нужно: «Я никогда не ем рыбу» = I never eat fish (не «I don't never»).
 
 💡 Глагол и дополнение – лучшие друзья, между ними никто не встаёт. И ещё: «Place before time» – место перед временем, как P перед T в алфавите.`,
-en:`🇬🇧 Word order & adverbs of frequency
+en:`🇺🇸 Word order & adverbs of frequency
 
 1) The fixed order: S – V – O
-Subject – verb – object: Tom (S) plays (V) football (O).
-English ALWAYS keeps S-V-O: Today Tom plays football.
+Subject – verb – object: Tom (S) plays (V) soccer (O).
+English ALWAYS keeps S-V-O: Today Tom plays soccer.
 
 2) Place before time
-Tom plays football | in the park (WHERE?) | on Saturdays (WHEN?).
-The time can also go to the very beginning: On Saturdays Tom plays football in the park.
+Tom plays soccer | in the park (WHERE?) | on Saturdays (WHEN?).
+The time can also go to the very beginning: On Saturdays Tom plays soccer in the park.
 
 3) Adverbs of frequency – how often?
 always (100 %) · usually · often · sometimes · never (0 %)
@@ -791,13 +791,13 @@ always (100 %) · usually · often · sometimes · never (0 %)
 Long time phrases (every day, on Mondays, twice a week) go at the end.
 
 ❗ Typical mistakes:
-• "I play often football" ✗ → I often play football ✓ (verb and object stay together!)
-• "Today play I football" ✗ → Today I play football ✓
+• "I play often soccer" ✗ → I often play soccer ✓ (verb and object stay together!)
+• "Today play I soccer" ✗ → Today I play soccer ✓
 
 💡 Trick: verb and object are best friends – nothing may go between them. And "place before time", like P before T in the alphabet.`},
 
 exImperative:{
-de:`🇬🇧 Der Imperativ – Aufforderungen und Verbote
+de:`🇺🇸 Der Imperativ – Aufforderungen und Verbote
 
 BILDUNG: einfach die Grundform des Verbs – ohne „you"!
 • Open your books. · Sit down, please. · Listen! · Be quiet!
@@ -807,7 +807,7 @@ VERBOT / verneint: Don't + Grundform
 • Don't run! · Don't talk, please. · Don't be late!
 
 VORSCHLAG: Let's + Grundform (= Lass uns …)
-• Let's play football. · Let's go to the park.
+• Let's play soccer. · Let's go to the park.
 
 HÖFLICH wird es mit „please" (am Anfang oder am Ende, am Ende mit Komma):
 • Please help me. · Close the window, please.
@@ -822,7 +822,7 @@ Stand up. · Work with a partner. · Write the words in your exercise book. · D
 • „Let's going" ✗ → Let's GO ✓
 
 💡 Merktrick: Der Imperativ ist die kürzeste Form – nimm das Verb aus dem Wörterbuch, fertig. Für „nicht" stellst du DON'T davor.`,
-ru:`🇬🇧 Повелительное наклонение (Imperativ) – просьбы, команды и запреты
+ru:`🇺🇸 Повелительное наклонение (Imperativ) – просьбы, команды и запреты
 
 ОБРАЗОВАНИЕ: просто начальная форма глагола – без «you»!
 • Open your books. · Sit down, please. · Listen! · Be quiet!
@@ -832,7 +832,7 @@ ru:`🇬🇧 Повелительное наклонение (Imperativ) – п�
 • Don't run! · Don't talk, please. · Don't be late!
 
 ПРЕДЛОЖЕНИЕ: Let's + начальная форма (= Давай(те) …)
-• Let's play football. · Let's go to the park.
+• Let's play soccer. · Let's go to the park.
 
 ВЕЖЛИВО – со словом please (в начале или в конце, в конце через запятую):
 • Please help me. · Close the window, please.
@@ -847,7 +847,7 @@ Stand up. · Work with a partner. · Write the words in your exercise book. · D
 • «Let's going» ✗ → Let's GO ✓
 
 💡 Императив – самая короткая форма: берёшь глагол из словаря – и готово. Для «не» ставишь впереди DON'T.`,
-en:`🇬🇧 The imperative – instructions and prohibitions
+en:`🇺🇸 The imperative – instructions and prohibitions
 
 FORM: just the base form of the verb – no "you"!
 • Open your books. · Sit down, please. · Listen! · Be quiet!
@@ -857,7 +857,7 @@ NEGATIVE: Don't + base form
 • Don't run! · Don't talk, please. · Don't be late!
 
 SUGGESTION: Let's + base form
-• Let's play football. · Let's go to the park.
+• Let's play soccer. · Let's go to the park.
 
 POLITE with "please" (at the beginning or at the end, with a comma at the end):
 • Please help me. · Close the window, please.
@@ -874,7 +874,7 @@ Stand up. · Work with a partner. · Write the words in your exercise book. · D
 💡 Trick: the imperative is the shortest form – take the verb from the dictionary, done. For "not" put DON'T in front.`},
 
 exSomeAny:{
-de:`🇬🇧 some und any – „einige, etwas"
+de:`🇺🇸 some und any – „einige, etwas"
 
 Beide bedeuten eine unbestimmte Menge. Im Deutschen lässt man das Wort oft weg: „Ich habe (ein paar) Äpfel."
 
@@ -900,7 +900,7 @@ some und any stehen vor Plural-Nomen (some books) und vor nicht zählbaren Nomen
 • Vor einem einzelnen zählbaren Ding steht a/an: I've got A pen.
 
 💡 Merktrick: Some = Smile (+, positiv). Any = bei Nein (n't) und bei Fragen.`,
-ru:`🇬🇧 some и any – «несколько, немного»
+ru:`🇺🇸 some и any – «несколько, немного»
 
 Оба слова означают неопределённое количество. По-русски их часто не переводят: «У меня есть яблоки».
 
@@ -926,7 +926,7 @@ some и any ставятся перед множественным числом 
 • Перед одним исчисляемым предметом – a/an: I've got A pen.
 
 💡 Some = Smile (+, утверждение). Any = при «нет» (n't) и в вопросах.`,
-en:`🇬🇧 some and any
+en:`🇺🇸 some and any
 
 Both mean an indefinite amount.
 
@@ -954,7 +954,7 @@ some and any go before plural nouns (some books) and uncountable nouns (some wat
 💡 Trick: Some = Smile (+). Any = with no (n't) and with questions.`},
 
 exMuchMany:{
-de:`🇬🇧 much, many, a lot of – „viel, viele"
+de:`🇺🇸 much, many, a lot of – „viel, viele"
 
 Zuerst prüfen: Kann man das Nomen ZÄHLEN?
 • ZÄHLBAR (hat einen Plural): one apple, two apples · books, friends, euros, sandwiches
@@ -966,7 +966,7 @@ A LOT OF (lots of) + beides: a lot of books · a lot of money
 
 Wann nimmt man was?
 • In bejahten Sätzen meistens A LOT OF: She's got a lot of friends. We've got a lot of homework.
-• In Fragen und Verneinungen MUCH / MANY: We haven't got much time. Are there many shops?
+• In Fragen und Verneinungen MUCH / MANY: We haven't got much time. Are there many stores?
 • Fragen nach der Menge: How many …? (Anzahl) · How much …? (Menge, Preis: How much is it?)
 
 So gehst du vor:
@@ -979,7 +979,7 @@ So gehst du vor:
 • „a lot books" ✗ → a lot OF books ✓
 
 💡 Merktrick: maNy = Nummer (man kann zählen). mUch = Unzählbar.`,
-ru:`🇬🇧 much, many, a lot of – «много»
+ru:`🇺🇸 much, many, a lot of – «много»
 
 Сначала проверь: можно ли это ПОСЧИТАТЬ?
 • ИСЧИСЛЯЕМЫЕ (zählbar, есть множественное число): one apple, two apples · books, friends, euros, sandwiches
@@ -991,7 +991,7 @@ A LOT OF (lots of) + и те, и другие: a lot of books · a lot of money
 
 Когда что?
 • В утвердительных предложениях чаще A LOT OF: She's got a lot of friends. We've got a lot of homework.
-• В вопросах и отрицаниях MUCH / MANY: We haven't got much time. Are there many shops?
+• В вопросах и отрицаниях MUCH / MANY: We haven't got much time. Are there many stores?
 • Вопрос «сколько?»: How many …? (штуки) · How much …? (количество, цена: How much is it?)
 
 Как действовать:
@@ -1005,7 +1005,7 @@ A LOT OF (lots of) + и те, и другие: a lot of books · a lot of money
 • «a lot books» ✗ → a lot OF books ✓
 
 💡 maNy = Number (можно сосчитать). mUch = Uncountable (нельзя).`,
-en:`🇬🇧 much, many, a lot of
+en:`🇺🇸 much, many, a lot of
 
 First check: can you COUNT the noun?
 • COUNTABLE (has a plural): one apple, two apples · books, friends, euros, sandwiches
@@ -1017,7 +1017,7 @@ A LOT OF (lots of) + both: a lot of books · a lot of money
 
 When do we use which?
 • In positive sentences mostly A LOT OF: She's got a lot of friends. We've got a lot of homework.
-• In questions and negatives MUCH / MANY: We haven't got much time. Are there many shops?
+• In questions and negatives MUCH / MANY: We haven't got much time. Are there many stores?
 • Asking about amounts: How many …? (number) · How much …? (amount, price: How much is it?)
 
 How to choose:
@@ -1032,7 +1032,7 @@ How to choose:
 💡 Trick: maNy = Number (you can count). mUch = Uncountable.`},
 
 exMust:{
-de:`🇬🇧 must – mustn't – needn't
+de:`🇺🇸 must – mustn't – needn't
 
 MUST = müssen (Pflicht, es ist notwendig)
 • You must do your homework. · I must go now.
@@ -1059,7 +1059,7 @@ mustn't sieht aus wie „muss nicht", bedeutet aber „DARF NICHT".
 • Du darfst nicht warten. = You MUSTN'T wait.
 
 💡 Merktrick: mustn't = STOPP-Schild 🛑. needn't = „Kein Stress, ist nicht nötig" 😎.`,
-ru:`🇬🇧 must – mustn't – needn't
+ru:`🇺🇸 must – mustn't – needn't
 
 MUST = должен, нужно (обязанность)
 • You must do your homework. · I must go now.
@@ -1086,7 +1086,7 @@ mustn't похоже на немецкое «muss nicht» (не должен), �
 • Тебе нельзя ждать. (Du darfst nicht warten.) = You MUSTN'T wait.
 
 💡 mustn't = знак СТОП 🛑. needn't = «Не волнуйся, это не обязательно» 😎.`,
-en:`🇬🇧 must – mustn't – needn't
+en:`🇺🇸 must – mustn't – needn't
 
 MUST = it is necessary (a duty)
 • You must do your homework. · I must go now.
@@ -1120,7 +1120,7 @@ const EXV = {
 school:`pencil – Bleistift – карандаш
 pen – Stift, Füller – ручка
 felt tip – Filzstift – фломастер
-rubber – Radiergummi – ластик
+eraser – Radiergummi – ластик
 ruler – Lineal – линейка
 sharpener – Anspitzer – точилка
 pencil case – Federmäppchen – пенал
@@ -1132,20 +1132,20 @@ school bag – Schultasche – рюкзак, портфель
 board – Tafel – доска
 desk – Schultisch, Schreibtisch – парта
 classroom – Klassenzimmer – класс (комната)
-timetable – Stundenplan – расписание
+schedule – Stundenplan – расписание
 lesson – Unterrichtsstunde – урок
 subject – Schulfach – школьный предмет
 break – Pause – перемена
 homework – Hausaufgaben – домашнее задание
 teacher – Lehrer/in – учитель
 pupil, student – Schüler/in – ученик
-maths – Mathe – математика
+math – Mathe – математика
 science – Naturwissenschaften – естествознание
 history – Geschichte – история
 geography – Erdkunde – география
 art – Kunst – рисование, ИЗО
 PE – Sport – физкультура`,
-family:`mother (mum) – Mutter (Mama) – мать (мама)
+family:`mother (mom) – Mutter (Mama) – мать (мама)
 father (dad) – Vater (Papa) – отец (папа)
 parents – Eltern – родители
 brother – Bruder – брат
@@ -1166,7 +1166,7 @@ only child – Einzelkind – единственный ребёнок
 relatives – Verwandte – родственники
 friend – Freund/in – друг, подруга
 best friend – bester Freund, beste Freundin – лучший друг
-neighbour – Nachbar/in – сосед
+neighbor – Nachbar/in – сосед
 classmate – Mitschüler/in – одноклассник
 boy / girl – Junge / Mädchen – мальчик / девочка
 man / woman – Mann / Frau – мужчина / женщина`,
@@ -1177,27 +1177,27 @@ yellow – gelb – жёлтый
 pink – rosa – розовый
 purple – lila – фиолетовый
 brown – braun – коричневый
-grey – grau – серый
+gray – grau – серый
 black – schwarz – чёрный
 white – weiß – белый
 shirt – Hemd – рубашка
-jumper – Pullover – свитер
+sweater – Pullover – свитер
 hoodie – Kapuzenpulli – худи, толстовка
 jacket – Jacke – куртка
 coat – Mantel – пальто
-trousers – Hose – брюки
+pants – Hose – брюки
 skirt – Rock – юбка
 dress – Kleid – платье
 socks – Socken – носки
 shoes – Schuhe – туфли, ботинки
-trainers – Turnschuhe – кроссовки
+sneakers – Turnschuhe – кроссовки
 boots – Stiefel – сапоги
 cap – Kappe – кепка
 hat – Hut, Mütze – шляпа, шапка
 scarf – Schal – шарф
 gloves – Handschuhe – перчатки`,
 house:`house – Haus – дом
-flat – Wohnung – квартира
+apartment – Wohnung – квартира
 room – Zimmer – комната
 kitchen – Küche – кухня
 living room – Wohnzimmer – гостиная
@@ -1224,7 +1224,7 @@ cooker – Herd – плита
 shower – Dusche – душ
 upstairs – oben (im Obergeschoss) – наверху
 downstairs – unten (im Erdgeschoss) – внизу`,
-hobbies:`play football – Fußball spielen – играть в футбол
+hobbies:`play soccer – Fußball spielen – играть в футбол
 play table tennis – Tischtennis spielen – играть в настольный теннис
 play the guitar – Gitarre spielen – играть на гитаре
 play the piano – Klavier spielen – играть на пианино
@@ -1241,7 +1241,7 @@ draw – zeichnen – рисовать
 dance – tanzen – танцевать
 sing – singen – петь
 listen to music – Musik hören – слушать музыку
-watch films – Filme schauen – смотреть фильмы
+watch movies – Filme schauen – смотреть фильмы
 take photos – Fotos machen – фотографировать
 collect – sammeln – собирать, коллекционировать
 meet friends – Freunde treffen – встречаться с друзьями
@@ -1261,8 +1261,8 @@ sausage – Wurst, Würstchen – колбаса, сосиска
 rice – Reis – рис
 pasta – Nudeln – макароны
 potato – Kartoffel – картофель
-chips – Pommes – картофель фри
-crisps – Chips – чипсы
+fries – Pommes – картофель фри
+chips – Chips – чипсы
 soup – Suppe – суп
 vegetables – Gemüse – овощи
 carrot – Karotte – морковь
@@ -1271,7 +1271,7 @@ fruit – Obst – фрукты
 pear – Birne – груша
 strawberry – Erdbeere – клубника
 cake – Kuchen – пирог, торт
-sweets – Süßigkeiten – конфеты, сладости
+candy – Süßigkeiten – конфеты, сладости
 ice cream – Eis – мороженое
 water – Wasser – вода
 milk – Milch – молоко
@@ -1351,7 +1351,7 @@ January, February, March, April, May, June, July, August, September, October, No
 
 spring – Frühling – весна
 summer – Sommer – лето
-autumn – Herbst – осень
+fall – Herbst – осень
 winter – Winter – зима
 
 sunny – sonnig – солнечно
@@ -1432,7 +1432,7 @@ speak – spoke – sprechen – говорить`,
 
 Object.assign(HELP, {
 exSchool:{
-de:`🇬🇧 School things & classroom phrases – Schulsachen und Sätze für den Unterricht
+de:`🇺🇸 School things & classroom phrases – Schulsachen und Sätze für den Unterricht
 (Englisch – Deutsch – Russisch)
 
 ${EXV.school}
@@ -1449,7 +1449,7 @@ ${EXV.school}
 
 ❗ Achtung: scissors ist immer Mehrzahl (The scissors ARE on the desk). homework hat nie ein -s. Nicht „What means …?" – richtig: What does … mean?
 💡 Lerntipp: Klebe kleine Zettel mit den englischen Wörtern auf deine echten Schulsachen.`,
-ru:`🇬🇧 School things & classroom phrases – школьные вещи и фразы на уроке
+ru:`🇺🇸 School things & classroom phrases – школьные вещи и фразы на уроке
 (английский – немецкий – русский)
 
 ${EXV.school}
@@ -1466,7 +1466,7 @@ ${EXV.school}
 
 ❗ Внимание: scissors – всегда множественное число, как русские «ножницы» (The scissors ARE on the desk). У homework никогда нет -s. Не «What means …?», а What does … mean?
 💡 Совет: наклей маленькие бумажки с английскими словами на свои настоящие школьные вещи.`,
-en:`🇬🇧 School things & classroom phrases
+en:`🇺🇸 School things & classroom phrases
 (English – German – Russian)
 
 ${EXV.school}
@@ -1485,7 +1485,7 @@ ${EXV.school}
 💡 Tip: stick little notes with the English words on your real school things.`},
 
 exFamily:{
-de:`🇬🇧 Family & friends – Familie und Freunde
+de:`🇺🇸 Family & friends – Familie und Freunde
 (Englisch – Deutsch – Russisch)
 
 ${EXV.family}
@@ -1493,7 +1493,7 @@ ${EXV.family}
 🗣️ So sprichst du über deine Familie:
 • I've got one brother and two sisters. – Ich habe einen Bruder und zwei Schwestern.
 • I haven't got any brothers or sisters. I'm an only child. – Ich bin ein Einzelkind.
-• My mum's name is Olga. – Meine Mutter heißt Olga.
+• My mom's name is Olga. – Meine Mutter heißt Olga.
 • This is my friend Ben. – Das ist mein Freund Ben.
 • My aunt is my mother's sister. – Meine Tante ist die Schwester meiner Mutter.
 
@@ -1503,7 +1503,7 @@ ${EXV.family}
 • child → children (unregelmäßiger Plural).
 • „Geschwister" = brothers and sisters.
 💡 Lerntipp: Zeichne deinen Stammbaum (family tree) und beschrifte alle Personen auf Englisch.`,
-ru:`🇬🇧 Family & friends – семья и друзья
+ru:`🇺🇸 Family & friends – семья и друзья
 (английский – немецкий – русский)
 
 ${EXV.family}
@@ -1511,7 +1511,7 @@ ${EXV.family}
 🗣️ Как рассказать о семье:
 • I've got one brother and two sisters. – У меня один брат и две сестры.
 • I haven't got any brothers or sisters. I'm an only child. – Я единственный ребёнок.
-• My mum's name is Olga. – Мою маму зовут Ольга.
+• My mom's name is Olga. – Мою маму зовут Ольга.
 • This is my friend Ben. – Это мой друг Бен.
 • My aunt is my mother's sister. – Моя тётя – сестра моей мамы.
 
@@ -1521,7 +1521,7 @@ ${EXV.family}
 • child → children (неправильное множественное число).
 • В разговоре вместо grandmother говорят grandma или granny, вместо grandfather – grandpa.
 💡 Совет: нарисуй своё семейное дерево (family tree) и подпиши всех по-английски.`,
-en:`🇬🇧 Family & friends
+en:`🇺🇸 Family & friends
 (English – German – Russian)
 
 ${EXV.family}
@@ -1529,7 +1529,7 @@ ${EXV.family}
 🗣️ Talking about your family:
 • I've got one brother and two sisters.
 • I haven't got any brothers or sisters. I'm an only child.
-• My mum's name is Olga.
+• My mom's name is Olga.
 • This is my friend Ben.
 • My aunt is my mother's sister.
 
@@ -1540,7 +1540,7 @@ ${EXV.family}
 💡 Tip: draw your family tree and label everybody in English.`},
 
 exNumbers:{
-de:`🇬🇧 Zahlen 1–100 und Ordnungszahlen
+de:`🇺🇸 Zahlen 1–100 und Ordnungszahlen
 
 1–12: one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve
 13–19 enden auf -TEEN: thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen
@@ -1564,7 +1564,7 @@ Zusammengesetzt: 21st twenty-first · 22nd twenty-second · 23rd twenty-third ·
 Datum: on 3rd May → gesprochen „on the third of May".
 
 💡 Merktrick: -teen = Teenager (13–19 Jahre alt!). -ty = die Zehner.`,
-ru:`🇬🇧 Числа 1–100 и порядковые числительные
+ru:`🇺🇸 Числа 1–100 и порядковые числительные
 
 1–12: one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve
 13–19 оканчиваются на -TEEN: thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen
@@ -1588,7 +1588,7 @@ ru:`🇬🇧 Числа 1–100 и порядковые числительные
 Дата: on 3rd May → читается «on the third of May».
 
 💡 -teen = тинейджер (13–19 лет!). -ty = десятки.`,
-en:`🇬🇧 Numbers 1–100 and ordinal numbers
+en:`🇺🇸 Numbers 1–100 and ordinal numbers
 
 1–12: one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve
 13–19 end in -TEEN: thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen
@@ -1613,7 +1613,7 @@ Dates: on 3rd May → say "on the third of May".
 💡 Trick: -teen = teenager (13–19 years old!). -ty = the tens.`},
 
 exClothes:{
-de:`🇬🇧 Colours & clothes – Farben und Kleidung
+de:`🇺🇸 Colors & clothes – Farben und Kleidung
 (Englisch – Deutsch – Russisch)
 
 ${EXV.clothes}
@@ -1621,17 +1621,17 @@ ${EXV.clothes}
 Hell und dunkel: light blue (hellblau) · dark green (dunkelgrün)
 
 🗣️ So sprichst du über Kleidung:
-• What are you wearing? – I'm wearing a red jumper and blue jeans.
-• What colour is your jacket? – It's black.
+• What are you wearing? – I'm wearing a red sweater and blue jeans.
+• What color is your jacket? – It's black.
 • Put on your coat! (zieh an) · Take off your shoes! (zieh aus)
 
 ❗ Achtung:
-• trousers, jeans, shorts sind IMMER Mehrzahl: My trousers ARE new. – a pair of jeans (eine Jeans).
+• pants, jeans, shorts sind IMMER Mehrzahl: My pants ARE new. – a pair of jeans (eine Jeans).
 • Die Farbe steht vor dem Nomen: a white T-shirt.
 • „tragen" (Kleidung) = wear, nicht carry! Für „gerade jetzt anhaben" nimmst du die -ing-Form: She is wearing a dress.
 • Nicht verwechseln: skirt = Rock, shirt = Hemd.
 💡 Lerntipp: Beschreibe jeden Morgen kurz auf Englisch, was du anziehst.`,
-ru:`🇬🇧 Colours & clothes – цвета и одежда
+ru:`🇺🇸 Colors & clothes – цвета и одежда
 (английский – немецкий – русский)
 
 ${EXV.clothes}
@@ -1639,17 +1639,17 @@ ${EXV.clothes}
 Светлый и тёмный: light blue (голубой) · dark blue (тёмно-синий) · dark green (тёмно-зелёный)
 
 🗣️ Как говорить об одежде:
-• What are you wearing? – I'm wearing a red jumper and blue jeans.
-• What colour is your jacket? – It's black.
+• What are you wearing? – I'm wearing a red sweater and blue jeans.
+• What color is your jacket? – It's black.
 • Put on your coat! (надень) · Take off your shoes! (сними)
 
 ❗ Внимание:
-• trousers, jeans, shorts – ВСЕГДА множественное число, как русские «брюки»: My trousers ARE new. – a pair of jeans (одни джинсы).
+• pants, jeans, shorts – ВСЕГДА множественное число, как русские «брюки»: My pants ARE new. – a pair of jeans (одни джинсы).
 • Цвет стоит перед существительным: a white T-shirt.
 • «носить (одежду)» = wear, а не carry! «Сейчас на мне» – форма с -ing: She is wearing a dress.
 • Не путай: skirt – юбка, shirt – рубашка.
 💡 Совет: каждое утро коротко описывай по-английски, что ты надеваешь.`,
-en:`🇬🇧 Colours & clothes
+en:`🇺🇸 Colors & clothes
 (English – German – Russian)
 
 ${EXV.clothes}
@@ -1657,26 +1657,26 @@ ${EXV.clothes}
 Light and dark: light blue · dark green
 
 🗣️ Talking about clothes:
-• What are you wearing? – I'm wearing a red jumper and blue jeans.
-• What colour is your jacket? – It's black.
+• What are you wearing? – I'm wearing a red sweater and blue jeans.
+• What color is your jacket? – It's black.
 • Put on your coat! · Take off your shoes!
 
 ❗ Careful:
-• trousers, jeans, shorts are ALWAYS plural: My trousers ARE new. – a pair of jeans.
-• The colour comes before the noun: a white T-shirt.
+• pants, jeans, shorts are ALWAYS plural: My pants ARE new. – a pair of jeans.
+• The color comes before the noun: a white T-shirt.
 • Use "wear" for clothes, not "carry". For right now use -ing: She is wearing a dress.
 • Don't mix up skirt and shirt.
 💡 Tip: every morning say in English what you are putting on.`},
 
 exHouse:{
-de:`🇬🇧 House, rooms & furniture – Haus, Zimmer und Möbel
+de:`🇺🇸 House, rooms & furniture – Haus, Zimmer und Möbel
 (Englisch – Deutsch – Russisch)
 
 ${EXV.house}
 
 🗣️ So beschreibst du dein Zuhause:
-• We live in a flat / in a house. – Wir wohnen in einer Wohnung / in einem Haus.
-• There are four rooms in our flat. · There is a desk in my room.
+• We live in an apartment / in a house. – Wir wohnen in einer Wohnung / in einem Haus.
+• There are four rooms in our apartment. · There is a desk in my room.
 • My bed is next to the window. · The posters are on the wall.
 • My bedroom is upstairs. The kitchen is downstairs.
 
@@ -1687,14 +1687,14 @@ ${EXV.house}
 • on the wall = an der Wand · on the floor = auf dem Boden.
 • „mein Zimmer" = my room / my bedroom.
 💡 Lerntipp: Geh durch eure Wohnung und sage zu jedem Zimmer und Möbelstück das englische Wort.`,
-ru:`🇬🇧 House, rooms & furniture – дом, комнаты и мебель
+ru:`🇺🇸 House, rooms & furniture – дом, комнаты и мебель
 (английский – немецкий – русский)
 
 ${EXV.house}
 
 🗣️ Как описать свой дом:
-• We live in a flat / in a house. – Мы живём в квартире / в доме.
-• There are four rooms in our flat. · There is a desk in my room.
+• We live in an apartment / in a house. – Мы живём в квартире / в доме.
+• There are four rooms in our apartment. · There is a desk in my room.
 • My bed is next to the window. · The posters are on the wall.
 • My bedroom is upstairs. The kitchen is downstairs.
 
@@ -1705,14 +1705,14 @@ ${EXV.house}
 • on the wall – на стене · on the floor – на полу.
 • bathroom – это ванная комната; сама «ванна» – bath.
 💡 Совет: пройди по квартире и назови по-английски каждую комнату и каждый предмет мебели.`,
-en:`🇬🇧 House, rooms & furniture
+en:`🇺🇸 House, rooms & furniture
 (English – German – Russian)
 
 ${EXV.house}
 
 🗣️ Describing your home:
-• We live in a flat / in a house.
-• There are four rooms in our flat. · There is a desk in my room.
+• We live in an apartment / in a house.
+• There are four rooms in our apartment. · There is a desk in my room.
 • My bed is next to the window. · The posters are on the wall.
 • My bedroom is upstairs. The kitchen is downstairs.
 
@@ -1724,63 +1724,63 @@ ${EXV.house}
 💡 Tip: walk through your home and say the English word for every room and piece of furniture.`},
 
 exHobbies:{
-de:`🇬🇧 Hobbies & sports – Hobbys und Sport
+de:`🇺🇸 Hobbies & sports – Hobbys und Sport
 (Englisch – Deutsch – Russisch)
 
 ${EXV.hobbies}
 
 Die Regel play – go – do:
-• PLAY + Ballspiele, Spiele und Instrumente: play football, play chess, play THE guitar (Instrument mit „the"!)
+• PLAY + Ballspiele, Spiele und Instrumente: play soccer, play chess, play THE guitar (Instrument mit „the"!)
 • GO + Wörter auf -ing: go swimming, go cycling, go riding
 • DO + Kampfsport und Turnen: do judo, do karate, do gymnastics
 
 🗣️ So sprichst du über Hobbys:
 • What do you do in your free time? – Was machst du in deiner Freizeit?
-• I like playing football. · I love reading. · I don't like dancing. (nach like/love: Verb + -ing)
+• I like playing soccer. · I love reading. · I don't like dancing. (nach like/love: Verb + -ing)
 • I'm good at swimming. – Ich bin gut im Schwimmen.
-• I'm in a football club. – Ich bin in einem Fußballverein.
+• I'm in a soccer club. – Ich bin in einem Fußballverein.
 
 ❗ Typische Fehler: „I make judo" ✗ → I DO judo ✓ · „I like swim" ✗ → I like swimming ✓ · good IN ✗ → good AT ✓
 💡 Lerntipp: Schreibe drei Sätze über dich: I like …, I don't like …, I'm good at …`,
-ru:`🇬🇧 Hobbies & sports – хобби и спорт
+ru:`🇺🇸 Hobbies & sports – хобби и спорт
 (английский – немецкий – русский)
 
 ${EXV.hobbies}
 
 Правило play – go – do:
-• PLAY + игры с мячом, игры и инструменты: play football, play chess, play THE guitar (инструмент с «the»!)
+• PLAY + игры с мячом, игры и инструменты: play soccer, play chess, play THE guitar (инструмент с «the»!)
 • GO + слова на -ing: go swimming, go cycling, go riding
 • DO + единоборства и гимнастика: do judo, do karate, do gymnastics
 
 🗣️ Как рассказать о хобби:
 • What do you do in your free time? – Что ты делаешь в свободное время?
-• I like playing football. · I love reading. · I don't like dancing. (после like/love: глагол + -ing)
+• I like playing soccer. · I love reading. · I don't like dancing. (после like/love: глагол + -ing)
 • I'm good at swimming. – Я хорошо плаваю.
-• I'm in a football club. – Я хожу в футбольную секцию.
+• I'm in a soccer club. – Я хожу в футбольную секцию.
 
-❗ Частые ошибки: по-русски «играть В футбол» и «играть НА гитаре», а в английском предлогов нет: play football, play the guitar. · «I make judo» ✗ → I DO judo ✓ · «I like swim» ✗ → I like swimming ✓ · good IN ✗ → good AT ✓
+❗ Частые ошибки: по-русски «играть В футбол» и «играть НА гитаре», а в английском предлогов нет: play soccer, play the guitar. · «I make judo» ✗ → I DO judo ✓ · «I like swim» ✗ → I like swimming ✓ · good IN ✗ → good AT ✓
 💡 Совет: напиши о себе три предложения: I like …, I don't like …, I'm good at …`,
-en:`🇬🇧 Hobbies & sports
+en:`🇺🇸 Hobbies & sports
 (English – German – Russian)
 
 ${EXV.hobbies}
 
 The rule play – go – do:
-• PLAY + ball games, games and instruments: play football, play chess, play THE guitar
+• PLAY + ball games, games and instruments: play soccer, play chess, play THE guitar
 • GO + words ending in -ing: go swimming, go cycling, go riding
 • DO + martial arts and gymnastics: do judo, do karate, do gymnastics
 
 🗣️ Talking about hobbies:
 • What do you do in your free time?
-• I like playing football. · I love reading. · I don't like dancing. (after like/love: verb + -ing)
+• I like playing soccer. · I love reading. · I don't like dancing. (after like/love: verb + -ing)
 • I'm good at swimming.
-• I'm in a football club.
+• I'm in a soccer club.
 
 ❗ Typical mistakes: "I make judo" ✗ → I DO judo ✓ · "I like swim" ✗ → I like swimming ✓ · good IN ✗ → good AT ✓
 💡 Tip: write three sentences about yourself: I like …, I don't like …, I'm good at …`},
 
 exFood:{
-de:`🇬🇧 Food, drinks & shopping – Essen, Trinken und Einkaufen
+de:`🇺🇸 Food, drinks & shopping – Essen, Trinken und Einkaufen
 (Englisch – Deutsch – Russisch)
 
 ${EXV.food}
@@ -1796,12 +1796,12 @@ ${EXV.food}
 • I'm hungry. / I'm thirsty. – Ich habe Hunger. / Ich habe Durst.
 
 ❗ Achtung, falsche Freunde:
-• chips (britisch) = Pommes · crisps = Chips aus der Tüte.
+• fries = Pommes · chips = Chips aus der Tüte. (In England: chips = Pommes, crisps = Chips.)
 • „Ich will …" klingt unhöflich: Nicht „I want", sondern I'D LIKE …, please.
 • „Ich habe Hunger" = I AM hungry (mit to be!).
 • fruit und bread sind nicht zählbar: some fruit, some bread.
 💡 Lerntipp: Spiele mit jemandem „Laden": Einer verkauft, einer kauft – nur auf Englisch.`,
-ru:`🇬🇧 Food, drinks & shopping – еда, напитки и покупки
+ru:`🇺🇸 Food, drinks & shopping – еда, напитки и покупки
 (английский – немецкий – русский)
 
 ${EXV.food}
@@ -1817,17 +1817,17 @@ ${EXV.food}
 • I'm hungry. / I'm thirsty. – Я хочу есть. / Я хочу пить.
 
 ❗ Осторожно, «ложные друзья»:
-• chips (в Британии) – картофель фри, а чипсы из пакета – crisps.
+• fries – картофель фри, а чипсы из пакета – chips. (В Англии: chips – картошка фри, crisps – чипсы.)
 • «I want» звучит грубо. Вежливо: I'D LIKE …, please.
 • Русское «пожалуйста» – это три разных выражения: please (просьба), here you are (когда даёшь), you're welcome (ответ на спасибо).
 • fruit и bread не считаются: some fruit, some bread.
 💡 Совет: поиграй с кем-нибудь в «магазин»: один продаёт, другой покупает – только по-английски.`,
-en:`🇬🇧 Food, drinks & shopping
+en:`🇺🇸 Food, drinks & shopping
 (English – German – Russian)
 
 ${EXV.food}
 
-🗣️ In a shop / in a café:
+🗣️ In a store / in a café:
 • Can I help you?
 • I'd like a cheese sandwich, please.
 • Can I have a glass of water, please?
@@ -1838,13 +1838,13 @@ ${EXV.food}
 • I'm hungry. / I'm thirsty.
 
 ❗ Careful:
-• chips (British) = hot potato sticks · crisps = from a bag.
+• fries = hot potato sticks · chips = from a bag. (In Britain: chips = fries, crisps = chips.)
 • "I want" sounds rude. Say: I'D LIKE …, please.
 • fruit and bread are uncountable: some fruit, some bread.
 💡 Tip: play "shop" with somebody: one sells, one buys – in English only.`},
 
 exAnimals:{
-de:`🇬🇧 Animals & pets – Tiere und Haustiere
+de:`🇺🇸 Animals & pets – Tiere und Haustiere
 (Englisch – Deutsch – Russisch)
 
 ${EXV.animals}
@@ -1861,7 +1861,7 @@ ${EXV.animals}
 • Für das eigene Haustier sagt man oft he oder she statt it.
 • guinea pig ist kein Schwein, sondern das Meerschweinchen!
 💡 Lerntipp: Teile die Tiere in drei Gruppen – pets, farm animals, wild animals – und lerne jede Gruppe für sich.`,
-ru:`🇬🇧 Animals & pets – животные и домашние питомцы
+ru:`🇺🇸 Animals & pets – животные и домашние питомцы
 (английский – немецкий – русский)
 
 ${EXV.animals}
@@ -1878,7 +1878,7 @@ ${EXV.animals}
 • О своём питомце часто говорят he или she, а не it.
 • guinea pig – не свинья, а морская свинка!
 💡 Совет: раздели животных на три группы – pets, farm animals, wild animals – и учи каждую группу отдельно.`,
-en:`🇬🇧 Animals & pets
+en:`🇺🇸 Animals & pets
 (English – German – Russian)
 
 ${EXV.animals}
@@ -1896,7 +1896,7 @@ ${EXV.animals}
 💡 Tip: sort the animals into three groups – pets, farm animals, wild animals – and learn each group on its own.`},
 
 exBody:{
-de:`🇬🇧 Body & feelings – Körper und Gefühle
+de:`🇺🇸 Body & feelings – Körper und Gefühle
 (Englisch – Deutsch – Russisch)
 
 ${EXV.body}
@@ -1915,7 +1915,7 @@ ${EXV.body}
 • hair ist Einzahl: My hair IS brown.
 • Mit Körperteilen sagt man my/your/his: I wash MY hands.
 💡 Lerntipp: Zeige auf deinen Körper und sprich laut: „This is my head. These are my feet."`,
-ru:`🇬🇧 Body & feelings – тело и чувства
+ru:`🇺🇸 Body & feelings – тело и чувства
 (английский – немецкий – русский)
 
 ${EXV.body}
@@ -1934,7 +1934,7 @@ ${EXV.body}
 • Чувства – с глаголом TO BE: I AM hungry, I AM cold (мне холодно), I AM scared.
 • hair – единственное число: My hair IS brown.
 💡 Совет: показывай на себе и говори вслух: «This is my head. These are my feet.»`,
-en:`🇬🇧 Body & feelings
+en:`🇺🇸 Body & feelings
 (English – German – Russian)
 
 ${EXV.body}
@@ -1955,7 +1955,7 @@ ${EXV.body}
 💡 Tip: point at your body and say aloud: "This is my head. These are my feet."`},
 
 exWeather:{
-de:`🇬🇧 Days, months, seasons & weather – Tage, Monate, Jahreszeiten und Wetter
+de:`🇺🇸 Days, months, seasons & weather – Tage, Monate, Jahreszeiten und Wetter
 (Englisch – Deutsch – Russisch)
 
 ${EXV.weather}
@@ -1970,9 +1970,9 @@ ${EXV.weather}
 • Wochentage und Monate schreibt man IMMER groß: Monday, May. Jahreszeiten klein: summer.
 • on Monday · in May · in summer · at the weekend.
 • Tuesday (Dienstag) ≠ Thursday (Donnerstag) – nicht verwechseln!
-• Schwierige Schreibung: Wednesday (das erste d hört man nicht), February, autumn.
+• Schwierige Schreibung: Wednesday (das erste d hört man nicht), February, fall.
 💡 Lerntipp: Sage jeden Morgen einen Satz: „Today is Tuesday, the 4th of May. It's cloudy."`,
-ru:`🇬🇧 Days, months, seasons & weather – дни, месяцы, времена года и погода
+ru:`🇺🇸 Days, months, seasons & weather – дни, месяцы, времена года и погода
 (английский – немецкий – русский)
 
 ${EXV.weather}
@@ -1990,9 +1990,9 @@ ${EXV.weather}
 • В предложении о погоде обязательно нужно It: «Холодно» = IT IS cold. «Идёт дождь» = IT is raining.
 • on Monday · in May · in summer · at the weekend.
 • Tuesday (вторник) ≠ Thursday (четверг) – не путай!
-• Трудное написание: Wednesday (первая d не читается), February, autumn.
+• Трудное написание: Wednesday (первая d не читается), February, fall.
 💡 Совет: каждое утро говори одну фразу: «Today is Tuesday, the 4th of May. It's cloudy.»`,
-en:`🇬🇧 Days, months, seasons & weather
+en:`🇺🇸 Days, months, seasons & weather
 (English – German – Russian)
 
 ${EXV.weather}
@@ -2007,11 +2007,11 @@ ${EXV.weather}
 • Days and months ALWAYS have a capital letter: Monday, May. Seasons don't: summer.
 • on Monday · in May · in summer · at the weekend.
 • Tuesday ≠ Thursday – don't mix them up!
-• Tricky spelling: Wednesday (the first d is silent), February, autumn.
+• Tricky spelling: Wednesday (the first d is silent), February, fall.
 💡 Tip: say one sentence every morning: "Today is Tuesday, the 4th of May. It's cloudy."`},
 
 exTown:{
-de:`🇬🇧 In town & asking the way – in der Stadt und nach dem Weg fragen
+de:`🇺🇸 In town & asking the way – in der Stadt und nach dem Weg fragen
 (Englisch – Deutsch – Russisch)
 
 ${EXV.town}
@@ -2033,7 +2033,7 @@ ${EXV.town}
 • „Excuse me" sagst du VORHER (um jemanden anzusprechen), „Sorry" NACHHER (wenn etwas passiert ist).
 • right = rechts UND richtig.
 💡 Lerntipp: Erkläre auf Englisch deinen Schulweg: „I go straight on, then I turn right …"`,
-ru:`🇬🇧 In town & asking the way – в городе, как спросить дорогу
+ru:`🇺🇸 In town & asking the way – в городе, как спросить дорогу
 (английский – немецкий – русский)
 
 ${EXV.town}
@@ -2055,7 +2055,7 @@ ${EXV.town}
 • «Excuse me» говорят ДО (чтобы обратиться), «Sorry» – ПОСЛЕ (если что-то случилось). По-русски в обоих случаях «извините».
 • right – и «направо», и «правильно».
 💡 Совет: объясни по-английски свою дорогу в школу: «I go straight on, then I turn right …»`,
-en:`🇬🇧 In town & asking the way
+en:`🇺🇸 In town & asking the way
 (English – German – Russian)
 
 ${EXV.town}
@@ -2078,7 +2078,7 @@ ${EXV.town}
 💡 Tip: explain your way to school in English: "I go straight on, then I turn right …"`},
 
 exReading:{
-de:`🇬🇧 Englische Texte lesen und verstehen
+de:`🇺🇸 Englische Texte lesen und verstehen
 
 Du musst NICHT jedes Wort kennen, um einen Text zu verstehen!
 
@@ -2102,7 +2102,7 @@ Unbekannte Wörter knacken:
 • Bei „True or false": Stimmt die GANZE Aussage mit dem Text überein?
 
 💡 Merktrick: Die Antwort steht immer IM TEXT – nicht in deinem Kopf.`,
-ru:`🇬🇧 Читаем и понимаем английские тексты
+ru:`🇺🇸 Читаем и понимаем английские тексты
 
 Чтобы понять текст, НЕ нужно знать каждое слово!
 
@@ -2126,7 +2126,7 @@ ru:`🇬🇧 Читаем и понимаем английские тексты
 • В заданиях «True or false»: совпадает ли с текстом ВСЁ утверждение целиком?
 
 💡 Ответ всегда В ТЕКСТЕ, а не у тебя в голове.`,
-en:`🇬🇧 Reading and understanding English texts
+en:`🇺🇸 Reading and understanding English texts
 
 You do NOT need to know every word to understand a text!
 
@@ -2153,7 +2153,7 @@ Cracking unknown words:
 
 /* ================= KLASSE 6 (Vorschau) ================= */
 exPastReg:{
-de:`🇬🇧 Simple Past – regelmäßige Verben und was/were
+de:`🇺🇸 Simple Past – regelmäßige Verben und was/were
 
 Das simple past benutzt du für Dinge, die VORBEI sind.
 Signalwörter: yesterday · last week / last year · two days ago · in 2020 · then
@@ -2179,7 +2179,7 @@ Aussprache der Endung: [t] watched · [d] played · [ɪd] nach t und d: wanted, 
 • „We was" ✗ → We WERE ✓
 
 💡 Merktrick: -ed ist wie ein Stempel „ERLEDIGT" auf dem Verb.`,
-ru:`🇬🇧 Simple Past – правильные глаголы и was/were
+ru:`🇺🇸 Simple Past – правильные глаголы и was/were
 
 Simple past – это о том, что уже ПРОШЛО.
 Слова-сигналы: yesterday (вчера) · last week / last year · two days ago (два дня назад) · in 2020 · then
@@ -2206,7 +2206,7 @@ I / he / she / it WAS · you / we / they WERE
 • В русском прошедшее время меняется по родам (играл, играла) – в английском форма ОДНА: played.
 
 💡 -ed – как печать «СДЕЛАНО» на глаголе.`,
-en:`🇬🇧 Simple Past – regular verbs and was/were
+en:`🇺🇸 Simple Past – regular verbs and was/were
 
 Use the simple past for things that are OVER.
 Signal words: yesterday · last week / last year · two days ago · in 2020 · then
@@ -2234,7 +2234,7 @@ Sound of the ending: [t] watched · [d] played · [ɪd] after t and d: wanted, n
 💡 Trick: -ed is like a stamp saying "DONE" on the verb.`},
 
 exPastIrr:{
-de:`🇬🇧 Simple Past – unregelmäßige Verben
+de:`🇺🇸 Simple Past – unregelmäßige Verben
 
 Viele wichtige Verben bekommen KEIN -ed. Sie haben eine eigene Vergangenheitsform, die du auswendig lernen musst. Sie ist für alle Personen gleich: I went, she went, they went.
 
@@ -2252,7 +2252,7 @@ So lernst du sie:
 • Nach did/didn't steht wieder die GRUNDFORM: Did you go? I didn't see him.
 
 💡 Merktrick: Schreibe die Verben auf Karteikarten – vorne Grundform, hinten simple past.`,
-ru:`🇬🇧 Simple Past – неправильные глаголы (unregelmäßige Verben)
+ru:`🇺🇸 Simple Past – неправильные глаголы (unregelmäßige Verben)
 
 Многие важные глаголы НЕ получают -ed. У них своя форма прошедшего времени, которую нужно выучить наизусть. Она одинакова для всех лиц: I went, she went, they went.
 
@@ -2270,7 +2270,7 @@ ${EXV.irr}
 • После did/didn't снова НАЧАЛЬНАЯ форма: Did you go? I didn't see him.
 
 💡 Сделай карточки: с одной стороны начальная форма, с другой – simple past.`,
-en:`🇬🇧 Simple Past – irregular verbs
+en:`🇺🇸 Simple Past – irregular verbs
 
 Many important verbs do NOT take -ed. They have their own past form, and you have to learn it by heart. It is the same for all persons: I went, she went, they went.
 
@@ -2284,22 +2284,22 @@ How to learn them:
 
 ❗ Typical mistakes:
 • "goed", "eated", "buyed" ✗ → went, ate, bought ✓
-• read is spelt the same, but in the past you say "red".
+• read is spelled the same, but in the past you say "red".
 • After did/didn't use the BASE FORM again: Did you go? I didn't see him.
 
 💡 Trick: write the verbs on cards – base form on the front, simple past on the back.`},
 
 exPastDid:{
-de:`🇬🇧 Simple Past: Fragen und Verneinung mit did
+de:`🇺🇸 Simple Past: Fragen und Verneinung mit did
 
 Genau wie do/does im simple present – nur gibt es in der Vergangenheit EIN Hilfsverb für alle Personen: DID.
 
 VERNEINUNG: didn't (did not) + GRUNDFORM
-• I didn't go to school yesterday. · She didn't like the film.
+• I didn't go to school yesterday. · She didn't like the movie.
 
 FRAGE: Did + Person + GRUNDFORM?
-• Did you see Tom? · Did they play football?
-Mit Fragewort vorn: Where did you go? · What did she buy? · When did the film start?
+• Did you see Tom? · Did they play soccer?
+Mit Fragewort vorn: Where did you go? · What did she buy? · When did the movie start?
 
 KURZANTWORT: Yes, I did. / No, I didn't. · Yes, she did. / No, she didn't.
 
@@ -2319,16 +2319,16 @@ AUSNAHME was/were – OHNE did:
 • „Did you were …?" ✗ → Were you …? ✓
 
 💡 Merktrick: DID trägt die Vergangenheit schon in sich – das Verb darf sich „ausruhen" und in der Grundform bleiben. Nur EINMAL Vergangenheit pro Satz!`,
-ru:`🇬🇧 Simple Past: вопросы и отрицание с did
+ru:`🇺🇸 Simple Past: вопросы и отрицание с did
 
 Так же, как do/does в simple present, – только в прошедшем времени ОДИН помощник для всех лиц: DID.
 
 ОТРИЦАНИЕ: didn't (did not) + НАЧАЛЬНАЯ ФОРМА
-• I didn't go to school yesterday. · She didn't like the film.
+• I didn't go to school yesterday. · She didn't like the movie.
 
 ВОПРОС: Did + подлежащее + НАЧАЛЬНАЯ ФОРМА?
-• Did you see Tom? · Did they play football?
-С вопросительным словом в начале: Where did you go? · What did she buy? · When did the film start?
+• Did you see Tom? · Did they play soccer?
+С вопросительным словом в начале: Where did you go? · What did she buy? · When did the movie start?
 
 КРАТКИЙ ОТВЕТ: Yes, I did. / No, I didn't. · Yes, she did. / No, she didn't.
 
@@ -2348,16 +2348,16 @@ ru:`🇬🇧 Simple Past: вопросы и отрицание с did
 • «Did you were …?» ✗ → Were you …? ✓
 
 💡 DID уже несёт в себе прошедшее время – глагол может «отдохнуть» в начальной форме. Прошедшее время в предложении показываем только ОДИН раз!`,
-en:`🇬🇧 Simple Past: questions and negatives with did
+en:`🇺🇸 Simple Past: questions and negatives with did
 
 Just like do/does in the simple present – but in the past there is ONE helping verb for all persons: DID.
 
 NEGATIVE: didn't (did not) + BASE FORM
-• I didn't go to school yesterday. · She didn't like the film.
+• I didn't go to school yesterday. · She didn't like the movie.
 
 QUESTION: Did + person + BASE FORM?
-• Did you see Tom? · Did they play football?
-With a question word first: Where did you go? · What did she buy? · When did the film start?
+• Did you see Tom? · Did they play soccer?
+With a question word first: Where did you go? · What did she buy? · When did the movie start?
 
 SHORT ANSWER: Yes, I did. / No, I didn't. · Yes, she did. / No, she didn't.
 
@@ -2379,21 +2379,21 @@ EXCEPTION was/were – WITHOUT did:
 💡 Trick: DID already carries the past – the verb can "relax" in its base form. Show the past only ONCE in a sentence!`},
 
 exGoingTo:{
-de:`🇬🇧 Das going-to-future – Pläne und Absichten
+de:`🇺🇸 Das going-to-future – Pläne und Absichten
 
 Du benutzt es, wenn etwas schon GEPLANT ist oder wenn du SIEHST, dass gleich etwas passiert.
 
 BILDUNG: am / is / are + going to + GRUNDFORM
 • I am going to visit my grandma on Saturday. (Das habe ich vor.)
 • She is going to play tennis tomorrow.
-• We are going to watch a film tonight.
+• We are going to watch a movie tonight.
 • Look at those black clouds! It is going to rain. (Man sieht es schon.)
 
 Verneinung: I'm not going to help. · He isn't going to come. · They aren't going to play.
 Frage (to be nach vorn): Are you going to buy it? – Yes, I am. / No, I'm not.
 What are you going to do at the weekend?
 
-Signalwörter: tomorrow · next week · tonight · on Saturday · in the holidays
+Signalwörter: tomorrow · next week · tonight · on Saturday · during vacation
 
 So gehst du vor:
 1. Person → am, is oder are?
@@ -2406,21 +2406,21 @@ So gehst du vor:
 • Verwechslung mit „gehen": I'm going to read = Ich habe vor zu lesen (ich gehe nirgendwohin!).
 
 💡 Merktrick: going to = „Ich habe den Plan schon in der Tasche" 📋.`,
-ru:`🇬🇧 Будущее с going to – планы и намерения
+ru:`🇺🇸 Будущее с going to – планы и намерения
 
 Его используют, когда что-то уже ЗАПЛАНИРОВАНО или когда ВИДНО, что сейчас что-то случится. По-русски: «собираюсь что-то сделать».
 
 ОБРАЗОВАНИЕ: am / is / are + going to + НАЧАЛЬНАЯ ФОРМА
 • I am going to visit my grandma on Saturday. (Я собираюсь навестить бабушку.)
 • She is going to play tennis tomorrow.
-• We are going to watch a film tonight.
+• We are going to watch a movie tonight.
 • Look at those black clouds! It is going to rain. (Это уже видно – сейчас пойдёт дождь.)
 
 Отрицание: I'm not going to help. · He isn't going to come. · They aren't going to play.
 Вопрос (to be вперёд): Are you going to buy it? – Yes, I am. / No, I'm not.
 What are you going to do at the weekend?
 
-Слова-сигналы: tomorrow · next week · tonight · on Saturday · in the holidays
+Слова-сигналы: tomorrow · next week · tonight · on Saturday · during vacation
 
 Как действовать:
 1. Подлежащее → am, is или are?
@@ -2433,21 +2433,21 @@ What are you going to do at the weekend?
 • Не путай с «идти»: I'm going to read = Я собираюсь читать (я никуда не иду!).
 
 💡 going to = «План уже у меня в кармане» 📋.`,
-en:`🇬🇧 The going-to future – plans and intentions
+en:`🇺🇸 The going-to future – plans and intentions
 
 Use it when something is already PLANNED or when you can SEE that something is about to happen.
 
 FORM: am / is / are + going to + BASE FORM
 • I am going to visit my grandma on Saturday. (That's my plan.)
 • She is going to play tennis tomorrow.
-• We are going to watch a film tonight.
+• We are going to watch a movie tonight.
 • Look at those black clouds! It is going to rain. (You can see it.)
 
 Negative: I'm not going to help. · He isn't going to come. · They aren't going to play.
 Question (be first): Are you going to buy it? – Yes, I am. / No, I'm not.
 What are you going to do at the weekend?
 
-Signal words: tomorrow · next week · tonight · on Saturday · in the holidays
+Signal words: tomorrow · next week · tonight · on Saturday · during vacation
 
 How to do it:
 1. Person → am, is or are?
@@ -2462,7 +2462,7 @@ How to do it:
 💡 Trick: going to = "the plan is already in my pocket" 📋.`},
 
 exWill:{
-de:`🇬🇧 Das will-future – Vorhersagen, spontane Entscheidungen, Versprechen
+de:`🇺🇸 Das will-future – Vorhersagen, spontane Entscheidungen, Versprechen
 
 BILDUNG: will + GRUNDFORM – für ALLE Personen gleich!
 I will go · you will go · he/she/it will go · we will go · they will go
@@ -2488,7 +2488,7 @@ Unterschied zu going to:
 • „willn't" ✗ → won't ✓
 
 💡 Merktrick: will = Blick in die Kristallkugel 🔮 (was wird wohl passieren?). going to = Blick in den Terminkalender 📅.`,
-ru:`🇬🇧 Будущее с will – прогнозы, спонтанные решения, обещания
+ru:`🇺🇸 Будущее с will – прогнозы, спонтанные решения, обещания
 
 ОБРАЗОВАНИЕ: will + НАЧАЛЬНАЯ ФОРМА – одинаково для ВСЕХ лиц!
 I will go · you will go · he/she/it will go · we will go · they will go
@@ -2514,7 +2514,7 @@ I will go · you will go · he/she/it will go · we will go · they will go
 • «willn't» ✗ → won't ✓
 
 💡 will – взгляд в хрустальный шар 🔮 (что, наверное, будет?). going to – взгляд в календарь 📅.`,
-en:`🇬🇧 The will future – predictions, spontaneous decisions, promises
+en:`🇺🇸 The will future – predictions, spontaneous decisions, promises
 
 FORM: will + BASE FORM – the same for ALL persons!
 I will go · you will go · he/she/it will go · we will go · they will go
@@ -2542,7 +2542,7 @@ Difference from going to:
 💡 Trick: will = looking into a crystal ball 🔮. going to = looking into your diary 📅.`},
 
 exCompare:{
-de:`🇬🇧 Steigerung der Adjektive – größer, am größten
+de:`🇺🇸 Steigerung der Adjektive – größer, am größten
 
 Drei Stufen: Grundform – Komparativ (-er) – Superlativ (the -est)
 
@@ -2572,7 +2572,7 @@ VERGLEICHEN:
 • Beim Superlativ „the" nicht vergessen: THE tallest boy.
 
 💡 Merktrick: Kurzes Wort → kurze Endung (-er). Langes Wort → Extra-Wort davor (more).`,
-ru:`🇬🇧 Степени сравнения прилагательных – больше, самый большой
+ru:`🇺🇸 Степени сравнения прилагательных – больше, самый большой
 
 Три ступени: начальная форма – сравнительная (Komparativ, -er) – превосходная (Superlativ, the -est)
 
@@ -2603,7 +2603,7 @@ good – better – the best · bad – worse – the worst · much/many – mor
 • В превосходной степени не забывай the: THE tallest boy.
 
 💡 Короткое слово → короткое окончание (-er). Длинное слово → отдельное слово впереди (more).`,
-en:`🇬🇧 Comparison of adjectives
+en:`🇺🇸 Comparison of adjectives
 
 Three steps: base form – comparative (-er) – superlative (the -est)
 
@@ -2635,7 +2635,7 @@ COMPARING:
 💡 Trick: short word → short ending (-er). Long word → extra word in front (more).`},
 
 exPastProg:{
-de:`🇬🇧 Past Progressive – was war GERADE im Gange?
+de:`🇺🇸 Past Progressive – was war GERADE im Gange?
 
 Das past progressive beschreibt, was zu einem bestimmten Zeitpunkt in der Vergangenheit gerade passierte (es war noch nicht fertig).
 
@@ -2644,7 +2644,7 @@ I / he / she / it WAS playing · you / we / they WERE playing
 (Die -ing-Schreibregeln sind wie beim present progressive: making, running, sitting.)
 
 • At eight o'clock yesterday I was watching TV.
-• They were playing football all afternoon.
+• They were playing soccer all afternoon.
 
 Verneinung: She wasn't sleeping. · We weren't listening.
 Frage: Were you doing your homework? – Yes, I was. / No, I wasn't.
@@ -2653,7 +2653,7 @@ What were you doing at six o'clock?
 ZUSAMMEN MIT DEM SIMPLE PAST:
 Eine lange Handlung lief gerade (past progressive) – da passierte plötzlich etwas Kurzes (simple past).
 • I was walking home WHEN I saw my friend.
-• WHILE Mum was cooking, the phone rang.
+• WHILE Mom was cooking, the phone rang.
 Signalwörter: while (während) + past progressive · when (als) + simple past · at 5 o'clock yesterday.
 
 So gehst du vor:
@@ -2664,7 +2664,7 @@ So gehst du vor:
 • „I were" / „They was" ✗ · -ing vergessen: „She was watch" ✗ · „didn't playing" ✗ → wasn't playing ✓
 
 💡 Merktrick: Past progressive = ein FILM läuft 🎬. Simple past = jemand drückt plötzlich auf den Knopf – KLICK 📸.`,
-ru:`🇬🇧 Past Progressive – что происходило В ТОТ МОМЕНТ?
+ru:`🇺🇸 Past Progressive – что происходило В ТОТ МОМЕНТ?
 
 Past progressive описывает действие, которое в определённый момент в прошлом как раз продолжалось (ещё не закончилось). По-русски это несовершенный вид: «я смотрел», «они играли».
 
@@ -2673,7 +2673,7 @@ I / he / she / it WAS playing · you / we / they WERE playing
 (Правила написания -ing те же, что в present progressive: making, running, sitting.)
 
 • At eight o'clock yesterday I was watching TV. (В восемь я смотрел телевизор.)
-• They were playing football all afternoon.
+• They were playing soccer all afternoon.
 
 Отрицание: She wasn't sleeping. · We weren't listening.
 Вопрос: Were you doing your homework? – Yes, I was. / No, I wasn't.
@@ -2682,7 +2682,7 @@ What were you doing at six o'clock?
 ВМЕСТЕ С SIMPLE PAST:
 Длинное действие продолжалось (past progressive) – и вдруг случилось что-то короткое (simple past).
 • I was walking home WHEN I saw my friend. (Я шёл домой, когда увидел друга.)
-• WHILE Mum was cooking, the phone rang. (Пока мама готовила, зазвонил телефон.)
+• WHILE Mom was cooking, the phone rang. (Пока мама готовила, зазвонил телефон.)
 Слова-сигналы: while (пока) + past progressive · when (когда) + simple past · at 5 o'clock yesterday.
 
 Как действовать:
@@ -2693,7 +2693,7 @@ What were you doing at six o'clock?
 • «I were» / «They was» ✗ · забыли -ing: «She was watch» ✗ · «didn't playing» ✗ → wasn't playing ✓
 
 💡 Past progressive – идёт ФИЛЬМ 🎬. Simple past – кто-то вдруг нажал кнопку: ЩЁЛК 📸.`,
-en:`🇬🇧 Past Progressive – what was GOING ON?
+en:`🇺🇸 Past Progressive – what was GOING ON?
 
 The past progressive describes what was happening at a certain moment in the past (it was not finished yet).
 
@@ -2702,7 +2702,7 @@ I / he / she / it WAS playing · you / we / they WERE playing
 (The -ing spelling rules are the same as in the present progressive: making, running, sitting.)
 
 • At eight o'clock yesterday I was watching TV.
-• They were playing football all afternoon.
+• They were playing soccer all afternoon.
 
 Negative: She wasn't sleeping. · We weren't listening.
 Question: Were you doing your homework? – Yes, I was. / No, I wasn't.
@@ -2711,7 +2711,7 @@ What were you doing at six o'clock?
 TOGETHER WITH THE SIMPLE PAST:
 A long action was going on (past progressive) – then suddenly something short happened (simple past).
 • I was walking home WHEN I saw my friend.
-• WHILE Mum was cooking, the phone rang.
+• WHILE Mom was cooking, the phone rang.
 Signal words: while + past progressive · when + simple past · at 5 o'clock yesterday.
 
 How to do it:
@@ -2744,7 +2744,7 @@ addLessons([
   ['exSchool',5,'english','Wortschatz: Schulsachen & Classroom Phrases','Слова: школьные вещи и фразы на уроке','Vocabulary: school things & classroom phrases'],
   ['exFamily',5,'english','Wortschatz: Family & Friends','Слова: семья и друзья','Vocabulary: family & friends'],
   ['exNumbers',5,'english','Zahlen 1–100 & Ordnungszahlen','Числа 1–100 и порядковые числительные','Numbers 1–100 & ordinal numbers'],
-  ['exClothes',5,'english','Wortschatz: Farben & Kleidung','Слова: цвета и одежда','Vocabulary: colours & clothes'],
+  ['exClothes',5,'english','Wortschatz: Farben & Kleidung','Слова: цвета и одежда','Vocabulary: colors & clothes'],
   ['exHouse',5,'english','Wortschatz: Haus, Zimmer & Möbel','Слова: дом, комнаты и мебель','Vocabulary: house, rooms & furniture'],
   ['exHobbies',5,'english','Wortschatz: Hobbys & Sport','Слова: хобби и спорт','Vocabulary: hobbies & sports'],
   ['exFood',5,'english','Wortschatz: Essen, Trinken & Einkaufen','Слова: еда, напитки и покупки','Vocabulary: food, drinks & shopping'],
@@ -2768,14 +2768,14 @@ addTests([
   title:{de:'Pronouns: I/me, he/him, they/them',ru:'Местоимения: I/me, he/him, they/them',en:'Pronouns: I/me, he/him, they/them'},
   desc:{de:'Subjekt- und Objektpronomen richtig einsetzen',ru:'Правильно выбираем местоимения',en:'Choosing subject and object pronouns'},
   qs:[
-    {t:'mc', q:'Setze ein: „Tom is my friend. I play football with ___.“', tr:{ru:'Вставь: „Tom is my friend. I play football with ___.“',en:'Fill in: “Tom is my friend. I play football with ___.”'}, opts:['him','he','his','her'], a:0, h:'exPronouns', pts:1},
+    {t:'mc', q:'Setze ein: „Tom is my friend. I play soccer with ___.“', tr:{ru:'Вставь: „Tom is my friend. I play soccer with ___.“',en:'Fill in: “Tom is my friend. I play soccer with ___.”'}, opts:['him','he','his','her'], a:0, h:'exPronouns', pts:1},
     {t:'mc', q:'Setze ein: „___ am eleven years old.“', tr:{ru:'Вставь: „___ am eleven years old.“',en:'Fill in: “___ am eleven years old.”'}, opts:['I','Me','My'], a:0, h:'exPronouns', pts:1},
     {t:'mc', q:'Setze ein: „My sister is nice. I like ___.“', tr:{ru:'Вставь: „My sister is nice. I like ___.“',en:'Fill in: “My sister is nice. I like ___.”'}, opts:['her','she','him'], a:0, h:'exPronouns', pts:1},
     {t:'mc', q:'Setze ein: „Lisa and I are in class 5b. ___ are friends.“', tr:{ru:'Вставь: „Lisa and I are in class 5b. ___ are friends.“',en:'Fill in: “Lisa and I are in class 5b. ___ are friends.”'}, opts:['We','They','Us'], a:0, h:'exPronouns', pts:1},
     {t:'mc', q:'Setze ein: „The cats are hungry. Please feed ___.“', tr:{ru:'Вставь: „The cats are hungry. Please feed ___.“',en:'Fill in: “The cats are hungry. Please feed ___.”'}, opts:['them','they','it'], a:0, h:'exPronouns', pts:1},
     {t:'match', q:'Verbinde die Subjektform mit der Objektform:', tr:{ru:'Соедини форму подлежащего с объектной формой:',en:'Match the subject form with the object form:'},
       pairs:[['I','me'],['he','him'],['she','her'],['we','us'],['they','them']], h:'exPronouns', pts:5},
-    {t:'mc', q:'Setze ein: „My mum and dad are at home. ___ are in the kitchen.“', tr:{ru:'Вставь: „My mum and dad are at home. ___ are in the kitchen.“',en:'Fill in: “My mum and dad are at home. ___ are in the kitchen.”'}, opts:['They','We','He'], a:0, h:'exPronouns', pts:1},
+    {t:'mc', q:'Setze ein: „My mom and dad are at home. ___ are in the kitchen.“', tr:{ru:'Вставь: „My mom and dad are at home. ___ are in the kitchen.“',en:'Fill in: “My mom and dad are at home. ___ are in the kitchen.”'}, opts:['They','We','He'], a:0, h:'exPronouns', pts:1},
     {t:'mc', q:'Setze ein: „This is my new bike. ___ is red.“', tr:{ru:'Вставь: „This is my new bike. ___ is red.“',en:'Fill in: “This is my new bike. ___ is red.”'}, opts:['It','He','She'], a:0, h:'exPronouns', pts:1},
     {t:'tf', q:'Richtig oder falsch?\nDas Pronomen „I“ schreibt man im Englischen immer groß.', tr:{ru:'Верно или неверно? Местоимение «I» в английском всегда пишется с большой буквы.',en:'True or false? The pronoun “I” is always written with a capital letter.'}, a:true, h:'exPronouns', pts:1},
     {t:'text', q:'Schreibe das passende Objektpronomen (ein Wort):\n„We need help. Can you help ___?“', tr:{ru:'Напиши подходящее объектное местоимение (одно слово): „We need help. Can you help ___?“',en:'Write the object pronoun (one word): “We need help. Can you help ___?”'}, a:['us'], h:'exPronouns', pts:1},
@@ -2832,7 +2832,7 @@ addTests([
     {t:'mc', q:'Tom steht VOR dem Haus: „Tom is standing ___ the house.“', tr:{ru:'Том стоит ПЕРЕД домом: „Tom is standing ___ the house.“',en:'“Tom is standing ___ the house.” (you can see him and the front door)'}, opts:['in front of','before','behind'], a:0, h:'exPrepPlace', pts:1},
     {t:'order', q:'Bringe die Satzteile in die richtige Reihenfolge:', tr:{ru:'Поставь части предложения в правильном порядке:',en:'Put the parts in the right order:'}, items:['My bag','is','under','the chair.'], h:'exPrepPlace', pts:2},
     {t:'mc', q:'Setze ein: „School starts ___ eight o’clock.“', tr:{ru:'Вставь: „School starts ___ eight o’clock.“',en:'Fill in: “School starts ___ eight o’clock.”'}, opts:['at','on','in'], a:0, h:'exPrepTime', pts:1},
-    {t:'mc', q:'Setze ein: „We play football ___ Saturday.“', tr:{ru:'Вставь: „We play football ___ Saturday.“',en:'Fill in: “We play football ___ Saturday.”'}, opts:['on','at','in'], a:0, h:'exPrepTime', pts:1},
+    {t:'mc', q:'Setze ein: „We play soccer ___ Saturday.“', tr:{ru:'Вставь: „We play soccer ___ Saturday.“',en:'Fill in: “We play soccer ___ Saturday.”'}, opts:['on','at','in'], a:0, h:'exPrepTime', pts:1},
     {t:'mc', q:'Setze ein: „My birthday is ___ May.“', tr:{ru:'Вставь: „My birthday is ___ May.“',en:'Fill in: “My birthday is ___ May.”'}, opts:['in','on','at'], a:0, h:'exPrepTime', pts:1},
     {t:'mc', q:'Setze ein: „I get up early ___ the morning.“', tr:{ru:'Вставь: „I get up early ___ the morning.“',en:'Fill in: “I get up early ___ the morning.”'}, opts:['in','at','on'], a:0, h:'exPrepTime', pts:1},
     {t:'mc', q:'Setze ein: „The party is ___ 12th June.“', tr:{ru:'Вставь: „The party is ___ 12th June.“',en:'Fill in: “The party is ___ 12th June.”'}, opts:['on','in','at'], a:0, h:'exPrepTime', pts:1},
@@ -2844,7 +2844,7 @@ addTests([
   title:{de:'Present Progressive: I am playing',ru:'Present Progressive: I am playing',en:'Present Progressive: I am playing'},
   desc:{de:'Was passiert gerade? am/is/are + -ing',ru:'Что происходит сейчас? am/is/are + -ing',en:'What is happening now? am/is/are + -ing'},
   qs:[
-    {t:'mc', q:'Setze ein: „Look! Tom ___ football.“', tr:{ru:'Вставь: „Look! Tom ___ football.“',en:'Fill in: “Look! Tom ___ football.”'}, opts:['is playing','plays','are playing'], a:0, h:'exProgressive', pts:1},
+    {t:'mc', q:'Setze ein: „Look! Tom ___ soccer.“', tr:{ru:'Вставь: „Look! Tom ___ soccer.“',en:'Fill in: “Look! Tom ___ soccer.”'}, opts:['is playing','plays','are playing'], a:0, h:'exProgressive', pts:1},
     {t:'mc', q:'Setze ein: „I ___ a book at the moment.“', tr:{ru:'Вставь: „I ___ a book at the moment.“',en:'Fill in: “I ___ a book at the moment.”'}, opts:['am reading','is reading','reading'], a:0, h:'exProgressive', pts:1},
     {t:'mc', q:'Setze ein: „The children ___ in the garden now.“', tr:{ru:'Вставь: „The children ___ in the garden now.“',en:'Fill in: “The children ___ in the garden now.”'}, opts:['are playing','is playing','am playing'], a:0, h:'exProgressive', pts:1},
     {t:'text', q:'Schreibe die -ing-Form von „run“:', tr:{ru:'Напиши форму с -ing от «run»:',en:'Write the -ing form of “run”:'}, a:['running'], h:'exProgressive', pts:1},
@@ -2862,10 +2862,10 @@ addTests([
   title:{de:'Simple Present oder Progressive?',ru:'Simple Present или Progressive?',en:'Simple present or progressive?'},
   desc:{de:'Immer oder gerade jetzt? Achte auf die Signalwörter!',ru:'Всегда или прямо сейчас? Смотри на слова-сигналы!',en:'Always or right now? Watch the signal words!'},
   qs:[
-    {t:'mc', q:'Setze ein: „Tom ___ football every Saturday.“', tr:{ru:'Вставь: „Tom ___ football every Saturday.“',en:'Fill in: “Tom ___ football every Saturday.”'}, opts:['plays','is playing','play'], a:0, h:'exPresVsProg', pts:1},
+    {t:'mc', q:'Setze ein: „Tom ___ soccer every Saturday.“', tr:{ru:'Вставь: „Tom ___ soccer every Saturday.“',en:'Fill in: “Tom ___ soccer every Saturday.”'}, opts:['plays','is playing','play'], a:0, h:'exPresVsProg', pts:1},
     {t:'mc', q:'Setze ein: „Listen! Lisa ___ a song.“', tr:{ru:'Вставь: „Listen! Lisa ___ a song.“',en:'Fill in: “Listen! Lisa ___ a song.”'}, opts:['is singing','sings','sing'], a:0, h:'exPresVsProg', pts:1},
     {t:'mc', q:'Setze ein: „We usually ___ to school by bus.“', tr:{ru:'Вставь: „We usually ___ to school by bus.“',en:'Fill in: “We usually ___ to school by bus.”'}, opts:['go','are going','goes'], a:0, h:'exPresVsProg', pts:1},
-    {t:'mc', q:'Setze ein: „Mum can’t come to the phone. She ___ dinner at the moment.“', tr:{ru:'Вставь: „Mum can’t come to the phone. She ___ dinner at the moment.“',en:'Fill in: “Mum can’t come to the phone. She ___ dinner at the moment.”'}, opts:['is cooking','cooks','cook'], a:0, h:'exPresVsProg', pts:1},
+    {t:'mc', q:'Setze ein: „Mom can’t come to the phone. She ___ dinner at the moment.“', tr:{ru:'Вставь: „Mom can’t come to the phone. She ___ dinner at the moment.“',en:'Fill in: “Mom can’t come to the phone. She ___ dinner at the moment.”'}, opts:['is cooking','cooks','cook'], a:0, h:'exPresVsProg', pts:1},
     {t:'mc', q:'Setze ein: „My dad is a doctor. He ___ in a hospital.“', tr:{ru:'Вставь: „My dad is a doctor. He ___ in a hospital.“',en:'Fill in: “My dad is a doctor. He ___ in a hospital.”'}, opts:['works','is work','work'], a:0, h:'exPresVsProg', pts:1},
     {t:'mc', q:'Welches Signalwort passt zum present progressive?', tr:{ru:'Какое слово-сигнал подходит к present progressive?',en:'Which signal word goes with the present progressive?'}, opts:['right now','every day','often','never'], a:0, h:'exPresVsProg', pts:1},
     {t:'mc', q:'Welches Signalwort passt zum simple present?', tr:{ru:'Какое слово-сигнал подходит к simple present?',en:'Which signal word goes with the simple present?'}, opts:['always','now','Look!','at the moment'], a:0, h:'exPresVsProg', pts:1},
@@ -2882,11 +2882,11 @@ addTests([
   qs:[
     {t:'mc', q:'Setze ein: „I ___ like spinach.“', tr:{ru:'Вставь: „I ___ like spinach.“',en:'Fill in: “I ___ like spinach.”'}, opts:["don't","doesn't",'not'], a:0, h:'exDoDoes', pts:1},
     {t:'mc', q:'Setze ein: „She ___ play tennis.“', tr:{ru:'Вставь: „She ___ play tennis.“',en:'Fill in: “She ___ play tennis.”'}, opts:["doesn't","don't","isn't"], a:0, h:'exDoDoes', pts:1},
-    {t:'mc', q:'Setze ein: „Tom doesn’t ___ football.“', tr:{ru:'Вставь: „Tom doesn’t ___ football.“',en:'Fill in: “Tom doesn’t ___ football.”'}, opts:['like','likes','liking'], a:0, h:'exDoDoes', pts:1},
+    {t:'mc', q:'Setze ein: „Tom doesn’t ___ soccer.“', tr:{ru:'Вставь: „Tom doesn’t ___ soccer.“',en:'Fill in: “Tom doesn’t ___ soccer.”'}, opts:['like','likes','liking'], a:0, h:'exDoDoes', pts:1},
     {t:'mc', q:'Setze ein: „___ you like pizza?“', tr:{ru:'Вставь: „___ you like pizza?“',en:'Fill in: “___ you like pizza?”'}, opts:['Do','Does','Are'], a:0, h:'exDoDoes', pts:1},
     {t:'mc', q:'Setze ein: „___ your sister play the piano?“', tr:{ru:'Вставь: „___ your sister play the piano?“',en:'Fill in: “___ your sister play the piano?”'}, opts:['Does','Do','Is'], a:0, h:'exDoDoes', pts:1},
     {t:'mc', q:'Kurzantwort: „Do you live in Paderborn?“ – „Yes, ___.“', tr:{ru:'Краткий ответ: „Do you live in Paderborn?“ – „Yes, ___.“',en:'Short answer: “Do you live in Paderborn?” – “Yes, ___.”'}, opts:['I do','I live','I am'], a:0, h:'exDoDoes', pts:1},
-    {t:'mc', q:'Kurzantwort: „Does Ben like maths?“ – „No, ___.“', tr:{ru:'Краткий ответ: „Does Ben like maths?“ – „No, ___.“',en:'Short answer: “Does Ben like maths?” – “No, ___.”'}, opts:["he doesn't","he don't","he isn't"], a:0, h:'exDoDoes', pts:1},
+    {t:'mc', q:'Kurzantwort: „Does Ben like math?“ – „No, ___.“', tr:{ru:'Краткий ответ: „Does Ben like math?“ – „No, ___.“',en:'Short answer: “Does Ben like math?” – “No, ___.”'}, opts:["he doesn't","he don't","he isn't"], a:0, h:'exDoDoes', pts:1},
     {t:'mc', q:'Mache aus dem Satz eine Frage: „They play hockey.“', tr:{ru:'Сделай из предложения вопрос: „They play hockey.“',en:'Turn the sentence into a question: “They play hockey.”'}, opts:['Do they play hockey?','Does they play hockey?','Play they hockey?'], a:0, h:'exDoDoes', pts:1},
     {t:'mc', q:'Setze ein: „What time ___ school start?“', tr:{ru:'Вставь: „What time ___ school start?“',en:'Fill in: “What time ___ school start?”'}, opts:['does','do','is'], a:0, h:'exDoDoes', pts:1},
     {t:'tf', q:'Richtig oder falsch?\nNach „does“ bekommt das Verb kein -s: „Does he play?“', tr:{ru:'Верно или неверно? После «does» у глагола нет -s: „Does he play?“',en:'True or false? After “does” the verb has no -s: “Does he play?”'}, a:true, h:'exDoDoes', pts:1},
@@ -2901,7 +2901,7 @@ addTests([
     {t:'order', q:'Bringe die Satzteile in die richtige Reihenfolge:', tr:{ru:'Поставь части предложения в правильном порядке:',en:'Put the parts in the right order:'}, items:['I','always','do','my homework','after school.'], h:'exWordOrder', pts:2},
     {t:'mc', q:'Welcher Satz ist richtig?', tr:{ru:'Какое предложение правильное?',en:'Which sentence is correct?'}, opts:['She often plays tennis.','She plays often tennis.','Often plays she tennis.'], a:0, h:'exWordOrder', pts:1},
     {t:'mc', q:'Welcher Satz ist richtig? (Achtung: to be!)', tr:{ru:'Какое предложение правильное? (Внимание: to be!)',en:'Which sentence is correct? (Careful: to be!)'}, opts:['He is never late.','He never is late.','Never he is late.'], a:0, h:'exWordOrder', pts:1},
-    {t:'order', q:'Ort vor Zeit! Bringe die Satzteile in die richtige Reihenfolge:', tr:{ru:'Место перед временем! Поставь части в правильном порядке:',en:'Place before time! Put the parts in the right order:'}, items:['We','play','football','in the park','on Saturdays.'], h:'exWordOrder', pts:2},
+    {t:'order', q:'Ort vor Zeit! Bringe die Satzteile in die richtige Reihenfolge:', tr:{ru:'Место перед временем! Поставь части в правильном порядке:',en:'Place before time! Put the parts in the right order:'}, items:['We','play','soccer','in the park','on Saturdays.'], h:'exWordOrder', pts:2},
     {t:'mc', q:'Welcher Satz ist richtig?', tr:{ru:'Какое предложение правильное?',en:'Which sentence is correct?'}, opts:["I go to school at eight o'clock.","I go at eight o'clock to school.","I at eight o'clock go to school."], a:0, h:'exWordOrder', pts:1},
     {t:'match', q:'Verbinde die Häufigkeitsadverbien mit der deutschen Bedeutung:', tr:{ru:'Соедини наречия частоты с немецким переводом:',en:'Match the adverbs of frequency with the German meaning:'},
       pairs:[['always','immer'],['usually','normalerweise'],['often','oft'],['sometimes','manchmal'],['never','nie']], h:'exWordOrder', pts:5},
@@ -2955,9 +2955,9 @@ addTests([
   desc:{de:'Schulsachen, Fächer und Sätze für den Englischunterricht',ru:'Школьные вещи, предметы и фразы для урока английского',en:'School things, subjects and phrases for the English lesson'},
   qs:[
     {t:'match', q:'Verbinde die Schulsachen mit der deutschen Bedeutung:', tr:{ru:'Соедини школьные вещи с немецким переводом:',en:'Match the school things with the German meaning:'},
-      pairs:[['pencil case','Federmäppchen'],['rubber','Radiergummi'],['ruler','Lineal'],['exercise book','Heft'],['glue stick','Klebestift']], h:'exSchool', pts:5},
+      pairs:[['pencil case','Federmäppchen'],['eraser','Radiergummi'],['ruler','Lineal'],['exercise book','Heft'],['glue stick','Klebestift']], h:'exSchool', pts:5},
     {t:'match', q:'Verbinde die Schulwörter mit der deutschen Bedeutung:', tr:{ru:'Соедини школьные слова с немецким переводом:',en:'Match the school words with the German meaning:'},
-      pairs:[['timetable','Stundenplan'],['break','Pause'],['homework','Hausaufgaben'],['lesson','Unterrichtsstunde'],['subject','Schulfach']], h:'exSchool', pts:5},
+      pairs:[['schedule','Stundenplan'],['break','Pause'],['homework','Hausaufgaben'],['lesson','Unterrichtsstunde'],['subject','Schulfach']], h:'exSchool', pts:5},
     {t:'mc', q:'Du hast etwas nicht verstanden. Was sagst du?', tr:{ru:'Ты что-то не понял. Что ты скажешь?',en:'You did not understand something. What do you say?'}, opts:['Can you say that again, please?','Can I go to the toilet, please?',"What's for homework?"], a:0, h:'exSchool', pts:1},
     {t:'mc', q:'Wie fragst du: „Darf ich bitte das Fenster öffnen?“', tr:{ru:'Как спросить: «Можно открыть окно?»',en:'How do you ask: “Darf ich bitte das Fenster öffnen?”'}, opts:['Can I open the window, please?','Can you close the window, please?','Open I the window, please?'], a:0, h:'exSchool', pts:1},
     {t:'mc', q:'Was bedeutet „Sorry, I’m late.“?', tr:{ru:'Что значит „Sorry, I’m late.“?',en:'What does “Sorry, I’m late.” mean?'}, opts:['Entschuldigung, ich bin zu spät.','Entschuldigung, ich bin müde.','Entschuldigung, ich habe mein Heft vergessen.'], a:0, h:'exSchool', pts:1},
@@ -2983,7 +2983,7 @@ addTests([
     {t:'text', q:'Wie heißt „Zwillinge“ auf Englisch? (ein Wort)', tr:{ru:'Как по-английски «близнецы»? (одно слово)',en:'What is “Zwillinge” in English? (one word)'}, a:['twins'], h:'exFamily', pts:1},
     {t:'mc', q:'Wie stellst du deinen Freund vor?', tr:{ru:'Как представить своего друга?',en:'How do you introduce your friend?'}, opts:['This is my friend Ben.','That my friend Ben.','He my friend is Ben.'], a:0, h:'exFamily', pts:1},
     {t:'tf', q:'Richtig oder falsch?\nDas englische Wort „parents“ bedeutet „Verwandte“.', tr:{ru:'Верно или неверно? Английское слово «parents» значит «родственники».',en:'True or false? The English word “parents” means “Verwandte” (relatives).'}, a:false, h:'exFamily', pts:1},
-    {t:'mc', q:'Was ist ein „neighbour“?', tr:{ru:'Кто такой «neighbour»?',en:'What is a “neighbour”?'}, opts:['ein Nachbar','ein Mitschüler','ein Verwandter'], a:0, h:'exFamily', pts:1},
+    {t:'mc', q:'Was ist ein „neighbor“?', tr:{ru:'Кто такой «neighbor»?',en:'What is a “neighbor”?'}, opts:['ein Nachbar','ein Mitschüler','ein Verwandter'], a:0, h:'exFamily', pts:1},
   ]},
 
 { id:'ex5-numbers', grade:5, subject:'english', icon:'🔢',
@@ -3000,7 +3000,7 @@ addTests([
       pairs:[['first','1st'],['second','2nd'],['third','3rd'],['fifth','5th']], h:'exNumbers', pts:4},
     {t:'text', q:'Schreibe die Ordnungszahl zu „two“ als Wort (der/die zweite):', tr:{ru:'Напиши словом порядковое числительное от «two» (второй):',en:'Write the ordinal number of “two” as a word:'}, a:['second','the second'], h:'exNumbers', pts:1},
     {t:'mc', q:'Wie schreibt man „21st“ als Wort?', tr:{ru:'Как написать «21st» словами?',en:'How do you write “21st” in words?'}, opts:['twenty-first','twenty-oneth','twentieth-one'], a:0, h:'exNumbers', pts:1},
-    {t:'mc', q:'Welche Ordnungszahl ist richtig geschrieben? (9.)', tr:{ru:'Какое порядковое числительное написано правильно? (9-й)',en:'Which ordinal number is spelt correctly? (9th)'}, opts:['ninth','nineth','nint'], a:0, h:'exNumbers', pts:1},
+    {t:'mc', q:'Welche Ordnungszahl ist richtig geschrieben? (9.)', tr:{ru:'Какое порядковое числительное написано правильно? (9-й)',en:'Which ordinal number is spelled correctly? (9th)'}, opts:['ninth','nineth','nint'], a:0, h:'exNumbers', pts:1},
     {t:'num', q:'Rechne und schreibe das Ergebnis als Zahl:\ntwenty + sixty = ?', tr:{ru:'Посчитай и запиши ответ числом: twenty + sixty = ?',en:'Calculate and write the answer as a number: twenty + sixty = ?'}, a:80, h:'exNumbers', pts:1},
     {t:'mc', q:'Setze ein: „My birthday is on the ___ of March.“ (3. März)', tr:{ru:'Вставь: „My birthday is on the ___ of March.“ (3 марта)',en:'Fill in: “My birthday is on the ___ of March.” (3rd March)'}, opts:['third','three','threeth'], a:0, h:'exNumbers', pts:1},
   ]},
@@ -3032,21 +3032,21 @@ addTests([
   } },
 
 { id:'ex5-clothes', grade:5, subject:'english', icon:'👕',
-  title:{de:'Colours & clothes',ru:'Цвета и одежда',en:'Colours & clothes'},
-  desc:{de:'Was hast du an? Farben und Kleidung',ru:'Что на тебе надето? Цвета и одежда',en:'What are you wearing? Colours and clothes'},
+  title:{de:'Colors & clothes',ru:'Цвета и одежда',en:'Colors & clothes'},
+  desc:{de:'Was hast du an? Farben und Kleidung',ru:'Что на тебе надето? Цвета и одежда',en:'What are you wearing? Colors and clothes'},
   qs:[
     {t:'match', q:'Verbinde die Kleidungsstücke mit der deutschen Bedeutung:', tr:{ru:'Соедини одежду с немецким переводом:',en:'Match the clothes with the German meaning:'},
-      pairs:[['trousers','Hose'],['skirt','Rock'],['shirt','Hemd'],['coat','Mantel'],['jumper','Pullover']], h:'exClothes', pts:5},
-    {t:'match', q:'Verbinde die Farben mit der deutschen Bedeutung:', tr:{ru:'Соедини цвета с немецким переводом:',en:'Match the colours with the German meaning:'},
-      pairs:[['purple','lila'],['grey','grau'],['brown','braun'],['pink','rosa'],['white','weiß']], h:'exClothes', pts:5},
+      pairs:[['pants','Hose'],['skirt','Rock'],['shirt','Hemd'],['coat','Mantel'],['sweater','Pullover']], h:'exClothes', pts:5},
+    {t:'match', q:'Verbinde die Farben mit der deutschen Bedeutung:', tr:{ru:'Соедини цвета с немецким переводом:',en:'Match the colors with the German meaning:'},
+      pairs:[['purple','lila'],['gray','grau'],['brown','braun'],['pink','rosa'],['white','weiß']], h:'exClothes', pts:5},
     {t:'mc', q:'What do you wear on your head?', tr:{ru:'Что носят на голове?',en:'What do you wear on your head?'}, opts:['a cap','socks','gloves'], a:0, h:'exClothes', pts:1},
     {t:'mc', q:'What do you wear on your hands in winter?', tr:{ru:'Что носят на руках зимой?',en:'What do you wear on your hands in winter?'}, opts:['gloves','boots','a scarf'], a:0, h:'exClothes', pts:1},
     {t:'mc', q:'It’s very cold today. Put on your ___.', tr:{ru:'Сегодня очень холодно. Надень ___.',en:'It’s very cold today. Put on your ___.'}, opts:['coat','shorts','T-shirt'], a:0, h:'exClothes', pts:1},
-    {t:'mc', q:'Welcher Satz ist richtig?', tr:{ru:'Какое предложение правильное?',en:'Which sentence is correct?'}, opts:['My trousers are blue.','My trousers is blue.','My trouser is blue.'], a:0, h:'exClothes', pts:1},
-    {t:'mc', q:'Which colour do you get when you mix blue and yellow?', tr:{ru:'Какой цвет получится, если смешать синий и жёлтый?',en:'Which colour do you get when you mix blue and yellow?'}, opts:['green','orange','purple'], a:0, h:'exClothes', pts:1},
+    {t:'mc', q:'Welcher Satz ist richtig?', tr:{ru:'Какое предложение правильное?',en:'Which sentence is correct?'}, opts:['My pants are blue.','My pants is blue.','My trouser is blue.'], a:0, h:'exClothes', pts:1},
+    {t:'mc', q:'Which color do you get when you mix blue and yellow?', tr:{ru:'Какой цвет получится, если смешать синий и жёлтый?',en:'Which color do you get when you mix blue and yellow?'}, opts:['green','orange','purple'], a:0, h:'exClothes', pts:1},
     {t:'text', q:'Wie heißt „das Kleid“ auf Englisch? (ein Wort)', tr:{ru:'Как по-английски «платье»? (одно слово)',en:'What is “das Kleid” in English? (one word)'}, a:['dress','a dress','the dress'], h:'exClothes', pts:1},
-    {t:'mc', q:'„She is wearing a red jumper.“ – Was trägt sie?', tr:{ru:'„She is wearing a red jumper.“ – Что на ней надето?',en:'“She is wearing a red jumper.” – What is she wearing?'}, opts:['einen roten Pullover','eine rote Mütze','einen roten Rock'], a:0, h:'exClothes', pts:1},
-    {t:'order', q:'Bringe die Satzteile in die richtige Reihenfolge:', tr:{ru:'Поставь части предложения в правильном порядке:',en:'Put the parts in the right order:'}, items:['Today','I','am wearing','my new','trainers.'], h:'exClothes', pts:2},
+    {t:'mc', q:'„She is wearing a red sweater.“ – Was trägt sie?', tr:{ru:'„She is wearing a red sweater.“ – Что на ней надето?',en:'“She is wearing a red sweater.” – What is she wearing?'}, opts:['einen roten Pullover','eine rote Mütze','einen roten Rock'], a:0, h:'exClothes', pts:1},
+    {t:'order', q:'Bringe die Satzteile in die richtige Reihenfolge:', tr:{ru:'Поставь части предложения в правильном порядке:',en:'Put the parts in the right order:'}, items:['Today','I','am wearing','my new','sneakers.'], h:'exClothes', pts:2},
   ]},
 
 { id:'ex5-house', grade:5, subject:'english', icon:'🏠',
@@ -3064,7 +3064,7 @@ addTests([
     {t:'mc', q:'Was bedeutet „cooker“?', tr:{ru:'Что значит «cooker»?',en:'What does “cooker” mean?'}, opts:['Herd','Koch','Küche'], a:0, h:'exHouse', pts:1},
     {t:'text', q:'Wie heißt „das Fenster“ auf Englisch? (ein Wort)', tr:{ru:'Как по-английски «окно»? (одно слово)',en:'What is “das Fenster” in English? (one word)'}, a:['window','a window','the window'], h:'exHouse', pts:1},
     {t:'mc', q:'Was bedeutet „upstairs“?', tr:{ru:'Что значит «upstairs»?',en:'What does “upstairs” mean?'}, opts:['oben (im Obergeschoss)','unten (im Erdgeschoss)','draußen'], a:0, h:'exHouse', pts:1},
-    {t:'tf', q:'Richtig oder falsch?\nDas englische Wort „flat“ bedeutet „Wohnung“.', tr:{ru:'Верно или неверно? Английское слово «flat» значит «квартира».',en:'True or false? The English word “flat” means “Wohnung” (apartment).'}, a:true, h:'exHouse', pts:1},
+    {t:'tf', q:'Richtig oder falsch?\nDas englische Wort „apartment“ bedeutet „Wohnung“.', tr:{ru:'Верно или неверно? Английское слово «apartment» значит «квартира».',en:'True or false? The English word “apartment” means “Wohnung” (apartment).'}, a:true, h:'exHouse', pts:1},
   ]},
 
 { id:'ex5-hobbies', grade:5, subject:'english', icon:'⚽',
@@ -3073,7 +3073,7 @@ addTests([
   qs:[
     {t:'match', q:'Verbinde die Hobbys mit der deutschen Bedeutung:', tr:{ru:'Соедини хобби с немецким переводом:',en:'Match the hobbies with the German meaning:'},
       pairs:[['swimming','Schwimmen'],['riding','Reiten'],['drawing','Zeichnen'],['cycling','Radfahren'],['dancing','Tanzen']], h:'exHobbies', pts:5},
-    {t:'mc', q:'play, go oder do? „I ___ football.“', tr:{ru:'play, go или do? „I ___ football.“',en:'play, go or do? “I ___ football.”'}, opts:['play','go','do'], a:0, h:'exHobbies', pts:1},
+    {t:'mc', q:'play, go oder do? „I ___ soccer.“', tr:{ru:'play, go или do? „I ___ soccer.“',en:'play, go or do? “I ___ soccer.”'}, opts:['play','go','do'], a:0, h:'exHobbies', pts:1},
     {t:'mc', q:'play, go oder do? „We ___ swimming on Fridays.“', tr:{ru:'play, go или do? „We ___ swimming on Fridays.“',en:'play, go or do? “We ___ swimming on Fridays.”'}, opts:['go','play','do'], a:0, h:'exHobbies', pts:1},
     {t:'mc', q:'play, go oder do? „My sister and I ___ judo.“', tr:{ru:'play, go или do? „My sister and I ___ judo.“',en:'play, go or do? “My sister and I ___ judo.”'}, opts:['do','play','go'], a:0, h:'exHobbies', pts:1},
     {t:'mc', q:'Welcher Satz ist richtig?', tr:{ru:'Какое предложение правильное?',en:'Which sentence is correct?'}, opts:['I play the guitar.','I play on the guitar.','I make guitar.'], a:0, h:'exHobbies', pts:1},
@@ -3095,7 +3095,7 @@ addTests([
       pairs:[['breakfast','Frühstück'],['lunch','Mittagessen'],['dinner','Abendessen'],['juice','Saft']], h:'exFood', pts:4},
     {t:'mc', q:'Which one is a fruit?', tr:{ru:'Что из этого фрукт (или ягода)?',en:'Which one is a fruit?'}, opts:['strawberry','carrot','potato'], a:0, h:'exFood', pts:1},
     {t:'mc', q:'Which one is a vegetable?', tr:{ru:'Что из этого овощ?',en:'Which one is a vegetable?'}, opts:['carrot','pear','cake'], a:0, h:'exFood', pts:1},
-    {t:'mc', q:'Im Laden: Wie fragst du „Was kostet das?“', tr:{ru:'В магазине: как спросить «Сколько это стоит?»',en:'In a shop: how do you ask for the price?'}, opts:['How much is it?','How many is it?','What costs it?'], a:0, h:'exFood', pts:1},
+    {t:'mc', q:'Im Laden: Wie fragst du „Was kostet das?“', tr:{ru:'В магазине: как спросить «Сколько это стоит?»',en:'In a store: how do you ask for the price?'}, opts:['How much is it?','How many is it?','What costs it?'], a:0, h:'exFood', pts:1},
     {t:'mc', q:'Wann sagt man „Here you are.“?', tr:{ru:'Когда говорят „Here you are.“?',en:'When do you say “Here you are.”?'}, opts:['wenn man jemandem etwas gibt','wenn man sich verabschiedet','wenn man etwas nicht versteht'], a:0, h:'exFood', pts:1},
     {t:'mc', q:'Welcher Satz ist höflich, wenn du etwas bestellst?', tr:{ru:'Какое предложение звучит вежливо, когда ты заказываешь?',en:'Which sentence is polite when you order something?'}, opts:["I'd like an ice cream, please.",'I want an ice cream now.','Give me an ice cream.'], a:0, h:'exFood', pts:1},
     {t:'mc', q:'Was bedeutet „I’m thirsty.“?', tr:{ru:'Что значит „I’m thirsty.“?',en:'What does “I’m thirsty.” mean?'}, opts:['Ich habe Durst.','Ich habe Hunger.','Ich bin satt.'], a:0, h:'exFood', pts:1},
@@ -3131,13 +3131,13 @@ addTests([
   qs:[
     {t:'order', q:'Bringe die Wochentage in die richtige Reihenfolge:', tr:{ru:'Поставь дни недели в правильном порядке:',en:'Put the weekdays in the right order:'}, items:['Monday','Tuesday','Wednesday','Thursday','Friday'], h:'exWeather', pts:2},
     {t:'match', q:'Verbinde die Jahreszeiten mit der deutschen Bedeutung:', tr:{ru:'Соедини времена года с немецким переводом:',en:'Match the seasons with the German meaning:'},
-      pairs:[['spring','Frühling'],['summer','Sommer'],['autumn','Herbst'],['winter','Winter']], h:'exWeather', pts:4},
+      pairs:[['spring','Frühling'],['summer','Sommer'],['fall','Herbst'],['winter','Winter']], h:'exWeather', pts:4},
     {t:'mc', q:'Which month comes after March?', tr:{ru:'Какой месяц идёт после марта?',en:'Which month comes after March?'}, opts:['April','May','February'], a:0, h:'exWeather', pts:1},
     {t:'mc', q:'Which is the first month of the year?', tr:{ru:'Какой месяц первый в году?',en:'Which is the first month of the year?'}, opts:['January','June','July'], a:0, h:'exWeather', pts:1},
     {t:'match', q:'Verbinde die Wetterwörter mit der deutschen Bedeutung:', tr:{ru:'Соедини слова о погоде с немецким переводом:',en:'Match the weather words with the German meaning:'},
       pairs:[['sunny','sonnig'],['rainy','regnerisch'],['cloudy','bewölkt'],['windy','windig'],['foggy','neblig']], h:'exWeather', pts:5},
     {t:'mc', q:'„What’s the weather like?“ – Welche Antwort passt?', tr:{ru:'„What’s the weather like?“ – какой ответ подходит?',en:'“What’s the weather like?” – which answer fits?'}, opts:["It's raining.","It's Monday.","It's half past two."], a:0, h:'exWeather', pts:1},
-    {t:'mc', q:'Welches Wort ist richtig geschrieben?', tr:{ru:'Какое слово написано правильно?',en:'Which word is spelt correctly?'}, opts:['Wednesday','Wensday','Wednesdey'], a:0, h:'exWeather', pts:1},
+    {t:'mc', q:'Welches Wort ist richtig geschrieben?', tr:{ru:'Какое слово написано правильно?',en:'Which word is spelled correctly?'}, opts:['Wednesday','Wensday','Wednesdey'], a:0, h:'exWeather', pts:1},
     {t:'text', q:'Welcher Tag kommt nach Friday? (auf Englisch)', tr:{ru:'Какой день идёт после Friday? (по-английски)',en:'Which day comes after Friday?'}, a:['Saturday'], h:'exWeather', pts:1},
     {t:'mc', q:'Christmas is in ___.', tr:{ru:'Рождество (в Германии и Англии) – в ___.',en:'Christmas is in ___.'}, opts:['December','October','August'], a:0, h:'exWeather', pts:1},
     {t:'tf', q:'Richtig oder falsch?\nWochentage und Monate schreibt man im Englischen immer groß.', tr:{ru:'Верно или неверно? Дни недели и месяцы в английском всегда пишутся с большой буквы.',en:'True or false? Days and months always have a capital letter in English.'}, a:true, h:'exWeather', pts:1},
@@ -3168,17 +3168,17 @@ addTests([
   desc:{de:'Ein Lesetext über einen Jungen und seinen Hund',ru:'Текст о мальчике и его собаке',en:'A reading text about a boy and his dog'},
   reading:{title:'Max and Rocky',
     text:`Hi! I'm Max. I'm eleven and I live in a small house in Leeds. We have got a dog. His name is Rocky. He is three years old and he is brown and white. Rocky is very friendly, but he is sometimes loud.
-Every morning I get up at half past six and take Rocky for a walk in the park. He loves his red ball. After school I feed him. He eats dog food, but his favourite food is cheese!
-My sister Emma has got a pet, too. It is a grey rabbit. Its name is Coco and it lives in the garden. Rocky and Coco are good friends. On Sundays we all play in the garden together.`},
+Every morning I get up at half past six and take Rocky for a walk in the park. He loves his red ball. After school I feed him. He eats dog food, but his favorite food is cheese!
+My sister Emma has got a pet, too. It is a gray rabbit. Its name is Coco and it lives in the garden. Rocky and Coco are good friends. On Sundays we all play in the garden together.`},
   qs:[
     {t:'num', q:'How old is Rocky?', tr:{ru:'Сколько лет Рокки?',en:'How old is Rocky?'}, a:3, h:'exReading', pts:1},
     {t:'mc', q:'Where does Max live?', tr:{ru:'Где живёт Макс?',en:'Where does Max live?'}, opts:['in Leeds','in London','in Paderborn'], a:0, h:'exReading', pts:1},
-    {t:'mc', q:'What colour is Rocky?', tr:{ru:'Какого цвета Рокки?',en:'What colour is Rocky?'}, opts:['brown and white','black and white','grey'], a:0, h:'exReading', pts:1},
+    {t:'mc', q:'What color is Rocky?', tr:{ru:'Какого цвета Рокки?',en:'What color is Rocky?'}, opts:['brown and white','black and white','gray'], a:0, h:'exReading', pts:1},
     {t:'mc', q:'When does Max get up?', tr:{ru:'Когда Макс встаёт?',en:'When does Max get up?'}, opts:['at half past six','at half past seven',"at six o'clock"], a:0, h:'exReading', pts:1},
-    {t:'mc', q:'What is Rocky’s favourite food?', tr:{ru:'Какая у Рокки любимая еда?',en:'What is Rocky’s favourite food?'}, opts:['cheese','dog food','carrots'], a:0, h:'exReading', pts:1},
+    {t:'mc', q:'What is Rocky’s favorite food?', tr:{ru:'Какая у Рокки любимая еда?',en:'What is Rocky’s favorite food?'}, opts:['cheese','dog food','carrots'], a:0, h:'exReading', pts:1},
     {t:'tf', q:'True or false?\n„Emma’s pet is a cat.“', tr:{ru:'Верно или неверно? «Питомец Эммы – кошка.»',en:'True or false? “Emma’s pet is a cat.”'}, a:false, h:'exReading', pts:1},
     {t:'mc', q:'Where does Coco live?', tr:{ru:'Где живёт Коко?',en:'Where does Coco live?'}, opts:['in the garden','in the kitchen','in the park'], a:0, h:'exReading', pts:1},
-    {t:'mc', q:'What does Max do after school?', tr:{ru:'Что Макс делает после школы?',en:'What does Max do after school?'}, opts:['He feeds Rocky.','He plays football.','He visits his grandma.'], a:0, h:'exReading', pts:1},
+    {t:'mc', q:'What does Max do after school?', tr:{ru:'Что Макс делает после школы?',en:'What does Max do after school?'}, opts:['He feeds Rocky.','He plays soccer.','He visits his grandma.'], a:0, h:'exReading', pts:1},
     {t:'tf', q:'True or false?\n„Rocky is always quiet.“', tr:{ru:'Верно или неверно? «Рокки всегда тихий.»',en:'True or false? “Rocky is always quiet.”'}, a:false, h:'exReading', pts:1},
     {t:'mc', q:'What do they do on Sundays?', tr:{ru:'Что они делают по воскресеньям?',en:'What do they do on Sundays?'}, opts:['They play in the garden.','They go to school.','They go swimming.'], a:0, h:'exReading', pts:1},
   ]},
@@ -3189,7 +3189,7 @@ My sister Emma has got a pet, too. It is a grey rabbit. Its name is Coco and it 
   reading:{title:'At the Market',
     text:`It is Saturday morning. Lily and her brother Sam are at the market in Brighton with their dad. The sun is shining and it is warm.
 Dad is buying apples and tomatoes. There are a lot of stalls with fruit, vegetables, cheese and bread. Sam is hungry. He wants a cheese sandwich. It is two pounds. Lily doesn't want a sandwich. She is drinking orange juice.
-After the market they usually go to the beach. Lily loves swimming, but Sam can't swim. He always plays football on the beach. Today they can't go, because they must visit their grandparents at twelve o'clock. Grandma is making pizza for lunch. Lily and Sam are happy – they love Grandma's pizza!`},
+After the market they usually go to the beach. Lily loves swimming, but Sam can't swim. He always plays soccer on the beach. Today they can't go, because they must visit their grandparents at twelve o'clock. Grandma is making pizza for lunch. Lily and Sam are happy – they love Grandma's pizza!`},
   qs:[
     {t:'mc', q:'What day is it?', tr:{ru:'Какой сегодня день?',en:'What day is it?'}, opts:['Saturday','Sunday','Friday'], a:0, h:'exReading', pts:1},
     {t:'mc', q:'Where are Lily and Sam?', tr:{ru:'Где находятся Лили и Сэм?',en:'Where are Lily and Sam?'}, opts:['at the market','at the beach','at school'], a:0, h:'exReading', pts:1},
@@ -3198,7 +3198,7 @@ After the market they usually go to the beach. Lily loves swimming, but Sam can'
     {t:'num', q:'How much is the cheese sandwich?', tr:{ru:'Сколько стоит бутерброд с сыром (в фунтах)?',en:'How much is the cheese sandwich?'}, a:2, unit:'pounds', h:'exReading', pts:1},
     {t:'mc', q:'What is Lily drinking?', tr:{ru:'Что пьёт Лили?',en:'What is Lily drinking?'}, opts:['orange juice','apple juice','water'], a:0, h:'exReading', pts:1},
     {t:'tf', q:'True or false?\n„Sam can swim.“', tr:{ru:'Верно или неверно? «Сэм умеет плавать.»',en:'True or false? “Sam can swim.”'}, a:false, h:'exReading', pts:1},
-    {t:'mc', q:'What does Sam always do on the beach?', tr:{ru:'Что Сэм всегда делает на пляже?',en:'What does Sam always do on the beach?'}, opts:['He plays football.','He swims.','He eats a sandwich.'], a:0, h:'exReading', pts:1},
+    {t:'mc', q:'What does Sam always do on the beach?', tr:{ru:'Что Сэм всегда делает на пляже?',en:'What does Sam always do on the beach?'}, opts:['He plays soccer.','He swims.','He eats a sandwich.'], a:0, h:'exReading', pts:1},
     {t:'mc', q:'Why can’t they go to the beach today?', tr:{ru:'Почему сегодня они не могут пойти на пляж?',en:'Why can’t they go to the beach today?'}, opts:['They must visit their grandparents.','It is raining.','Dad is tired.'], a:0, h:'exReading', pts:1},
     {t:'mc', q:'What is Grandma making for lunch?', tr:{ru:'Что бабушка готовит на обед?',en:'What is Grandma making for lunch?'}, opts:['pizza','sandwiches','pancakes'], a:0, h:'exReading', pts:1},
   ]},
@@ -3219,7 +3219,7 @@ We came home at nine o'clock. I was tired but happy. It was a great day.`},
     {t:'num', q:'How many sandwiches did the writer eat?', tr:{ru:'Сколько бутербродов съел автор?',en:'How many sandwiches did the writer eat?'}, a:2, h:'exReading', pts:1},
     {t:'tf', q:'True or false?\n„They had lunch in a restaurant.“', tr:{ru:'Верно или неверно? «Они обедали в ресторане.»',en:'True or false? “They had lunch in a restaurant.”'}, a:false, h:'exReading', pts:1},
     {t:'mc', q:'What did Ali buy?', tr:{ru:'Что купил Али?',en:'What did Ali buy?'}, opts:['a small red bus','a small red boat','a sandwich'], a:0, h:'exReading', pts:1},
-    {t:'mc', q:'Why didn’t the writer buy anything?', tr:{ru:'Почему автор ничего не купил?',en:'Why didn’t the writer buy anything?'}, opts:['The money was at home.','The shops were closed.','There was no time.'], a:0, h:'exReading', pts:1},
+    {t:'mc', q:'Why didn’t the writer buy anything?', tr:{ru:'Почему автор ничего не купил?',en:'Why didn’t the writer buy anything?'}, opts:['The money was at home.','The stores were closed.','There was no time.'], a:0, h:'exReading', pts:1},
     {t:'tf', q:'True or false?\n„They came home at seven o’clock.“', tr:{ru:'Верно или неверно? «Они вернулись домой в семь часов.»',en:'True or false? “They came home at seven o’clock.”'}, a:false, h:'exReading', pts:1},
     {t:'mc', q:'How did the writer feel in the evening?', tr:{ru:'Как чувствовал себя автор вечером?',en:'How did the writer feel in the evening?'}, opts:['tired but happy','sad and hungry','angry'], a:0, h:'exReading', pts:1},
   ]},
@@ -3229,7 +3229,7 @@ We came home at nine o'clock. I was tired but happy. It was a great day.`},
   title:{de:'Simple Past: played, watched & was/were',ru:'Simple Past: played, watched и was/were',en:'Simple past: played, watched & was/were'},
   desc:{de:'Regelmäßige Verben mit -ed und die Vergangenheit von to be',ru:'Правильные глаголы на -ed и прошедшее время to be',en:'Regular verbs with -ed and the past of to be'},
   qs:[
-    {t:'mc', q:'Setze ein: „Yesterday I ___ football.“', tr:{ru:'Вставь: „Yesterday I ___ football.“',en:'Fill in: “Yesterday I ___ football.”'}, opts:['played','play','plays'], a:0, h:'exPastReg', pts:1},
+    {t:'mc', q:'Setze ein: „Yesterday I ___ soccer.“', tr:{ru:'Вставь: „Yesterday I ___ soccer.“',en:'Fill in: “Yesterday I ___ soccer.”'}, opts:['played','play','plays'], a:0, h:'exPastReg', pts:1},
     {t:'text', q:'Schreibe das simple past von „watch“:', tr:{ru:'Напиши simple past от «watch»:',en:'Write the simple past of “watch”:'}, a:['watched'], h:'exPastReg', pts:1},
     {t:'text', q:'Schreibe das simple past von „stop“:', tr:{ru:'Напиши simple past от «stop»:',en:'Write the simple past of “stop”:'}, a:['stopped'], h:'exPastReg', pts:1},
     {t:'mc', q:'Welche Form von „study“ ist richtig?', tr:{ru:'Какая форма от «study» правильная?',en:'Which form of “study” is correct?'}, opts:['studied','studyed','studdied'], a:0, h:'exPastReg', pts:1},
@@ -3240,7 +3240,7 @@ We came home at nine o'clock. I was tired but happy. It was a great day.`},
     {t:'mc', q:'Setze ein: „They ___ late for school last Monday.“', tr:{ru:'Вставь: „They ___ late for school last Monday.“',en:'Fill in: “They ___ late for school last Monday.”'}, opts:['were','was','are'], a:0, h:'exPastReg', pts:1},
     {t:'mc', q:'Welches Signalwort passt zum simple past?', tr:{ru:'Какое слово-сигнал подходит к simple past?',en:'Which signal word goes with the simple past?'}, opts:['yesterday','tomorrow','now','every day'], a:0, h:'exPastReg', pts:1},
     {t:'tf', q:'Richtig oder falsch?\nIm simple past bekommt das Verb bei he/she/it ein zusätzliches -s.', tr:{ru:'Верно или неверно? В simple past у глагола с he/she/it появляется дополнительная -s.',en:'True or false? In the simple past the verb gets an extra -s with he/she/it.'}, a:false, h:'exPastReg', pts:1},
-    {t:'order', q:'Bringe die Satzteile in die richtige Reihenfolge:', tr:{ru:'Поставь части предложения в правильном порядке:',en:'Put the parts in the right order:'}, items:['We','watched','a film','last night.'], h:'exPastReg', pts:2},
+    {t:'order', q:'Bringe die Satzteile in die richtige Reihenfolge:', tr:{ru:'Поставь части предложения в правильном порядке:',en:'Put the parts in the right order:'}, items:['We','watched','a movie','last night.'], h:'exPastReg', pts:2},
   ]},
 
 { id:'ex6-past-irregular', grade:6, subject:'english', icon:'🌀',
@@ -3252,7 +3252,7 @@ We came home at nine o'clock. I was tired but happy. It was a great day.`},
     {t:'match', q:'Verbinde die Grundform mit dem simple past:', tr:{ru:'Соедини начальную форму с simple past:',en:'Match the base form with the simple past:'},
       pairs:[['buy','bought'],['take','took'],['make','made'],['write','wrote'],['give','gave']], h:'exPastIrr', pts:5},
     {t:'mc', q:'Setze ein: „Last summer we ___ to Spain.“', tr:{ru:'Вставь: „Last summer we ___ to Spain.“',en:'Fill in: “Last summer we ___ to Spain.”'}, opts:['went','goed','go'], a:0, h:'exPastIrr', pts:1},
-    {t:'mc', q:'Setze ein: „I ___ a great film yesterday.“', tr:{ru:'Вставь: „I ___ a great film yesterday.“',en:'Fill in: “I ___ a great film yesterday.”'}, opts:['saw','seed','see'], a:0, h:'exPastIrr', pts:1},
+    {t:'mc', q:'Setze ein: „I ___ a great movie yesterday.“', tr:{ru:'Вставь: „I ___ a great movie yesterday.“',en:'Fill in: “I ___ a great movie yesterday.”'}, opts:['saw','seed','see'], a:0, h:'exPastIrr', pts:1},
     {t:'text', q:'Schreibe das simple past von „run“:', tr:{ru:'Напиши simple past от «run»:',en:'Write the simple past of “run”:'}, a:['ran'], h:'exPastIrr', pts:1},
     {t:'text', q:'Schreibe das simple past von „find“:', tr:{ru:'Напиши simple past от «find»:',en:'Write the simple past of “find”:'}, a:['found'], h:'exPastIrr', pts:1},
     {t:'mc', q:'Setze ein: „We ___ pizza for dinner last night.“', tr:{ru:'Вставь: „We ___ pizza for dinner last night.“',en:'Fill in: “We ___ pizza for dinner last night.”'}, opts:['ate','eated','eat'], a:0, h:'exPastIrr', pts:1},
@@ -3267,14 +3267,14 @@ We came home at nine o'clock. I was tired but happy. It was a great day.`},
   desc:{de:'Fragen, Verneinung und Kurzantworten in der Vergangenheit',ru:'Вопросы, отрицание и краткие ответы в прошедшем времени',en:'Questions, negatives and short answers in the past'},
   qs:[
     {t:'mc', q:'Setze ein: „I ___ go to school yesterday. I was ill.“', tr:{ru:'Вставь: „I ___ go to school yesterday. I was ill.“',en:'Fill in: “I ___ go to school yesterday. I was ill.”'}, opts:["didn't","don't","wasn't"], a:0, h:'exPastDid', pts:1},
-    {t:'mc', q:'Setze ein: „She didn’t ___ the film.“', tr:{ru:'Вставь: „She didn’t ___ the film.“',en:'Fill in: “She didn’t ___ the film.”'}, opts:['like','liked','likes'], a:0, h:'exPastDid', pts:1},
+    {t:'mc', q:'Setze ein: „She didn’t ___ the movie.“', tr:{ru:'Вставь: „She didn’t ___ the movie.“',en:'Fill in: “She didn’t ___ the movie.”'}, opts:['like','liked','likes'], a:0, h:'exPastDid', pts:1},
     {t:'mc', q:'Setze ein: „___ you see Tom yesterday?“', tr:{ru:'Вставь: „___ you see Tom yesterday?“',en:'Fill in: “___ you see Tom yesterday?”'}, opts:['Did','Do','Were'], a:0, h:'exPastDid', pts:1},
-    {t:'mc', q:'Kurzantwort: „Did they play football?“ – „Yes, ___.“', tr:{ru:'Краткий ответ: „Did they play football?“ – „Yes, ___.“',en:'Short answer: “Did they play football?” – “Yes, ___.”'}, opts:['they did','they played','they do'], a:0, h:'exPastDid', pts:1},
+    {t:'mc', q:'Kurzantwort: „Did they play soccer?“ – „Yes, ___.“', tr:{ru:'Краткий ответ: „Did they play soccer?“ – „Yes, ___.“',en:'Short answer: “Did they play soccer?” – “Yes, ___.”'}, opts:['they did','they played','they do'], a:0, h:'exPastDid', pts:1},
     {t:'mc', q:'Kurzantwort: „Did Lisa call you?“ – „No, ___.“', tr:{ru:'Краткий ответ: „Did Lisa call you?“ – „No, ___.“',en:'Short answer: “Did Lisa call you?” – “No, ___.”'}, opts:["she didn't","she doesn't","she wasn't"], a:0, h:'exPastDid', pts:1},
     {t:'mc', q:'Verneine den Satz: „He went home.“', tr:{ru:'Сделай отрицание: „He went home.“',en:'Make the sentence negative: “He went home.”'}, opts:["He didn't go home.","He didn't went home.",'He not went home.'], a:0, h:'exPastDid', pts:1},
     {t:'mc', q:'Mache eine Frage: „She bought a book.“', tr:{ru:'Сделай вопрос: „She bought a book.“',en:'Make a question: “She bought a book.”'}, opts:['Did she buy a book?','Did she bought a book?','Bought she a book?'], a:0, h:'exPastDid', pts:1},
     {t:'mc', q:'Achtung, to be! Setze ein: „Where ___ you yesterday?“', tr:{ru:'Внимание, to be! Вставь: „Where ___ you yesterday?“',en:'Careful, to be! Fill in: “Where ___ you yesterday?”'}, opts:['were','did','was'], a:0, h:'exPastDid', pts:1},
-    {t:'mc', q:'Setze ein: „When ___ the film start last night?“', tr:{ru:'Вставь: „When ___ the film start last night?“',en:'Fill in: “When ___ the film start last night?”'}, opts:['did','was','do'], a:0, h:'exPastDid', pts:1},
+    {t:'mc', q:'Setze ein: „When ___ the movie start last night?“', tr:{ru:'Вставь: „When ___ the movie start last night?“',en:'Fill in: “When ___ the movie start last night?”'}, opts:['did','was','do'], a:0, h:'exPastDid', pts:1},
     {t:'tf', q:'Richtig oder falsch?\nNach „did“ und „didn’t“ steht das Verb immer in der Grundform.', tr:{ru:'Верно или неверно? После «did» и «didn’t» глагол всегда стоит в начальной форме.',en:'True or false? After “did” and “didn’t” the verb is always in the base form.'}, a:true, h:'exPastDid', pts:1},
     {t:'order', q:'Bilde eine Frage – bringe die Wörter in die richtige Reihenfolge:', tr:{ru:'Составь вопрос – поставь слова в правильном порядке:',en:'Make a question – put the words in the right order:'}, items:['What','did','you','do','last weekend?'], h:'exPastDid', pts:2},
     {t:'order', q:'Bringe die Satzteile in die richtige Reihenfolge:', tr:{ru:'Поставь части предложения в правильном порядке:',en:'Put the parts in the right order:'}, items:['We',"didn't",'go','to the cinema.'], h:'exPastDid', pts:2},
@@ -3310,7 +3310,7 @@ We came home at nine o'clock. I was tired but happy. It was a great day.`},
     {t:'text', q:'Schreibe den Komparativ von „happy“ (ein Wort):', tr:{ru:'Напиши сравнительную степень от «happy» (одно слово):',en:'Write the comparative of “happy” (one word):'}, a:['happier'], h:'exCompare', pts:1},
     {t:'text', q:'Schreibe den Komparativ von „small“ (ein Wort):', tr:{ru:'Напиши сравнительную степень от «small» (одно слово):',en:'Write the comparative of “small” (one word):'}, a:['smaller'], h:'exCompare', pts:1},
     {t:'mc', q:'Setze ein: „My sister is as tall ___ me.“', tr:{ru:'Вставь: „My sister is as tall ___ me.“',en:'Fill in: “My sister is as tall ___ me.”'}, opts:['as','than','like'], a:0, h:'exCompare', pts:1},
-    {t:'mc', q:'Setze ein: „Maths is easier ___ German.“', tr:{ru:'Вставь: „Maths is easier ___ German.“',en:'Fill in: “Maths is easier ___ German.”'}, opts:['than','as','then'], a:0, h:'exCompare', pts:1},
+    {t:'mc', q:'Setze ein: „Math is easier ___ German.“', tr:{ru:'Вставь: „Math is easier ___ German.“',en:'Fill in: “Math is easier ___ German.”'}, opts:['than','as','then'], a:0, h:'exCompare', pts:1},
     {t:'match', q:'Verbinde das Adjektiv mit dem Komparativ:', tr:{ru:'Соедини прилагательное со сравнительной степенью:',en:'Match the adjective with its comparative:'},
       pairs:[['hot','hotter'],['nice','nicer'],['easy','easier'],['bad','worse'],['expensive','more expensive']], h:'exCompare', pts:5},
     {t:'order', q:'Bringe die Satzteile in die richtige Reihenfolge:', tr:{ru:'Поставь части предложения в правильном порядке:',en:'Put the parts in the right order:'}, items:['An elephant','is','heavier','than','a mouse.'], h:'exCompare', pts:2},
@@ -3321,8 +3321,8 @@ We came home at nine o'clock. I was tired but happy. It was a great day.`},
   desc:{de:'Was war gerade im Gange? was/were + -ing',ru:'Что происходило в тот момент? was/were + -ing',en:'What was going on? was/were + -ing'},
   qs:[
     {t:'mc', q:'Setze ein: „At eight o’clock yesterday I ___ TV.“', tr:{ru:'Вставь: „At eight o’clock yesterday I ___ TV.“',en:'Fill in: “At eight o’clock yesterday I ___ TV.”'}, opts:['was watching','were watching','am watching'], a:0, h:'exPastProg', pts:1},
-    {t:'mc', q:'Setze ein: „They ___ football when it started to rain.“', tr:{ru:'Вставь: „They ___ football when it started to rain.“',en:'Fill in: “They ___ football when it started to rain.”'}, opts:['were playing','was playing','are playing'], a:0, h:'exPastProg', pts:1},
-    {t:'mc', q:'Setze ein: „While Mum ___, the phone rang.“', tr:{ru:'Вставь: „While Mum ___, the phone rang.“',en:'Fill in: “While Mum ___, the phone rang.”'}, opts:['was cooking','is cooking','were cooking'], a:0, h:'exPastProg', pts:1},
+    {t:'mc', q:'Setze ein: „They ___ soccer when it started to rain.“', tr:{ru:'Вставь: „They ___ soccer when it started to rain.“',en:'Fill in: “They ___ soccer when it started to rain.”'}, opts:['were playing','was playing','are playing'], a:0, h:'exPastProg', pts:1},
+    {t:'mc', q:'Setze ein: „While Mom ___, the phone rang.“', tr:{ru:'Вставь: „While Mom ___, the phone rang.“',en:'Fill in: “While Mom ___, the phone rang.”'}, opts:['was cooking','is cooking','were cooking'], a:0, h:'exPastProg', pts:1},
     {t:'mc', q:'Verneinung: „She ___ sleeping.“', tr:{ru:'Отрицание: „She ___ sleeping.“',en:'Negative: “She ___ sleeping.”'}, opts:["wasn't","weren't","didn't"], a:0, h:'exPastProg', pts:1},
     {t:'mc', q:'Frage: „___ you doing your homework at five o’clock?“', tr:{ru:'Вопрос: „___ you doing your homework at five o’clock?“',en:'Question: “___ you doing your homework at five o’clock?”'}, opts:['Were','Was','Did'], a:0, h:'exPastProg', pts:1},
     {t:'mc', q:'Kurzantwort: „Was he reading?“ – „Yes, ___.“', tr:{ru:'Краткий ответ: „Was he reading?“ – „Yes, ___.“',en:'Short answer: “Was he reading?” – “Yes, ___.”'}, opts:['he was','he did','he were'], a:0, h:'exPastProg', pts:1},

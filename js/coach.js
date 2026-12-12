@@ -177,7 +177,7 @@ function qHead(s, fallback){
 }
 function coachTr(){
   const s = cur(), box = $('#coTr'); if(!box || !s.tr) return;
-  box.innerHTML = box.innerHTML ? '' : `<div class="trans-box">${s.tr.ru?`<div class="tr-line">${FLAG.ru} ${escA(s.tr.ru)}</div>`:''}${s.tr.en?`<div class="tr-line">${FLAG.gb} ${escA(s.tr.en)}</div>`:''}</div>`;
+  box.innerHTML = box.innerHTML ? '' : `<div class="trans-box">${s.tr.ru?`<div class="tr-line">${FLAG.ru} ${escA(s.tr.ru)}</div>`:''}${s.tr.en?`<div class="tr-line">${FLAG.us} ${escA(s.tr.en)}</div>`:''}</div>`;
 }
 function initStep(s){
   if(s.t==='reveal') return {n:1};

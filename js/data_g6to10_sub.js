@@ -27,7 +27,7 @@ const TESTS_SUBJ_HIGH = [
     {t:'mc', q:'Warum sieht ein Stab im Wasser geknickt aus?', tr:{ru:'Почему палка в воде кажется сломанной?',en:'Why does a stick look bent in water?'}, opts:['wegen der Lichtbrechung','wegen der Schwerkraft','weil er wirklich bricht'], a:0, h:'phOptik', pts:1},
     {t:'mc', q:'Was macht eine Sammellinse mit dem Licht?', tr:{ru:'Что делает собирающая линза со светом?',en:'What does a converging lens do?'}, opts:['bündelt es im Brennpunkt','streut es überall hin','verschluckt es'], a:0, h:'phOptik', pts:1},
     {t:'mc', q:'Wann entsteht ein Schatten?', tr:{ru:'Когда возникает тень?',en:'When does a shadow appear?'}, opts:['Wenn ein Körper das Licht blockiert','Wenn es dunkel ist','Wenn Licht reflektiert wird'], a:0, h:'phOptik', pts:1},
-    {t:'mc', q:'Welche Farben ergeben zusammen weißes Licht?', tr:{ru:'Какие цвета вместе дают белый свет?',en:'Which colours together make white light?'}, opts:['alle Spektralfarben','nur Rot und Blau','Schwarz und Weiß'], a:0, h:'phOptik', pts:1},
+    {t:'mc', q:'Welche Farben ergeben zusammen weißes Licht?', tr:{ru:'Какие цвета вместе дают белый свет?',en:'Which colors together make white light?'}, opts:['alle Spektralfarben','nur Rot und Blau','Schwarz und Weiß'], a:0, h:'phOptik', pts:1},
     {t:'tf', q:'Richtig oder falsch?\n„Der Mond leuchtet selbst."', tr:{ru:'Верно ли: Луна светится сама?',en:'True or false: the moon shines by itself?'}, a:false, h:'phOptik', pts:1},
     {t:'mc', q:'Wie schnell ist Licht ungefähr?', tr:{ru:'Какова примерно скорость света?',en:'How fast is light approximately?'}, opts:['300.000 km pro Sekunde','300 km pro Stunde','1.000 km pro Sekunde'], a:0, h:'phOptik', pts:1},
   ]},

@@ -382,7 +382,7 @@ ru:`🇺🇦 Семья, местоимения и «Меня зовут …»
 en:`🇺🇦 Family, pronouns and "My name is …"
 
 Family (сім'я́ or роди́на):
-ма́ма – mum · та́то – dad · батьки́ – parents
+ма́ма – mom · та́то – dad · батьки́ – parents
 брат – brother · сестра́ – sister · син – son · до́нька – daughter
 бабу́ся – grandma · діду́сь – grandpa · дити́на – child · ді́ти – children
 
@@ -704,7 +704,7 @@ Months – Slavic names taken from nature, very different from Russian:
 7 ли́пень (lime tree – ли́па) · 8 се́рпень (sickle – серп, harvest time) · 9 ве́ресень
 10 жо́втень (yellow leaves – жо́втий) · 11 листопа́д (the leaves fall) · 12 гру́день
 
-Seasons (по́ри ро́ку): весна́ spring · лі́то summer · о́сінь autumn · зима́ winter
+Seasons (по́ри ро́ку): весна́ spring · лі́то summer · о́сінь fall · зима́ winter
 
 Saying the day:
 • Яки́й сього́дні день? – Сьогодні понеділок. (What day is it today? – Today is Monday.)
@@ -768,11 +768,11 @@ ru:`🇺🇦 Слова на каждый день: цвета, еда, школ
 ❗ Осторожно: «коли» – это «когда», а не русское «коли» (если).
 
 💡 Запомни: «цукор» звучит почти как немецкое «Zucker» – эти слова родственники!`,
-en:`🇺🇦 Everyday words: colours, food, school, question words
+en:`🇺🇦 Everyday words: colors, food, school, question words
 
-Colours (кольори́):
+Colors (кольори́):
 черво́ний red · си́ній blue · жо́втий yellow · зеле́ний green
-чо́рний black · бі́лий white · сі́рий grey · кори́чневий brown
+чо́рний black · бі́лий white · сі́рий gray · кори́чневий brown
 The flag of Ukraine is синьо-жовтий: blue and yellow.
 
 Food (ї́жа):
@@ -806,7 +806,7 @@ addLessons([
   ['ukFalse',    5, 'ukrainisch', 'Russisch ↔ Ukrainisch: falsche Freunde', 'Русский ↔ украинский: ложные друзья', 'Russian ↔ Ukrainian: false friends'],
   ['ukCases',    5, 'ukrainisch', 'Sieben Fälle und der Vokativ', 'Семь падежей и звательный падеж', 'Seven cases and the vocative'],
   ['ukDays',     5, 'ukrainisch', 'Wochentage, Monate, Jahreszeiten', 'Дни недели, месяцы, времена года', 'Days, months and seasons'],
-  ['ukWords',    5, 'ukrainisch', 'Alltagswörter: Farben, Essen, Schule, Fragewörter', 'Слова на каждый день: цвета, еда, школа, вопросы', 'Everyday words: colours, food, school, questions'],
+  ['ukWords',    5, 'ukrainisch', 'Alltagswörter: Farben, Essen, Schule, Fragewörter', 'Слова на каждый день: цвета, еда, школа, вопросы', 'Everyday words: colors, food, school, questions'],
 ]);
 
 addTests([
@@ -851,7 +851,7 @@ addTests([
     desc:{de:'Привіт, Дякую, Будь ласка, Як справи?', ru:'Привіт, Дякую, Будь ласка, Як справи?', en:'Привіт, Дякую, Будь ласка, Як справи?'},
     qs:[
     {t:'match', q:'Was bedeuten diese Wörter? Ordne zu:', tr:{ru:'Что значат эти слова? Соедини:',en:'What do these words mean? Match them:'}, pairs:[['Привіт!','Hallo!'],['Дякую!','Danke!'],['Будь ласка','Bitte'],['До побачення!','Auf Wiedersehen!']], h:'ukGreet', pts:4},
-    {t:'mc', q:'Es ist 7 Uhr früh. Wie begrüßt du deine Mutter?', tr:{ru:'Семь часов утра. Как ты поздороваешься с мамой?',en:'It is 7 o\'clock in the morning. How do you greet your mum?'}, opts:['Доброго ранку!','На добраніч!','Добрий вечір!','До побачення!'], a:0, h:'ukGreet', pts:1},
+    {t:'mc', q:'Es ist 7 Uhr früh. Wie begrüßt du deine Mutter?', tr:{ru:'Семь часов утра. Как ты поздороваешься с мамой?',en:'It is 7 o\'clock in the morning. How do you greet your mom?'}, opts:['Доброго ранку!','На добраніч!','Добрий вечір!','До побачення!'], a:0, h:'ukGreet', pts:1},
     {t:'mc', q:'Jemand fragt dich etwas und du antwortest «Так». Was hast du gesagt?', tr:{ru:'Тебя о чём-то спросили, и ты ответил «Так». Что ты сказал?',en:'Somebody asks you something and you answer «Так». What did you say?'}, opts:['Ja','Nein','Vielleicht','Danke'], a:0, h:'ukGreet', pts:1},
     {t:'mc', q:'Was bedeutet «Ні»?', tr:{ru:'Что значит «Ні»?',en:'What does «Ні» mean?'}, opts:['Nein','Ja','Bitte','Hallo'], a:0, h:'ukGreet', pts:1},
     {t:'mc', q:'Jemand sagt zu dir: «Як справи?» Was möchte er wissen?', tr:{ru:'Тебе говорят: «Як справи?» Что хотят узнать?',en:'Somebody says to you: «Як справи?» What do they want to know?'}, opts:['wie es dir geht','wie du heißt','wie alt du bist','wo du wohnst'], a:0, h:'ukGreet', pts:1},
@@ -859,7 +859,7 @@ addTests([
     {t:'tf', q:'Richtig oder falsch? «До побачення!» sagt man zur Begrüßung, wenn man jemanden trifft.', tr:{ru:'Верно или неверно? «До побачення!» говорят при встрече, когда здороваются.',en:'True or false? You say «До побачення!» as a greeting when you meet somebody.'}, a:false, h:'ukGreet', pts:1},
     {t:'order', q:'Ordne die Grüße nach der Tageszeit – vom Morgen bis zur Nacht:', tr:{ru:'Расставь приветствия по времени суток – от утра до ночи:',en:'Put the greetings in order of the time of day – from morning to night:'}, items:['Доброго ранку!','Добрий день!','Добрий вечір!','На добраніч!'], h:'ukGreet', pts:2},
     {t:'mc', q:'Was bedeutet «Перепрошую»?', tr:{ru:'Что значит «Перепрошую»?',en:'What does «Перепрошую» mean?'}, opts:['Entschuldigung','Guten Appetit','Herzlichen Glückwunsch','Gute Nacht'], a:0, h:'ukGreet', pts:1},
-    {t:'mc', q:'Mama gibt dir ein Glas Wasser und du sagst «Дякую!». Was antwortet sie?', tr:{ru:'Мама даёт тебе стакан воды, и ты говоришь «Дякую!». Что она ответит?',en:'Mum gives you a glass of water and you say «Дякую!». What does she answer?'}, opts:['Будь ласка!','Привіт!','Вибач!','Як справи?'], a:0, h:'ukGreet', pts:1},
+    {t:'mc', q:'Mama gibt dir ein Glas Wasser und du sagst «Дякую!». Was antwortet sie?', tr:{ru:'Мама даёт тебе стакан воды, и ты говоришь «Дякую!». Что она ответит?',en:'Mom gives you a glass of water and you say «Дякую!». What does she answer?'}, opts:['Будь ласка!','Привіт!','Вибач!','Як справи?'], a:0, h:'ukGreet', pts:1},
   ]},
 
   /* ---------- 4. Zahlen ---------- */
@@ -942,9 +942,9 @@ addTests([
     {t:'match', q:'Du sprichst diese Personen an. Ordne die Vokativform zu:', tr:{ru:'Ты обращаешься к этим людям. Подбери форму звательного падежа:',en:'You are speaking to these people. Match the vocative form:'}, pairs:[['Тимур','Тимуре'],['Міла','Міло'],['Марина','Марино'],['брат','брате'],['друг','друже']], h:'ukCases', pts:5},
     {t:'match', q:'Ordne jedem Fall seine Fragen zu:', tr:{ru:'Подбери к каждому падежу его вопросы:',en:'Match each case with its questions:'}, pairs:[['Називний','хто? що?'],['Родовий','кого? чого?'],['Давальний','кому? чому?'],['Орудний','ким? чим?']], h:'ukCases', pts:4},
     {t:'tf', q:'Richtig oder falsch? Den Vokativ benutzt man, wenn man jemanden direkt anspricht oder ruft.', tr:{ru:'Верно или неверно? Звательный падеж нужен, когда к кому-то прямо обращаются или кого-то зовут.',en:'True or false? The vocative is used when you speak to somebody directly or call them.'}, a:true, h:'ukCases', pts:1},
-    {t:'mc', q:'«Я бачу маму.» (Ich sehe Mama.) In welchem Fall steht «маму»?', tr:{ru:'«Я бачу маму.» (Я вижу маму.) В каком падеже стоит «маму»?',en:'«Я бачу маму.» (I see mum.) Which case is «маму»?'}, opts:['Знахідний (Akkusativ)','Називний (Nominativ)','Орудний (Instrumental)','Кличний (Vokativ)'], a:0, h:'ukCases', pts:1},
+    {t:'mc', q:'«Я бачу маму.» (Ich sehe Mama.) In welchem Fall steht «маму»?', tr:{ru:'«Я бачу маму.» (Я вижу маму.) В каком падеже стоит «маму»?',en:'«Я бачу маму.» (I see mom.) Which case is «маму»?'}, opts:['Знахідний (Akkusativ)','Називний (Nominativ)','Орудний (Instrumental)','Кличний (Vokativ)'], a:0, h:'ukCases', pts:1},
     {t:'mc', q:'Setze die richtige Form ein: «Привіт, ___!» (Тимур)', tr:{ru:'Вставь правильную форму: «Привіт, ___!» (Тимур)',en:'Fill in the right form: «Привіт, ___!» (Тимур)'}, opts:['Тимуре','Тимура','Тимуром','Тимуру'], a:0, h:'ukCases', pts:1},
-    {t:'mc', q:'«Я йду з мамою.» (Ich gehe mit Mama.) In welchem Fall steht «мамою»?', tr:{ru:'«Я йду з мамою.» (Я иду с мамой.) В каком падеже стоит «мамою»?',en:'«Я йду з мамою.» (I am going with mum.) Which case is «мамою»?'}, opts:['Орудний (Instrumental) – ким? чим?','Давальний (Dativ) – кому? чому?','Родовий (Genitiv) – кого? чого?','Називний (Nominativ) – хто? що?'], a:0, h:'ukCases', pts:1},
+    {t:'mc', q:'«Я йду з мамою.» (Ich gehe mit Mama.) In welchem Fall steht «мамою»?', tr:{ru:'«Я йду з мамою.» (Я иду с мамой.) В каком падеже стоит «мамою»?',en:'«Я йду з мамою.» (I am going with mom.) Which case is «мамою»?'}, opts:['Орудний (Instrumental) – ким? чим?','Давальний (Dativ) – кому? чому?','Родовий (Genitiv) – кого? чого?','Називний (Nominativ) – хто? що?'], a:0, h:'ukCases', pts:1},
   ]},
 
   /* ---------- 9. Tage, Monate, Jahreszeiten ---------- */
@@ -967,10 +967,10 @@ addTests([
   /* ---------- 10. Alltagswörter ---------- */
   { id:'uk5-words', grade:5, subject:'ukrainisch', icon:'🎒',
     title:{de:'Alltagswörter', ru:'Слова на каждый день', en:'Everyday words'},
-    desc:{de:'Farben, Essen, Schule und Fragewörter', ru:'Цвета, еда, школа и вопросительные слова', en:'Colours, food, school and question words'},
+    desc:{de:'Farben, Essen, Schule und Fragewörter', ru:'Цвета, еда, школа и вопросительные слова', en:'Colors, food, school and question words'},
     qs:[
-    {t:'match', q:'Ordne die Farben zu:', tr:{ru:'Соедини цвета:',en:'Match the colours:'}, pairs:[['червоний','rot'],['зелений','grün'],['жовтий','gelb'],['чорний','schwarz'],['білий','weiß']], h:'ukWords', pts:5},
-    {t:'mc', q:'Welche zwei Farben hat die Flagge der Ukraine?', tr:{ru:'Какие два цвета на флаге Украины?',en:'Which two colours are on the flag of Ukraine?'}, opts:['синій і жовтий','червоний і білий','зелений і чорний','білий і синій'], a:0, h:'ukWords', pts:1},
+    {t:'match', q:'Ordne die Farben zu:', tr:{ru:'Соедини цвета:',en:'Match the colors:'}, pairs:[['червоний','rot'],['зелений','grün'],['жовтий','gelb'],['чорний','schwarz'],['білий','weiß']], h:'ukWords', pts:5},
+    {t:'mc', q:'Welche zwei Farben hat die Flagge der Ukraine?', tr:{ru:'Какие два цвета на флаге Украины?',en:'Which two colors are on the flag of Ukraine?'}, opts:['синій і жовтий','червоний і білий','зелений і чорний','білий і синій'], a:0, h:'ukWords', pts:1},
     {t:'match', q:'Was ist das zum Essen? Ordne zu:', tr:{ru:'Что это за еда? Соедини:',en:'What food is it? Match them:'}, pairs:[['хліб','Brot'],['яблуко','Apfel'],['цибуля','Zwiebel'],['цукор','Zucker'],['сир','Käse']], h:'ukWords', pts:5},
     {t:'match', q:'Ordne die Fragewörter zu:', tr:{ru:'Соедини вопросительные слова:',en:'Match the question words:'}, pairs:[['що?','was?'],['хто?','wer?'],['де?','wo?'],['коли?','wann?'],['чому?','warum?']], h:'ukWords', pts:5},
     {t:'mc', q:'Was ist «олівець»?', tr:{ru:'Что такое «олівець»?',en:'What is «олівець»?'}, opts:['ein Bleistift','ein Heft','ein Radiergummi','ein Lineal'], a:0, h:'ukWords', pts:1},
@@ -995,7 +995,7 @@ addTests([
     {t:'mc', q:'Setze das richtige Wort ein: «Це ___ мама Марина.»', tr:{ru:'Вставь нужное слово: «Це ___ мама Марина.»',en:'Fill in the right word: «Це ___ мама Марина.»'}, opts:['моя','мій','моє'], a:0, h:'ukFamily', pts:1},
     {t:'mc', q:'Setze die richtige Form von «читати» ein: «Міла ___ книжку.»', tr:{ru:'Вставь правильную форму глагола «читати»: «Міла ___ книжку.»',en:'Fill in the right form of «читати»: «Міла ___ книжку.»'}, opts:['читає','читаю','читаєш','читають'], a:0, h:'ukVerbs', pts:1},
     {t:'mc', q:'Was bedeutet der Satz «Сьогодні неділя.»?', tr:{ru:'Что значит предложение «Сьогодні неділя.»?',en:'What does the sentence «Сьогодні неділя.» mean?'}, opts:['Heute ist Sonntag.','Heute beginnt die Woche.','Heute ist Montag.','Heute ist ein Feiertag.'], a:0, h:'ukFalse', pts:1},
-    {t:'mc', q:'Du begrüßt deine Mutter. Setze die richtige Form ein: «Добрий день, ___!» (мама)', tr:{ru:'Ты здороваешься с мамой. Вставь правильную форму: «Добрий день, ___!» (мама)',en:'You greet your mum. Fill in the right form: «Добрий день, ___!» (мама)'}, opts:['мамо','маму','мамі','мамою'], a:0, h:'ukCases', pts:1},
+    {t:'mc', q:'Du begrüßt deine Mutter. Setze die richtige Form ein: «Добрий день, ___!» (мама)', tr:{ru:'Ты здороваешься с мамой. Вставь правильную форму: «Добрий день, ___!» (мама)',en:'You greet your mom. Fill in the right form: «Добрий день, ___!» (мама)'}, opts:['мамо','маму','мамі','мамою'], a:0, h:'ukCases', pts:1},
     {t:'mc', q:'Welcher Monat kommt direkt nach «січень»?', tr:{ru:'Какой месяц идёт сразу после «січень»?',en:'Which month comes right after «січень»?'}, opts:['лютий','березень','грудень','квітень'], a:0, h:'ukDays', pts:1},
     {t:'match', q:'Was bedeuten diese Wörter? Ordne zu:', tr:{ru:'Что значат эти слова? Соедини:',en:'What do these words mean? Match them:'}, pairs:[['хліб','Brot'],['вода','Wasser'],['школа','Schule'],['книжка','Buch']], h:'ukWords', pts:4},
   ]},

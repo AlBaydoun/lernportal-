@@ -50,7 +50,7 @@ addWords([
 
 /* kleidung – clothes, shoes, accessories (14) */
 addWords([
-  {id:'kleidung-hose', topic:'kleidung', e:'👖', de:'die Hose', en:'trousers', ru:'штаны', uk:'штани', ar:'بِنْطَال', tl:'binṭāl'},
+  {id:'kleidung-hose', topic:'kleidung', e:'👖', de:'die Hose', en:'pants', ru:'штаны', uk:'штани', ar:'بِنْطَال', tl:'binṭāl'},
   {id:'kleidung-kleid', topic:'kleidung', e:'👗', de:'das Kleid', en:'dress', ru:'платье', uk:'сукня', ar:'فُسْتَان', tl:'fustān'},
   {id:'kleidung-mantel', topic:'kleidung', e:'🧥', de:'der Mantel', en:'coat', ru:'пальто', uk:'пальто', ar:'مِعْطَف', tl:'miʿṭaf'},
   {id:'kleidung-schal', topic:'kleidung', e:'🧣', de:'der Schal', en:'scarf', ru:'шарф', uk:'шарф', ar:'وِشَاح', tl:'wishāḥ'},

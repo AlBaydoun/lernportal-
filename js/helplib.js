@@ -366,8 +366,8 @@ ru:`⚡ Приёмы устного счёта:
 • Раскладывай числа: 25+38 → 25+30+8.
 • При ·10, ·100: добавь нули.
 • Деление: вспомни таблицу умножения наоборот (56:8 → «8 умножить на сколько = 56?»).`,
-en:`⚡ Mental maths tricks:
-• Times tables: use neighbour facts (7·8 = 7·7+7).
+en:`⚡ Mental math tricks:
+• Times tables: use neighbor facts (7·8 = 7·7+7).
 • Split numbers: 25+38 → 25+30+8.
 • For ·10, ·100: add zeros.
 • Division: think of times tables backwards (56:8 → "8 times what is 56?").`},
@@ -622,112 +622,112 @@ en:`🌳 Word families and word fields:
 💡 Family = same stem. Field = same topic!`},
 // ---------- ENGLISH ----------
 engVocab:{
-de:`🇬🇧 Vokabeln lernen:
+de:`🇺🇸 Vokabeln lernen:
 1. Lies das Wort laut.
 2. Verbinde es mit einem Bild im Kopf.
 3. Decke die Übersetzung ab und teste dich.
 💡 Bei diesem Test: Überlege zuerst, was das deutsche Wort bedeutet – dann suche das passende englische Wort.`,
-ru:`🇬🇧 Учим английские слова:
+ru:`🇺🇸 Учим английские слова:
 1. Прочитай слово вслух.
 2. Свяжи его с картинкой в голове.
 3. Закрой перевод и проверь себя.
 💡 В этом тесте: сначала подумай, что значит немецкое слово, потом найди подходящее английское.`,
-en:`🇬🇧 Learning vocabulary:
+en:`🇺🇸 Learning vocabulary:
 1. Read the word aloud.
 2. Connect it with a picture in your head.
 3. Cover the translation and test yourself.
 💡 In this test: think what the German word means first, then find the matching English word.`},
 engTobe:{
-de:`🇬🇧 to be (sein):
+de:`🇺🇸 to be (sein):
 I am · you are · he/she/it is · we are · you are · they are
 1. Schaue auf die Person am Satzanfang.
 2. Wähle die passende Form: am (nur I), is (he/she/it), are (you/we/they).
 💡 Merksatz: „He, she, it – das s muss mit" gilt auch für IS!`,
-ru:`🇬🇧 Глагол to be (быть):
+ru:`🇺🇸 Глагол to be (быть):
 I am · you are · he/she/it is · we are · you are · they are
 1. Посмотри, кто стоит в начале предложения.
 2. Выбери форму: am (только I), is (he/she/it), are (you/we/they).`,
-en:`🇬🇧 to be:
+en:`🇺🇸 to be:
 I am · you are · he/she/it is · we are · you are · they are
 1. Look at the person at the start of the sentence.
 2. Choose the right form: am (only I), is (he/she/it), are (you/we/they).`},
 engHave:{
-de:`🇬🇧 have got (haben):
+de:`🇺🇸 have got (haben):
 • I/you/we/they → have got
 • he/she/it → has got
 Verneinung: haven't got / hasn't got.
 Frage: Have you got ...? / Has she got ...?
 💡 Nur bei he/she/it: HAS!`,
-ru:`🇬🇧 have got (иметь):
+ru:`🇺🇸 have got (иметь):
 • I/you/we/they → have got
 • he/she/it → has got
 Отрицание: haven't got / hasn't got.
 Вопрос: Have you got ...? / Has she got ...?
 💡 Только с he/she/it: HAS!`,
-en:`🇬🇧 have got:
+en:`🇺🇸 have got:
 • I/you/we/they → have got
 • he/she/it → has got
 Negative: haven't got / hasn't got.
 Question: Have you got ...? / Has she got ...?
 💡 Only with he/she/it: HAS!`},
 engSimplePres:{
-de:`🇬🇧 Simple Present:
+de:`🇺🇸 Simple Present:
 Für Dinge, die immer oder regelmäßig passieren.
-• he/she/it → Verb + s: She plays football.
+• he/she/it → Verb + s: She plays soccer.
 • Verneinung: don't / doesn't + Grundform: He doesn't play.
 • Frage: Do/Does + Person + Grundform: Does she play?
 💡 „He, she, it – das s muss mit!" Aber nach does/doesn't: KEIN s mehr am Verb!`,
-ru:`🇬🇧 Simple Present:
+ru:`🇺🇸 Simple Present:
 Для того, что происходит всегда или регулярно.
-• he/she/it → глагол + s: She plays football.
+• he/she/it → глагол + s: She plays soccer.
 • Отрицание: don't / doesn't + начальная форма: He doesn't play.
 • Вопрос: Do/Does + подлежащее + начальная форма: Does she play?
 💡 «He, she, it – прибавь s!» Но после does/doesn't у глагола s уже НЕТ!`,
-en:`🇬🇧 Simple Present:
+en:`🇺🇸 Simple Present:
 For things that happen always or regularly.
-• he/she/it → verb + s: She plays football.
+• he/she/it → verb + s: She plays soccer.
 • Negative: don't / doesn't + base form: He doesn't play.
 • Question: Do/Does + person + base form: Does she play?
 💡 "He, she, it – add the s!" But after does/doesn't: NO s on the verb!`},
 engPlural:{
-de:`🇬🇧 Plural (Mehrzahl):
+de:`🇺🇸 Plural (Mehrzahl):
 • Normal: + s → cats, books
 • Nach s, sh, ch, x: + es → boxes, buses
 • y nach Konsonant → ies: baby → babies
 • Ausnahmen lernen: man→men, woman→women, child→children, mouse→mice, foot→feet, tooth→teeth`,
-ru:`🇬🇧 Множественное число:
+ru:`🇺🇸 Множественное число:
 • Обычно: + s → cats, books
 • После s, sh, ch, x: + es → boxes, buses
 • y после согласной → ies: baby → babies
 • Исключения: man→men, woman→women, child→children, mouse→mice, foot→feet, tooth→teeth`,
-en:`🇬🇧 Plural:
+en:`🇺🇸 Plural:
 • Normal: + s → cats, books
 • After s, sh, ch, x: + es → boxes, buses
 • y after a consonant → ies: baby → babies
 • Learn exceptions: man→men, woman→women, child→children, mouse→mice, foot→feet, tooth→teeth`},
 engQuestions:{
-de:`🇬🇧 Fragewörter:
+de:`🇺🇸 Fragewörter:
 • What = was • Where = wo • Who = wer • When = wann
 • Why = warum • How = wie • How many = wie viele • How old = wie alt
 💡 Lies die Antwort-Möglichkeiten: Welche Frage passt zur Antwort?
 Wortstellung in Fragen: Fragewort + do/does/is/are + Person + Verb.`,
-ru:`🇬🇧 Вопросительные слова:
+ru:`🇺🇸 Вопросительные слова:
 • What = что • Where = где • Who = кто • When = когда
 • Why = почему • How = как • How many = сколько • How old = сколько лет
 💡 Порядок слов в вопросе: вопросительное слово + do/does/is/are + подлежащее + глагол.`,
-en:`🇬🇧 Question words:
+en:`🇺🇸 Question words:
 • What • Where • Who • When • Why • How • How many • How old
 💡 Word order in questions: question word + do/does/is/are + person + verb.`},
 engArticles:{
-de:`🇬🇧 a oder an:
+de:`🇺🇸 a oder an:
 • a + Konsonanten-LAUT: a dog, a book, a university
 • an + Vokal-LAUT: an apple, an elephant, an hour
 💡 Es zählt der KLANG des nächsten Wortes, nicht der Buchstabe!`,
-ru:`🇬🇧 a или an:
+ru:`🇺🇸 a или an:
 • a + согласный ЗВУК: a dog, a book
 • an + гласный ЗВУК: an apple, an elephant, an hour
 💡 Важен ЗВУК следующего слова, а не буква!`,
-en:`🇬🇧 a or an:
+en:`🇺🇸 a or an:
 • a + consonant SOUND: a dog, a book
 • an + vowel SOUND: an apple, an elephant, an hour
 💡 The SOUND of the next word counts, not the letter!`},
@@ -804,7 +804,7 @@ ru:`🫀 Тело и питание:
 en:`🫀 Body and nutrition:
 • The heart pumps blood through the body. The lungs take oxygen from the air.
 • The skeleton supports the body, the skull protects the brain.
-• Food pyramid: LOTS of water, fruit and vegetables – LITTLE sweets and fat.
+• Food pyramid: LOTS of water, fruit and vegetables – LITTLE candy and fat.
 • Teeth: brush twice a day!`},
 bioMammal:{
 de:`🐕 Säugetiere (Hund & Katze):
@@ -863,7 +863,7 @@ ru:`🥗 Здоровое питание:
 en:`🥗 Healthy eating:
 • Nutrients: CARBOHYDRATES (bread, pasta) = energy · PROTEIN (meat, eggs, milk) = building blocks · FATS = energy store · VITAMINS & MINERALS (fruit, veg) = protection.
 • Drink lots of water! Sugary drinks only rarely.
-• Rule: eat colourful and varied.`},
+• Rule: eat colorful and varied.`},
 geoWorld:{
 de:`🌍 Kontinente und Ozeane:
 Die 7 Kontinente: Asien (größter), Afrika, Nordamerika, Südamerika, Antarktis, Europa, Australien/Ozeanien (kleinster).
@@ -981,17 +981,17 @@ en:`🔁 Synonyms, antonyms, umbrella terms:
 • ANTONYM: the opposite: mutig ↔ ängstlich.
 • UMBRELLA TERM: the "family word" for a group: Apfel, Birne, Kirsche → Obst (fruit).`},
 engCan:{
-de:`🇬🇧 can und can't:
+de:`🇺🇸 can und can't:
 • can = können: I can swim. (Ich kann schwimmen.)
 • Verneinung: can't (= cannot): He can't fly.
 • Nach can steht IMMER die Grundform – NIE ein s: She can sing. (nicht: cans, nicht: sings!)
 • Frage: Can you help me? – Yes, I can. / No, I can't.`,
-ru:`🇬🇧 can и can't:
+ru:`🇺🇸 can и can't:
 • can = уметь/мочь: I can swim. (Я умею плавать.)
 • Отрицание: can't (= cannot): He can't fly.
 • После can ВСЕГДА начальная форма глагола – НИКОГДА нет s: She can sing.
 • Вопрос: Can you help me? – Yes, I can. / No, I can't.`,
-en:`🇬🇧 can and can't:
+en:`🇺🇸 can and can't:
 • can = to be able to: I can swim.
 • Negative: can't (= cannot): He can't fly.
 • After can ALWAYS the base form – NEVER an s: She can sing.
@@ -1032,7 +1032,7 @@ ru:`📅 Знания о календаре:
 💡 Приём с костяшками: считай месяцы по костяшкам руки – костяшка = 31 день!`,
 en:`📅 Calendar knowledge:
 • A year has 12 months and 365 days (leap year: 366 – every 4 years).
-• 4 seasons: spring, summer, autumn, winter.
+• 4 seasons: spring, summer, fall, winter.
 • Months with 31 days: January, March, May, July, August, October, December.
 • February has 28 days (29 in a leap year).
 • A week has 7 days, a day 24 hours.`},
@@ -1052,7 +1052,7 @@ ru:`🐦 Птицы:
 en:`🐦 Birds:
 • Features: feathers, beak (no teeth!), lay eggs, warm-blooded.
 • The body is built for FLYING: hollow light bones, strong chest muscles, wings.
-• MIGRATORY birds fly south in autumn (stork, swallow).
+• MIGRATORY birds fly south in fall (stork, swallow).
 • RESIDENT birds stay in winter (blackbird, tit, sparrow).
 • Beak shape shows the food: pointed beak = insects, thick beak = seeds.`},
 geoEurope:{
@@ -1077,7 +1077,7 @@ E wie EINGABE → V wie VERARBEITUNG → A wie AUSGABE.
 • Eingabegeräte: Tastatur, Maus, Mikrofon, Scanner.
 • Verarbeitung: der Prozessor (CPU) – das „Gehirn" des Computers.
 • Ausgabegeräte: Monitor, Drucker, Lautsprecher.
-• HARDWARE = alles, was man anfassen kann. SOFTWARE = Programme (z. B. das Betriebssystem Windows).
+• HARDWARE = alles, was man anfassen kann. SOFTWARE = Program (z. B. das Betriebssystem Windows).
 • Die Festplatte/SSD speichert Daten dauerhaft.`,
 ru:`💻 Как работает компьютер – принцип EVA:
 E = ВВОД (Eingabe) → V = ОБРАБОТКА (Verarbeitung) → A = ВЫВОД (Ausgabe).
@@ -1117,7 +1117,7 @@ ru:`🌐 Интернет и безопасность:
 en:`🌐 Internet and safety:
 • The internet is a worldwide network of millions of computers.
 • With a BROWSER (Chrome, Firefox, Edge) you visit websites.
-• You recognise an e-mail address by the @ sign.
+• You recognize an e-mail address by the @ sign.
 SAFETY RULES:
 1. A safe password is LONG and mixes letters, numbers and symbols.
 2. Share your password with NOBODY (except your parents).
@@ -1141,7 +1141,7 @@ ru:`🐱 Алгоритмы и Scratch:
 • Ошибка в программе называется BUG (баг). Поиск ошибок = дебаггинг.`,
 en:`🐱 Algorithms and Scratch:
 • An ALGORITHM is a step-by-step instruction – like a cooking recipe!
-• In SCRATCH you program with colourful BLOCKS that snap together.
+• In SCRATCH you program with colorful BLOCKS that snap together.
 • LOOP (repetition): "repeat 4 times" saves you work.
   Example: repeat 4 times [move 100 steps, turn 90°] → the sprite walks a SQUARE!
 • CONDITION (if–then): "IF key pressed, THEN jump."

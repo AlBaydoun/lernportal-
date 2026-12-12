@@ -122,7 +122,7 @@ function addAnim(o){
 function ytIdOf(url){ const m = url.match(/[?&]v=([\w-]+)/); return m ? m[1] : null; }
 /* ---- rendering: normal videos + 🎨 animated section; unseen videos first, marked NEU ---- */
 const VLANGS = ['de','ru','en','uk','ar'];
-const VFLAG = {de:'de', ru:'ru', en:'gb', uk:'ua', ar:'lb'};
+const VFLAG = {de:'de', ru:'ru', en:'us', uk:'ua', ar:'lb'};
 function hasAnim(k){ const v=VIDEOS_ANIM[k]; return !!v && VLANGS.some(l=>(v[l]||[]).length); }
 /* same alias chain as videosForLesson, so a lesson without own cartoons shows the closest topic's */
 function animForLesson(key){

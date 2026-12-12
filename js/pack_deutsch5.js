@@ -1616,7 +1616,7 @@ Märchen: где-то, когда-то, счастливый конец · Sage:
 en:`🏰 Fairy tales and legends (Märchen und Sagen)
 MÄRCHEN (fairy tales) are very old invented stories. They used to be passed on by word of mouth; the Brothers Grimm collected many and wrote them down (Volksmärchen – folk tales).
 
-✨ How to recognise a fairy tale:
+✨ How to recognize a fairy tale:
 • Fixed beginning and ending: „Es war einmal …“ (once upon a time) – „Und wenn sie nicht gestorben sind, dann leben sie noch heute.“ (happily ever after)
 • Place and time are vague: in a forest, long ago.
 • Magic is normal: talking animals, witches, fairies, dwarfs, giants, magic objects.
@@ -1776,7 +1776,7 @@ ru:`🎼 Стихи (Gedichte): Vers, Strophe и Reim
 
 💡 aabb = пара · abab = крест · abba = объятие.`,
 en:`🎼 Poems (Gedichte): Vers, Strophe and Reim
-You can recognise a poem by its shape – it looks different from a story.
+You can recognize a poem by its shape – it looks different from a story.
 
 🧩 The building blocks:
 • VERS = one line of a poem (careful: German „Vers“ means a line, not a verse/stanza!).
@@ -1859,7 +1859,7 @@ ru:`📝 Рассказ о случае из жизни (Erlebniserzählung)
 
 💡 Кульминация – это вершина горы: на ней задержись дольше всего!`,
 en:`📝 Telling a story about an experience (Erlebniserzählung)
-A story should entertain the reader. You tell ONE special experience so vividly that people can see it like a film.
+A story should entertain the reader. You tell ONE special experience so vividly that people can see it like a movie.
 
 🏗️ Structure – the SUSPENSE CURVE (Spannungskurve, like a mountain):
 1. EINLEITUNG (introduction, short): Who? Where? When? – it leads towards the event but does not give away the ending.
@@ -1943,10 +1943,10 @@ A description informs so EXACTLY and FACTUALLY (sachlich) that the reader can im
 • fixed order: from the whole to the details
 
 🎒 OBJECT (Gegenstand, e.g. a lost-property notice):
-1. kind of object, brand 2. size, shape, colour, material 3. parts from top to bottom or from outside to inside 4. special marks (scratch, sticker)
+1. kind of object, brand 2. size, shape, color, material 3. parts from top to bottom or from outside to inside 4. special marks (scratch, sticker)
 
 🐕 ANIMAL (Tier, e.g. a profile – Steckbrief):
-1. species, breed, name, age 2. size and build 3. fur/feathers and colour 4. head → body → legs → tail 5. special features and behaviour
+1. species, breed, name, age 2. size and build 3. fur/feathers and color 4. head → body → legs → tail 5. special features and behavior
 
 🗺️ ROUTE (Weg):
 1. name the starting point and the destination 2. step by step in the right order 3. directions: geradeaus (straight on), nach links/rechts abbiegen (turn), überqueren (cross), an … vorbei (past), bis zur Ampel 4. striking landmarks: Kirche, Bäckerei, Brücke 5. street names and distances (etwa 200 Meter)
@@ -2041,7 +2041,7 @@ du, dein, euch may be written small or with a capital in a letter – stick to o
 • instead of place and date there is the recipient's address and a SUBJECT line (Betreff), short and exact: „Einladung zum Geburtstag“
 • greeting, text, closing and name stay
 
-📮 Envelope: recipient (Empfänger) bottom right (name, street + house number, postcode + town), sender (Absender) top left, stamp top right.
+📮 Envelope: recipient (Empfänger) bottom right (name, street + house number, zip code + town), sender (Absender) top left, stamp top right.
 
 ⚠️ Typical mistakes: capital letter after the greeting · comma or full stop after „Viele Grüße“ · „Liebe Opa“ (correct: Lieber Opa, Liebe Oma) · forgetting the date.
 
@@ -2320,7 +2320,7 @@ In everyday speech the Präsens with a time word is often enough: „Morgen besu
 📏 The timeline:
 Plusquamperfekt (before that) → Präteritum/Perfekt (earlier) → Präsens (now) → Futur I (later)
 
-👣 How to recognise the tense: look at the HELPING VERB!
+👣 How to recognize the tense: look at the HELPING VERB!
 hat/ist + Partizip → Perfekt · hatte/war + Partizip → Plusquamperfekt · wird + Infinitiv → Futur I
 
 ⚠️ Typical mistakes:
@@ -2567,7 +2567,7 @@ const NOMEN=[
 ['Haus',2,'Häuser','дом','house'],['Kind',2,'Kinder','ребёнок','child'],['Fenster',2,'Fenster','окно','window'],['Bett',2,'Betten','кровать','bed'],
 ['Fahrrad',2,'Fahrräder','велосипед','bicycle'],['Pferd',2,'Pferde','лошадь','horse'],['Bild',2,'Bilder','картина','picture'],['Heft',2,'Hefte','тетрадь','exercise book'],
 ['Zimmer',2,'Zimmer','комната','room'],['Jahr',2,'Jahre','год','year'],['Schiff',2,'Schiffe','корабль','ship'],['Ei',2,'Eier','яйцо','egg'],
-['Handy',2,'Handys','мобильный телефон','mobile phone'],['Dorf',2,'Dörfer','деревня','village'],['Glas',2,'Gläser','стакан','glass'],['Tier',2,'Tiere','животное','animal'],
+['Handy',2,'Handys','мобильный телефон','cell phone'],['Dorf',2,'Dörfer','деревня','village'],['Glas',2,'Gläser','стакан','glass'],['Tier',2,'Tiere','животное','animal'],
 ];
 const ART=['der','die','das'];
 /* [Infinitiv, Präteritum (er), Hilfsverb, Partizip II, ru, en] */
@@ -2974,7 +2974,7 @@ In diesem Augenblick schlich der Fuchs um die Scheune. Der Spatz bemerkte ihn so
 Der Spatz zwitscherte vom Dach: „Was nützt, ist mehr wert als das, was nur glänzt.“`}),
 
 X('dx5-pader',5,'💧',['Lesen: Die Pader (Sachtext)','Чтение: Река Падер (научно-популярный текст)','Reading: The river Pader (factual text)'],['Ein Sachtext über den Fluss mitten in Paderborn','Текст о реке в самом центре Падерборна','A factual text about the river in the middle of Paderborn'],[
-  N('Wie lang ist die Pader ungefähr? (in Kilometern)','Какова примерная длина реки Падер? (в километрах)','About how long is the Pader? (in kilometres)',4,'lesen','km'),
+  N('Wie lang ist die Pader ungefähr? (in Kilometern)','Какова примерная длина реки Падер? (в километрах)','About how long is the Pader? (in kilometers)',4,'lesen','km'),
   M('Warum ist die Pader etwas Besonderes?','Чем Падер особенная?','Why is the Pader special?',['Sie gilt als kürzester Fluss Deutschlands.','Sie ist der längste Fluss in Nordrhein-Westfalen.','Sie fließt durch drei Länder.'],'lesen'),
   M('Wo entspringt die Pader?','Где берёт начало Падер?','Where does the Pader rise?',['mitten in Paderborn, unterhalb des Doms','auf einem hohen Berg','im Stadtteil Schloß Neuhaus'],'lesen'),
   M('Warum versickert der Regen auf der Paderborner Hochfläche so schnell?','Почему дождевая вода так быстро уходит в землю?','Why does the rain seep away so quickly on the plateau?',['Der Kalkstein hat viele Risse und Spalten.','Dort regnet es fast nie.','Der Boden besteht aus Sand.'],'lesen'),

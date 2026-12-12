@@ -33,7 +33,7 @@ addWords([
   {id:'wetter-blitz', topic:'wetter', e:'🌩️', de:'der Blitz', en:'lightning', ru:'молния', uk:'блискавка', ar:'بَرْق', tl:'barq'},
   {id:'wetter-nebel', topic:'wetter', e:'🌫️', de:'der Nebel', en:'fog', ru:'туман', uk:'туман', ar:'ضَبَاب', tl:'ḍabāb'},
   {id:'wetter-schneemann', topic:'wetter', e:'⛄', de:'der Schneemann', en:'snowman', ru:'снеговик', uk:'сніговик', ar:'رَجُل ثَلْج', tl:'rajul thalj'},
-  {id:'wetter-herbst', topic:'wetter', e:'🍂', de:'der Herbst', en:'autumn', ru:'осень', uk:'осінь', ar:'خَرِيف', tl:'kharīf'},
+  {id:'wetter-herbst', topic:'wetter', e:'🍂', de:'der Herbst', en:'fall', ru:'осень', uk:'осінь', ar:'خَرِيف', tl:'kharīf'},
 ]);
 
 /* stadt: town, buildings, vehicles, traffic */
@@ -74,7 +74,7 @@ addWords([
 
 /* sport: sports, free time, music instruments, a few action verbs */
 addWords([
-  {id:'sport-fussball', topic:'sport', e:'⚽', de:'der Fußball', en:'football', ru:'футбол', uk:'футбол', ar:'كُرَة قَدَم', tl:'kurat qadam'},
+  {id:'sport-fussball', topic:'sport', e:'⚽', de:'der Fußball', en:'soccer', ru:'футбол', uk:'футбол', ar:'كُرَة قَدَم', tl:'kurat qadam'},
   {id:'sport-tennis', topic:'sport', e:'🎾', de:'das Tennis', en:'tennis', ru:'теннис', uk:'теніс', ar:'تِنِس', tl:'tinis'},
   {id:'sport-schach', topic:'sport', e:'♟️', de:'das Schach', en:'chess', ru:'шахматы', uk:'шахи', ar:'شِطْرَنْج', tl:'shiṭranj'},
   {id:'sport-pokal', topic:'sport', e:'🏆', de:'der Pokal', en:'trophy', ru:'кубок', uk:'кубок', ar:'كَأْس', tl:'kaʾs'},

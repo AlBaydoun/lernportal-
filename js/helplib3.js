@@ -20,9 +20,9 @@ ru:`⚡ Устный счёт – лучшие приёмы:
 6. ДЕЛЕНИЕ наоборот: 56 : 8 → «8 умножить на сколько = 56?» → 7.
 7. ОКРУГЛИ И ИСПРАВЬ: 48 + 37 → 50 + 37 = 87 → минус 2 = 85.
 💡 Тренируйся 5 минут в день – скорость придёт быстро.`,
-en:`⚡ Mental maths – the best tricks:
+en:`⚡ Mental math – the best tricks:
 1. SPLIT numbers: 25 + 38 → 25 + 30 = 55 → 55 + 8 = 63.
-2. NEIGHBOUR FACTS: 7 · 8? Take 7 · 7 = 49 and add 7 → 56.
+2. NEIGHBOR FACTS: 7 · 8? Take 7 · 7 = 49 and add 7 → 56.
 3. DOUBLE AND HALVE: 6 · 14 → 3 · 28 = 84.
 4. ×10, ×100: add zeros.
 5. ×9: multiply by 10 and subtract the number. 7 · 9 = 70 − 7 = 63.
@@ -131,7 +131,7 @@ At the end of a word b, d, g sound like p, t, k – you cannot hear the differen
 THE FIX – lengthen the word: Hund → die Hunde (you hear the d!), Berg → die Berge (g!), Korb → die Körbe (b!).
 It works for adjectives too: lieb → liebe.`},
 engHave:{
-de:`🇬🇧 have got / has got – Besitz ausdrücken:
+de:`🇺🇸 have got / has got – Besitz ausdrücken:
 FORMEN:
 • I have got · you have got · he/she/it HAS got · we have got · they have got
 VERNEINUNG: haven't got / hasn't got
@@ -143,7 +143,7 @@ FRAGE: Have/Has + Person + got ...?
 UNTERSCHIED: „have got" ist britisches Englisch für Besitz. Amerikaner sagen einfach „have":
   I have got a car. (BE) = I have a car. (AE)
 ❗ „have got" gibt es nur in der GEGENWART. In der Vergangenheit sagt man „had": I had a bike.`,
-ru:`🇬🇧 have got / has got – обладание:
+ru:`🇺🇸 have got / has got – обладание:
 ФОРМЫ: I/you/we/they have got · he/she/it HAS got
 ОТРИЦАНИЕ: haven't got / hasn't got → I haven't got a bike.
 ВОПРОС: Have/Has + подлежащее + got …?
@@ -151,13 +151,13 @@ ru:`🇬🇧 have got / has got – обладание:
 💡 Только с he/she/it – HAS!
 РАЗНИЦА: «have got» – британский вариант, американцы говорят просто «have».
 ❗ «have got» есть только в настоящем времени; в прошедшем – «had».`,
-en:`🇬🇧 have got / has got:
+en:`🇺🇸 have got / has got:
 I/you/we/they have got · he/she/it HAS got.
 Negative: haven't got / hasn't got. Question: Have you got ...? – Yes, I have.
 "Have got" is British English for possession; American English uses "have".
 It exists only in the present – the past is "had".`},
 engArticles:{
-de:`🇬🇧 a, an und the – die englischen Artikel:
+de:`🇺🇸 a, an und the – die englischen Artikel:
 UNBESTIMMT (a/an) = irgendein, ein beliebiger:
 • a + Konsonanten-LAUT: a dog, a book, a car, a university (klingt wie „juniversity"!)
 • an + Vokal-LAUT: an apple, an egg, an elephant, an hour (das h ist stumm!)
@@ -169,7 +169,7 @@ KEIN Artikel steht:
 • bei den meisten Ländern und Städten: in Germany, in Paderborn
 • bei allgemeinen Aussagen im Plural: Dogs are friendly.
 💡 a/an gibt es NUR in der Einzahl – im Plural steht „some" oder gar nichts.`,
-ru:`🇬🇧 Артикли a, an, the:
+ru:`🇺🇸 Артикли a, an, the:
 НЕОПРЕДЕЛЁННЫЙ (a/an):
 • a + согласный ЗВУК: a dog, a book, a university
 • an + гласный ЗВУК: an apple, an elephant, an hour (h не читается!)
@@ -177,7 +177,7 @@ ru:`🇬🇧 Артикли a, an, the:
 ОПРЕДЕЛЁННЫЙ (the) – о чём-то известном: the sun, the school.
 БЕЗ артикля: языки (I speak English), страны и города (in Germany), общие утверждения во мн. числе (Dogs are friendly).
 💡 a/an бывает ТОЛЬКО в единственном числе.`,
-en:`🇬🇧 a, an and the:
+en:`🇺🇸 a, an and the:
 • a + consonant SOUND: a dog, a university.
 • an + vowel SOUND: an apple, an hour.
 • the = something known: the sun, the school.
@@ -200,7 +200,7 @@ ru:`🔟 Числа до 10:
 en:`🔟 Numbers up to 10:
 • Count with fingers or objects: 1, 2, 3 … 10.
 • SPLITTING: 7 = 3 + 4, 5 + 2, 6 + 1 …
-• Neighbours: before 7 comes 6, after comes 8.
+• Neighbors: before 7 comes 6, after comes 8.
 • Compare: 8 is BIGGER than 5 (8 > 5).
 💡 Learn the pairs that make 10 by heart: 1+9, 2+8, 3+7, 4+6, 5+5.`},
 zr100:{
@@ -254,7 +254,7 @@ Multiplying means adding equal groups: 4 · 3 = 3+3+3+3 = 12.
 • Swap: 4 · 3 = 3 · 4 – half the work!
 • Easy rows first: 1, 2, 5, 10. Then 3, 4, 6, 8. Finally 7 and 9.
 • The 9-finger trick: for 9 · 4 fold the 4th finger → 3 left, 6 right → 36!
-• Neighbour fact: 7 · 8? Take 7 · 7 = 49, add 7 → 56.`},
+• Neighbor fact: 7 · 8? Take 7 · 7 = 49, add 7 → 56.`},
 uhrLesen:{
 de:`🕐 Die Uhr lesen:
 • Der KLEINE Zeiger zeigt die STUNDEN, der GROSSE Zeiger die MINUTEN.
@@ -338,76 +338,76 @@ en:`✏️ First writing (German):
 • Say the word slowly and write every sound you hear.`},
 /* ---------- Englisch (Vertiefung) ---------- */
 engPrepositions:{
-de:`🇬🇧 Präpositionen (Ortsangaben):
+de:`🇺🇸 Präpositionen (Ortsangaben):
 • in = in (in the box) · on = auf (on the table) · under = unter · next to = neben
 • between = zwischen · behind = hinter · in front of = vor · opposite = gegenüber
 ZEIT: at + Uhrzeit (at 5 o'clock) · on + Tag (on Monday) · in + Monat/Jahr (in May, in 2026)
 💡 Merksatz: at ist genau, on ist ein Tag, in ist ein längerer Zeitraum.`,
-ru:`🇬🇧 Предлоги места и времени:
+ru:`🇺🇸 Предлоги места и времени:
 • in – в · on – на · under – под · next to – рядом · between – между · behind – за · in front of – перед
 ВРЕМЯ: at + время (at 5 o'clock) · on + день (on Monday) · in + месяц/год (in May)
 💡 at – точное время, on – день, in – длинный период.`,
-en:`🇬🇧 Prepositions:
+en:`🇺🇸 Prepositions:
 • Place: in, on, under, next to, between, behind, in front of.
 • Time: at 5 o'clock · on Monday · in May.`},
 engModals:{
-de:`🇬🇧 Modalverben:
+de:`🇺🇸 Modalverben:
 • can = können · must = müssen · may = dürfen · should = sollte · would = würde
 • Nach dem Modalverb steht IMMER die Grundform ohne "to": She can swim. (nicht: to swim)
 • Kein -s bei he/she/it: He can. (nicht: He cans)
 • Verneinung direkt mit not: cannot/can't, mustn't, shouldn't.
 ❗ mustn't = darf NICHT (Verbot) · don't have to = muss nicht (nicht nötig). Das ist ein großer Unterschied!`,
-ru:`🇬🇧 Модальные глаголы:
+ru:`🇺🇸 Модальные глаголы:
 • can – мочь · must – должен · may – можно · should – следует · would – бы
 • После модального глагола ВСЕГДА начальная форма без "to".
 • Никогда нет -s для he/she/it: He can.
 ❗ mustn't = НЕЛЬЗЯ (запрет), don't have to = не обязательно. Большая разница!`,
-en:`🇬🇧 Modal verbs:
+en:`🇺🇸 Modal verbs:
 • can, must, may, should, would + base form (no "to", no -s).
 ❗ mustn't = forbidden · don't have to = not necessary.`},
 engRelative:{
-de:`🇬🇧 Relativsätze:
+de:`🇺🇸 Relativsätze:
 • who = für Personen: The man WHO lives here is nice.
 • which = für Dinge/Tiere: The book WHICH I read was great.
 • that = geht für beides (im bestimmenden Relativsatz).
 • whose = dessen/deren: The girl WHOSE bike is red.
 💡 Notwendige Relativsätze (defining) haben KEIN Komma im Englischen – anders als im Deutschen!`,
-ru:`🇬🇧 Относительные придаточные:
+ru:`🇺🇸 Относительные придаточные:
 • who – о людях · which – о вещах и животных · that – и то, и другое · whose – чей.
 💡 В английском в определительных придаточных запятая НЕ ставится – в отличие от немецкого!`,
-en:`🇬🇧 Relative clauses:
+en:`🇺🇸 Relative clauses:
 • who (people), which (things), that (both), whose (possession).
 • No comma in defining relative clauses!`},
 engReported:{
-de:`🇬🇧 Indirekte Rede (Reported Speech):
+de:`🇺🇸 Indirekte Rede (Reported Speech):
 Wenn du weitergibst, was jemand gesagt hat, gehen die Zeiten EINEN Schritt zurück:
 • Simple Present → Simple Past: "I am tired." → He said he WAS tired.
 • Simple Past → Past Perfect: "I saw him." → She said she HAD SEEN him.
 • will → would · can → could · must → had to
 Auch Zeit- und Ortsangaben ändern sich: today → that day, here → there, tomorrow → the next day.
 Fragen: He asked WHERE I lived. (Wortstellung wie im Aussagesatz, kein do/did!)`,
-ru:`🇬🇧 Косвенная речь:
+ru:`🇺🇸 Косвенная речь:
 Времена сдвигаются на шаг назад:
 • Present → Past · Past → Past Perfect · will → would · can → could · must → had to
 Меняются и слова: today → that day, here → there, tomorrow → the next day.
 Вопросы: He asked where I lived (порядок слов как в утверждении, без do/did!).`,
-en:`🇬🇧 Reported speech:
+en:`🇺🇸 Reported speech:
 Tenses shift back one step: present → past, past → past perfect, will → would, can → could.
 Time words change too: today → that day, tomorrow → the next day.`},
 engWriting:{
-de:`🇬🇧 Englisch schreiben (E-Mail, Brief, Text):
+de:`🇺🇸 Englisch schreiben (E-Mail, Brief, Text):
 • Anrede: Dear Tom, / Hi Anna, (informell) · Dear Sir or Madam, (formell)
 • Schluss: Best wishes, / See you soon, (informell) · Yours sincerely, (formell)
 • Baue Absätze: Einleitung – Hauptteil – Schluss.
 • Nützliche Verbindungswörter: and, but, because, so, however, first, then, finally.
 • Prüfe zum Schluss: 3. Person -s? Zeiten richtig? Groß-/Kleinschreibung bei I, Monaten, Wochentagen?`,
-ru:`🇬🇧 Письмо на английском:
+ru:`🇺🇸 Письмо на английском:
 • Обращение: Dear Tom, / Hi Anna, · формально: Dear Sir or Madam,
 • Концовка: Best wishes, / Yours sincerely,
 • Структура: вступление – основная часть – заключение.
 • Связки: and, but, because, so, however, first, then, finally.
 • Проверь: -s в 3-м лице, времена, заглавные I и названия месяцев.`,
-en:`🇬🇧 Writing in English:
+en:`🇺🇸 Writing in English:
 • Openings: Dear Tom, / Hi Anna, / Dear Sir or Madam,
 • Closings: Best wishes, / Yours sincerely,
 • Structure: introduction – main part – conclusion.
@@ -481,7 +481,7 @@ en:`🇫🇷 Everyday vocabulary:
 FAMILY: la mère, le père, la sœur, le frère
 SCHOOL: l'école, le professeur, le cahier, le stylo
 FOOD: le pain, le fromage, la pomme, l'eau
-COLOURS: rouge, bleu, vert, jaune, noir, blanc
+COLORS: rouge, bleu, vert, jaune, noir, blanc
 💡 Always learn the article with the word!`},
 /* ---------- Spanisch ---------- */
 esBasics:{
@@ -560,7 +560,7 @@ en:`🇪🇸 Spanish core vocabulary:
 FAMILY: la madre, el padre, la hermana, el hermano
 SCHOOL: la escuela, el profesor, el libro
 FOOD: el pan, la leche, el agua, la manzana
-COLOURS: rojo, azul, verde, amarillo, negro, blanco`},
+COLORS: rojo, azul, verde, amarillo, negro, blanco`},
 /* ---------- Russisch ---------- */
 ruAlphabet:{
 de:`🇷🇺 Das russische Alphabet (Kyrillisch):
@@ -650,5 +650,5 @@ en:`🇷🇺 Russian core vocabulary:
 FAMILY: мама, папа, брат, сестра
 SCHOOL: школа, учитель, книга, тетрадь
 FOOD: хлеб, молоко, вода, яблоко
-COLOURS: красный, синий, зелёный, жёлтый, чёрный, белый`},
+COLORS: красный, синий, зелёный, жёлтый, чёрный, белый`},
 });

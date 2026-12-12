@@ -291,7 +291,7 @@ Das Eichhörnchen hält KEINEN Winterschlaf, sondern nur Winterruhe: Es schläft
   qs:[
     {t:'mc', q:'Wozu braucht das Eichhörnchen seinen buschigen Schwanz?', tr:{ru:'Зачем белке пушистый хвост?',en:'What does the squirrel need its bushy tail for?'}, opts:['zum Gleichgewicht halten beim Springen','zum Wärmen der Nüsse','zum Graben im Boden'], a:0, h:'lesen', pts:1},
     {t:'mc', q:'Wie weit kann ein Eichhörnchen springen?', tr:{ru:'Как далеко может прыгнуть белка?',en:'How far can a squirrel jump?'}, opts:['bis zu fünf Meter','bis zu fünfzig Meter','einen halben Meter'], a:0, h:'lesen', pts:1},
-    {t:'mc', q:'Was macht das Eichhörnchen im Herbst?', tr:{ru:'Что белка делает осенью?',en:'What does the squirrel do in autumn?'}, opts:['Es vergräbt Vorräte im Boden.','Es fliegt in den Süden.','Es baut ein Haus aus Steinen.'], a:0, h:'lesen', pts:1},
+    {t:'mc', q:'Was macht das Eichhörnchen im Herbst?', tr:{ru:'Что белка делает осенью?',en:'What does the squirrel do in fall?'}, opts:['Es vergräbt Vorräte im Boden.','Es fliegt in den Süden.','Es baut ein Haus aus Steinen.'], a:0, h:'lesen', pts:1},
     {t:'mc', q:'Warum wachsen durch das Eichhörnchen neue Bäume?', tr:{ru:'Почему благодаря белке вырастают новые деревья?',en:'Why do new trees grow because of the squirrel?'}, opts:['Es vergisst viele Nussverstecke.','Es gießt die Bäume.','Es sät absichtlich Samen.'], a:0, h:'lesen', pts:1},
     {t:'tf', q:'Richtig oder falsch?\n„Das Eichhörnchen hält einen tiefen Winterschlaf."', tr:{ru:'Верно или неверно: «Белка впадает в глубокую зимнюю спячку».',en:'True or false: "The squirrel goes into deep hibernation."'}, a:false, h:'lesen', pts:1},
     {t:'tf', q:'Richtig oder falsch?\n„Das Nest des Eichhörnchens heißt Kobel."', tr:{ru:'Верно или неверно: «Гнездо белки называется Kobel».',en:'True or false: "The squirrel’s nest is called Kobel."'}, a:true, h:'lesen', pts:1},
@@ -345,7 +345,7 @@ Berühmt ist auch das Heinz Nixdorf MuseumsForum – das größte Computermuseum
     {t:'mc', q:'Welcher Kaiser hielt 777 einen Reichstag in Paderborn ab?', tr:{ru:'Какой император провёл в Падерборне рейхстаг в 777 году?',en:'Which emperor held an assembly in Paderborn in 777?'}, opts:['Karl der Große','Otto der Erste','Napoleon'], a:0, h:'lesen', pts:1},
     {t:'mc', q:'Was ist das Wahrzeichen von Paderborn?', tr:{ru:'Что является символом Падерборна?',en:'What is Paderborn’s landmark?'}, opts:['der Dom','ein Fernsehturm','eine Brücke'], a:0, h:'lesen', pts:1},
     {t:'mc', q:'Was ist das Heinz Nixdorf MuseumsForum?', tr:{ru:'Что такое Heinz Nixdorf MuseumsForum?',en:'What is the Heinz Nixdorf MuseumsForum?'}, opts:['das größte Computermuseum der Welt','ein Fußballstadion','ein Schwimmbad'], a:0, h:'lesen', pts:1},
-    {t:'tf', q:'Richtig oder falsch?\n„Die Pader ist ungefähr vier Kilometer lang."', tr:{ru:'Верно или неверно: «Падер длиной около четырёх километров».',en:'True or false: "The Pader is about four kilometres long."'}, a:true, h:'lesen', pts:1},
+    {t:'tf', q:'Richtig oder falsch?\n„Die Pader ist ungefähr vier Kilometer lang."', tr:{ru:'Верно или неверно: «Падер длиной около четырёх километров».',en:'True or false: "The Pader is about four kilometers long."'}, a:true, h:'lesen', pts:1},
     {t:'tf', q:'Richtig oder falsch?\n„Paderborn wurde erst vor 100 Jahren gegründet."', tr:{ru:'Верно или неверно: «Падерборн основан всего 100 лет назад».',en:'True or false: "Paderborn was founded only 100 years ago."'}, a:false, h:'lesen', pts:1},
   ]},
 ];

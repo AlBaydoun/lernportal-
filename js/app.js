@@ -28,12 +28,13 @@ const ALL_TESTS = [...TESTS_G1_3, ...TESTS_MATH, ...TESTS_GERMAN, ...TESTS_ENGLI
 const FLAG = {
   de:'<svg class="flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="7" fill="#111"/><rect y="6.7" width="30" height="6.7" fill="#DD0000"/><rect y="13.3" width="30" height="6.7" fill="#FFCE00"/></svg>',
   ru:'<svg class="flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="7" fill="#fff"/><rect y="6.7" width="30" height="6.7" fill="#0039A6"/><rect y="13.3" width="30" height="6.7" fill="#D52B1E"/></svg>',
+  us:'<svg class="flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#B22234"/><path d="M0 2.3h30M0 5.4h30M0 8.5h30M0 11.5h30M0 14.6h30M0 17.7h30" stroke="#fff" stroke-width="1.54"/><rect width="12" height="10.8" fill="#3C3B6E"/><g fill="#fff"><circle cx="2" cy="2" r=".6"/><circle cx="6" cy="2" r=".6"/><circle cx="10" cy="2" r=".6"/><circle cx="4" cy="4.4" r=".6"/><circle cx="8" cy="4.4" r=".6"/><circle cx="2" cy="6.8" r=".6"/><circle cx="6" cy="6.8" r=".6"/><circle cx="10" cy="6.8" r=".6"/><circle cx="4" cy="9.2" r=".6"/><circle cx="8" cy="9.2" r=".6"/></g></svg>',
   gb:'<svg class="flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#C8102E" stroke-width="1.6"/><path d="M15 0V20M0 10H30" stroke="#fff" stroke-width="6.4"/><path d="M15 0V20M0 10H30" stroke="#C8102E" stroke-width="3.6"/></svg>',
   ua:'<svg class="flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="10" fill="#0057B7"/><rect y="10" width="30" height="10" fill="#FFD700"/></svg>',
   lb:'<svg class="flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect width="30" height="5" fill="#ED1C24"/><rect y="15" width="30" height="5" fill="#ED1C24"/><path fill="#00A651" d="M15 5.7l-1.3 1.7h.8l-2.3 1.9h1.2l-3 2.1h1.6l-3.6 2.2h5.3v.9h2.6v-.9h5.3l-3.6-2.2h1.6l-3-2.1h1.2l-2.3-1.9h.8z"/></svg>',
 };
 const SUBJECT_ORDER = ['math','german','english','franz','spanisch','russisch','ukrainisch','arabisch','info','sach','bio','physik','chemie','geo','geschichte','politik','musik','kunst'];
-const SUBJECT_ICON = {math:'🔢',german:'📖',english:'🇬🇧',franz:'🇫🇷',spanisch:'🇪🇸',russisch:'🇷🇺',ukrainisch:FLAG.ua,arabisch:FLAG.lb,info:'💻',sach:'🔬',bio:'🌿',
+const SUBJECT_ICON = {math:'🔢',german:'📖',english:'🇺🇸',franz:'🇫🇷',spanisch:'🇪🇸',russisch:'🇷🇺',ukrainisch:FLAG.ua,arabisch:FLAG.lb,info:'💻',sach:'🔬',bio:'🌿',
                       physik:'🔭',chemie:'🧪',geo:'🌍',geschichte:'🏛️',politik:'🗳️',musik:'🎵',kunst:'🎨'};
 const GRADES = [1,2,3,4,5,6,7,8,9,10];
 const DAILY_CAP = 120;   // maximum gadget minutes per day
@@ -830,7 +831,7 @@ function toggleTr(force){
   SES.showTr = show;
   box.innerHTML = show ? `<div class="trans-box">
     <div class="tr-line">🇷🇺 ${esc(q.tr.ru||'')}</div>
-    <div class="tr-line">🇬🇧 ${esc(q.tr.en||'')}</div></div>` : '';
+    <div class="tr-line">🇺🇸 ${esc(q.tr.en||'')}</div></div>` : '';
 }
 function openHelp(key){
   SES && SES.helpUsed++;
@@ -873,7 +874,18 @@ function normNum(v){
   const n = parseFloat(v);
   return isNaN(n)?null:n;
 }
-function normTxt(v){ return String(v).trim().toLowerCase().replace(/[’‘`´]/g,"'").replace(/\s+/g,' ').replace(/[.!]$/,''); }   // phone keyboards type a curly apostrophe
+/* English is taught in American English; British spellings he learns at school still count as right */
+const UK_US = [[/colour/g,'color'],[/favourite/g,'favorite'],[/neighbour/g,'neighbor'],[/behaviour/g,'behavior'],[/flavour/g,'flavor'],
+  [/humour/g,'humor'],[/honour/g,'honor'],[/labour/g,'labor'],[/centre/g,'center'],[/theatre/g,'theater'],[/metre/g,'meter'],[/litre/g,'liter'],
+  [/\bgrey/g,'gray'],[/\bmaths\b/g,'math'],[/\bmum(my)?\b/g,(m,a)=>a?'mommy':'mom'],[/practis/g,'practic'],[/recognis/g,'recogniz'],
+  [/organis/g,'organiz'],[/realis/g,'realiz'],[/apologis/g,'apologiz'],[/travell/g,'travel'],[/cancell/g,'cancel'],[/programme/g,'program'],
+  [/dialogue/g,'dialog'],[/catalogue/g,'catalog'],[/jewellery/g,'jewelry'],[/pyjamas/g,'pajamas'],[/aluminium/g,'aluminum'],
+  [/\blearnt\b/g,'learned'],[/\bspelt\b/g,'spelled'],[/\bdreamt\b/g,'dreamed'],[/defence/g,'defense'],[/licence/g,'license']];
+function normTxt(v){
+  let s = String(v).trim().toLowerCase().replace(/[’‘`´]/g,"'").replace(/\s+/g,' ').replace(/[.!]$/,'');
+  UK_US.forEach(([a,b])=>{ s = s.replace(a,b); });
+  return s;
+}   // phone keyboards type a curly apostrophe
 function gradeQ(q, given){
   let pts=0, max=q.pts||1, givenDisp='—', correctDisp='';
   if(q.t==='num'){

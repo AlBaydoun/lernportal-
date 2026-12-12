@@ -14,7 +14,7 @@ const LESSON_ROWS = [
 ['lesenStart',1,'german','Lesen lernen','Учимся читать','Learning to read'],
 ['schreibenStart',1,'german','Erstes Schreiben','Первое письмо','First writing'],
 /* ---------- Mathematik 4–5 ---------- */
-['mental',4,'math','Kopfrechnen-Tricks','Приёмы устного счёта','Mental maths tricks'],
+['mental',4,'math','Kopfrechnen-Tricks','Приёмы устного счёта','Mental math tricks'],
 ['addSub',4,'math','Schriftlich addieren & subtrahieren','Сложение и вычитание в столбик','Column addition & subtraction'],
 ['multWritten',4,'math','Schriftliche Multiplikation','Умножение в столбик','Written multiplication'],
 ['division',4,'math','Schriftliche Division','Деление в столбик','Long division'],
