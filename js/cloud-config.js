@@ -15,8 +15,8 @@
 */
 const CLOUD_CONFIG = {
   provider: 'supabase',
-  url:    '',
-  key:    '',
+  url:    'https://llkechuuqyclsizbhcqc.supabase.co',
+  key:    'sb_publishable_Jl0IbI2d9COTQwDo_Wxv3g_LxAOaOFU',
   row:    'baydoun-lernportal-db6cc6fcf442',
   secret: 'Tm7-Lernportal-2026-K9p4Qx2vB8sL',
   pass:   'Timur-Lernportal-2026-7c41f9-Baydoun'

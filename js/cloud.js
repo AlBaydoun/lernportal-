@@ -16,6 +16,8 @@ function cloudCfg(){
 }
 function cloudOn(){
   const c = cloudCfg(); if(!c || !c.url) return false;
+  /* the local test copy (localhost) must never mix test data into the real progress */
+  if(/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) && !window.CLOUD_LOCAL_TEST) return false;
   if(c.provider==='php') return !!c.secret;            // own server (Hostinger): url + secret
   return !!(c.key && c.row);                            // Supabase: url + key + row
 }
