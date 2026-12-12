@@ -41,7 +41,7 @@ addAnim({
                    ['Charlie und das Geheimnis der Daten – Seitenstark','https://www.youtube.com/watch?v=xa6XbSmLoMQ'],
                    ['Cybermobbing: Gewalt im Internet – einfach erklärt – SRF Kids','https://www.youtube.com/watch?v=-hCBig3IhvA']],
                ru:[['Фикси-советы: Осторожней в интернете! (Вирус) – Фиксики','https://www.youtube.com/watch?v=MnfPepI7DMg']]},
-  sxText:{ de:[['So hältst du eine beeindruckende Präsentation (Whiteboard-Animation)','https://www.youtube.com/watch?v=i68a6M5FFBc']]},
+  sxText:{ en:[['How to Give an Awesome Presentation (Whiteboard Animation) – Wienot Films','https://www.youtube.com/watch?v=i68a6M5FFBc']]},
   sxNetz:{ de:[['Was ist WLAN? – Netzgeschichten KIDS','https://www.youtube.com/watch?v=7XiRn9bgYHI'],
                ['Der Router im Netzwerk – einfach erklärt','https://www.youtube.com/watch?v=ZH2Wdg2AIzM']],
            ru:[['Фиксики – Видеосвязь','https://www.youtube.com/watch?v=67P_z5_C-Hc']],
