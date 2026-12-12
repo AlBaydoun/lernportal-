@@ -235,6 +235,22 @@ body.has-tabbar main{padding-bottom:120px}
 .ans-area.locked .ord-reset{display:none}
 .lesson-theory{background:#fff;border-left-color:var(--cyan)}
 .video-box{background:#eef9ff}
+/* video rows: flag · ▶ · title · NEU/✓  (unwatched first) */
+.vid-link{display:flex;align-items:center;gap:8px;line-height:1.3}
+.vid-link .vl-flag{flex:none;display:inline-flex}
+.vid-link .vl-flag .flag{width:20px;height:14px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
+.vid-link .vl-play{flex:none;font-size:.75rem;opacity:.7}
+.vid-link .vl-t{flex:1;min-width:0}
+.vl-new{flex:none;font-size:.62rem;font-weight:900;letter-spacing:.04em;color:#fff;background:#ff4f7b;border-radius:99px;padding:2px 7px}
+.vl-ok{flex:none;font-weight:900;color:#1aa36f}
+.vid-link.seen{color:#5f7a96;font-weight:600}
+/* 🎨 animated / 3D section */
+.anim-box{background:linear-gradient(135deg,#f3ecff 0%,#e9f6ff 100%);border:1.5px solid #d9c9ff}
+.anim-box .video-head{color:#6b3fd6}
+.anim-sub{font-size:.8rem;font-weight:600;color:#6a5a92;margin:-2px 0 6px}
+.anim-box .vid-link{color:#4b2bb3}
+.anim-box .vid-link:hover{background:rgba(124,77,255,.1)}
+.anim-box .vid-link.seen{color:#7a6ca3}
 
 /* ---------- result ---------- */
 .result-wrap{padding:8px 4px 20px}

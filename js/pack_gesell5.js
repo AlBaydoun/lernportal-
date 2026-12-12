@@ -2139,4 +2139,4 @@ Object.assign(VIDEOS, {
   sxZeichnen:{ de:[["Special: 5 Schraffur-Techniken zum Zeichnen einfach erklärt – Zeichenprozess","https://www.youtube.com/watch?v=wDqR6vyN90k"],
       ["Schraffur lernen – 5 einfache Techniken mit Bleistift für Licht & Schatten (Zeichnen für Anfänger) – Schmidt's Zeichenwelt","https://www.youtube.com/watch?v=gIlga741VpU"]] },
 });
-Object.assign(VIDEO_ALIAS, { sxEva:'infoComputer' });
+/* sxEva has its own videos in js/videos2.js */

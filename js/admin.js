@@ -224,7 +224,9 @@ function applySync(){
     const o = JSON.parse(dec(raw));
     if(!o || !o.n || !o.d) throw new Error('bad');
     let id = o.n.toLowerCase().replace(/[^a-z0-9]/g,'') || ('u'+Date.now());
-    ROOT.users[id] = { name:o.n, pw:o.p, created:o.c||new Date().toISOString().slice(0,10), data:o.d };
+    /* an existing account is MERGED with the code, never overwritten – nothing he did is lost */
+    if(ROOT.users[id]) ROOT.users[id].data = mergeProgress(ROOT.users[id].data, o.d);
+    else ROOT.users[id] = { name:o.n, pw:o.p, created:o.c||new Date().toISOString().slice(0,10), data:o.d };
     ROOT.activeUser = id; S = userData(id); save();
     msg.style.color='var(--green)'; msg.textContent = t('saved');
     setTimeout(()=>{ closeModal(); ATAB='users'; renderAdmin(); updateChip(); }, 700);
@@ -507,13 +509,14 @@ function adminSettings(){
     const d = new Date(b.t);
     return `<div class="att-row">
       <span>💾 <b>${d.toLocaleString('de-DE',{dateStyle:'short',timeStyle:'short'})}</b>
-        <small style="color:var(--a-mute,#aaa)"> · ${st.users} 👤 · ${st.results} 📝 · ${esc(b.r||'')}</small></span>
+        <small style="color:var(--a-mute,#aaa)"> · ${st.users} 👤 · ${st.results} 📝 · ${/^before-update/.test(b.r||'') ? '🛡️ '+t('snapUpdate')+' '+esc((b.r||'').slice(14)) : esc(b.r||'')}</small></span>
       <button class="mini-btn" onclick="restoreBackup(${list.length-1-i})">${t('restore')}</button></div>`;
   }).join('');
   return `<h3>🛡️ ${t('dataSafety')}</h3>
   <p class="hint">${t('dataSafetyInfo')}</p>
   ${SAVE_FAILED?`<p style="color:var(--red);font-weight:800">${t('saveFailed')}</p>`:
     `<p style="color:var(--green);font-weight:800">✅ ${t('saveOk')}</p>`}
+  <p class="hint">🔒 ${t('updateSafe')} ${ROOT_PERSISTED===true ? '· '+t('persistOn') : ROOT_PERSISTED===false ? '· '+t('persistOff') : ''}</p>
   <h3 style="margin-top:16px">${t('backups')} (${list.length})</h3>
   ${bRows || `<p class="hint">${t('noBackups')}</p>`}
   <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">

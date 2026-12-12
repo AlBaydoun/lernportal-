@@ -32,13 +32,25 @@ That immediately uploads the progress that already exists on this device — not
 **Website updates never touch his data.** The progress is stored in his browser under a fixed key (`lernportal_v1`); publishing new lessons, tests or features only replaces the *program*, never the *data*. This is verified: I made a code change, hard-reloaded like a real deploy, and his results, gadget minutes, lessons and levels came back byte-for-byte identical.
 
 On top of that the portal protects itself:
-- **Automatic backups** — after every test, every 2 minutes of activity, once a day, and before any risky action (import, sync, reset, restore). The last 6 snapshots are kept in a *separate* storage key.
+- **Automatic backups** — after every test, every 2 minutes of activity, once a day, and before any risky action (import, sync, reset, restore). The last 10 snapshots are kept in a *separate* storage key.
+- **🛡️ Protected pre-update copy** — the first time a new release starts on his device, a snapshot marked "vor Update" is taken. The last 3 of these are never rotated out, so any release can be undone with one tap in Admin → Datensicherheit.
+- **Fields from future releases are never dropped** — sync and the Sync-Code merge his progress field by field; a field the merge code does not know yet is still kept (numbers: higher value, lists: union, objects: per key). Loading a Sync-Code for an existing account now *merges* instead of overwriting.
+- **Persistent storage** — the site asks the browser not to evict its data when space runs low (`navigator.storage.persist`); the admin panel shows whether the browser agreed.
+- **Release check** — `node tools/validate_progress.js` loads the whole new site over a full save from an older version and fails if a single field changes or disappears. Run it before every push.
 - **Self-healing** — if the saved data is ever unreadable (interrupted write, full storage), the portal automatically restores the newest good backup instead of starting empty. Tested: I deliberately corrupted the save, reloaded, and everything came back complete.
 - **Nothing is ever thrown away** — unreadable data is copied to a rescue slot, restorable with one click.
 - **Verified saving** — every save is read back and checked. If saving fails (private mode, storage full), the admin panel warns you in red instead of failing silently.
 - Admin → ⚙️ Einstellungen → **🛡️ Datensicherheit** lists every snapshot with date, user count and test count, and restores any of them with one click.
 
 The only things that *can* remove his progress: clearing the browser's site data, using a different browser/device (use the Sync-Code), or the admin "Alles zurücksetzen" button — and even that one now makes a backup first, so it can be undone.
+
+## 🎨 Animated & 3D videos under every lesson
+
+Below the normal explainer videos each lesson has a second box, **🎨 Animiert & in 3D erklärt**: cartoons, motion graphics and 3D animations on exactly that topic (Die Fixies / Фиксики, simpleclub, explainity, TED-Ed, Dr. Binocs, Sendung mit der Maus, Branch Education …), in German, Russian and English – and for the language courses in the target language. Lists live in `js/anim_*.js` (`addAnim({lessonKey:{de:[[title,url]],ru:[…],en:[…]}})`), checked with `node tools/validate_anim.js --online`.
+
+Videos he has not watched yet come first and carry a **NEU** badge; watched ones move down with a ✓ (stored per user in `S.vseen`, synced). Every IT lesson now has its own videos – before, four IT lessons all fell back to the same EVA-principle videos.
+
+`node tools/yt.js audit` checks every video on the site still plays embedded (6 that YouTube had blocked were replaced on 2026-12-12); `node tools/yt.js search "…"` / `check ID…` help find new ones. Search slowly – many fast searches make YouTube show a "confirm you're not a bot" page on the home network for a while.
 
 ## 👤 Users
 

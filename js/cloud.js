@@ -119,7 +119,33 @@ function mergeProgress(a, b){
     const x = ac[k]||{}, y = bc[k]||{};
     out.coach[k] = {best:Math.max(x.best||0, y.best||0), runs:Math.max(x.runs||0, y.runs||0), day:(x.day||'')>(y.day||'') ? x.day : (y.day||x.day)};
   });
+  /* videos he has watched (id → last day): keep every one, newest day wins */
+  if(a.vseen || b.vseen){
+    const x = a.vseen||{}, y = b.vseen||{}; out.vseen = {};
+    new Set([...Object.keys(x), ...Object.keys(y)]).forEach(k=>{ out.vseen[k] = (x[k]||'') > (y[k]||'') ? x[k] : (y[k]||x[k]); });
+  }
+  /* SAFETY NET: a field this function does not know yet (added by a later update) is never
+     dropped – it is merged generically (numbers: higher, lists: union, objects: per key). */
+  for(const src of [a, b]) for(const k of Object.keys(src)){
+    if(!(k in out) && src[k] !== undefined) out[k] = mergeUnknown(a[k], b[k]);
+  }
   return out;
+}
+function mergeUnknown(x, y){
+  if(x === undefined || x === null) return y === undefined ? x : JSON.parse(JSON.stringify(y));
+  if(y === undefined || y === null) return JSON.parse(JSON.stringify(x));
+  if(typeof x === 'number' && typeof y === 'number') return Math.max(x, y);
+  if(typeof x === 'boolean' && typeof y === 'boolean') return x || y;
+  if(Array.isArray(x) && Array.isArray(y)){
+    const seen = new Set(), out = [];
+    x.concat(y).forEach(v=>{ const k = JSON.stringify(v); if(!seen.has(k)){ seen.add(k); out.push(v); } });
+    return JSON.parse(JSON.stringify(out));
+  }
+  if(typeof x === 'object' && typeof y === 'object' && !Array.isArray(x) && !Array.isArray(y)){
+    const o = {}; new Set([...Object.keys(x), ...Object.keys(y)]).forEach(k=>{ o[k] = mergeUnknown(x[k], y[k]); });
+    return o;
+  }
+  return JSON.parse(JSON.stringify(y));
 }
 function mergeRoot(local, remote){
   if(!remote || !remote.users) return local;

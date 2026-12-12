@@ -51,8 +51,7 @@ zeiten:{
 faelle:{
   de:[['Die 4 Fälle des Nomens (Grundschule, Klasse 4)','https://www.youtube.com/watch?v=GLnOzKAamAI'],
       ['Die vier Fälle einfach erklärt (Klasse 5/6)','https://www.youtube.com/watch?v=dy6vCGVTDCM']],
-  ru:[['Падежи в немецком – простое объяснение (Akkusativ/Dativ)','https://www.youtube.com/watch?v=g54-GsrccOc'],
-      ['Немецкие падежи – самое простое объяснение','https://www.youtube.com/watch?v=tHB_e9dxgE0']]},
+  ru:[['Немецкие падежи – самое простое объяснение','https://www.youtube.com/watch?v=tHB_e9dxgE0']]},
 satzglieder:{
   de:[['Satzglieder bestimmen – Klasse 4','https://www.youtube.com/watch?v=lNGMmUAo-Wo'],
       ['Satzglieder bestimmen (Erklärvideo, 3./4. Klasse)','https://www.youtube.com/watch?v=0uWiHYMsXzo'],
@@ -112,27 +111,80 @@ engPerfect:{ de:[['Present Perfect einfach erklärt (auf Deutsch)','https://www.
                  ['Present Perfect – Bildung und Übungen','https://www.youtube.com/watch?v=e2kqFl3FAbA'],
                  ['Simple Past oder Present Perfect? – einfach erklärt','https://www.youtube.com/watch?v=BHLeWyrkGk8']]},
 });
+/* ---- 🎨 Animated / cartoon / 3D explainer videos: an extra section under every lesson.
+   Filled from js/anim_*.js via addAnim({lessonKey:{de:[[title,url]],ru:[...],en:[...]}}).
+   Same rules as VIDEOS: real, exact-topic, embeddable (checked with tools/yt.js). ---- */
+const VIDEOS_ANIM = {};
+function addAnim(o){
+  for(const k in o){ const t = VIDEOS_ANIM[k] || (VIDEOS_ANIM[k] = {});
+    for(const l in o[k]) t[l] = (t[l]||[]).concat(o[k][l]); }
+}
 function ytIdOf(url){ const m = url.match(/[?&]v=([\w-]+)/); return m ? m[1] : null; }
+/* ---- rendering: normal videos + 🎨 animated section; unseen videos first, marked NEU ---- */
+const VLANGS = ['de','ru','en','uk','ar'];
+const VFLAG = {de:'de', ru:'ru', en:'gb', uk:'ua', ar:'lb'};
+function hasAnim(k){ const v=VIDEOS_ANIM[k]; return !!v && VLANGS.some(l=>(v[l]||[]).length); }
+/* same alias chain as videosForLesson, so a lesson without own cartoons shows the closest topic's */
+function animForLesson(key){
+  if(hasAnim(key)) return {key, v:VIDEOS_ANIM[key], alias:false};
+  let cur = (typeof VIDEO_ALIAS!=='undefined') ? VIDEO_ALIAS[key] : null, hops = 0;
+  const seen = new Set([key]);
+  while(cur && !seen.has(cur) && hops++ < 6){
+    if(hasAnim(cur)) return {key:cur, v:VIDEOS_ANIM[cur], alias:true};
+    seen.add(cur); cur = VIDEO_ALIAS[cur];
+  }
+  return null;
+}
+function vidSeen(id){ return !!(typeof S!=='undefined' && S && S.vseen && S.vseen[id]); }
+function vidButtons(src, key, v){
+  const items = [];
+  VLANGS.forEach(l=>(v[l]||[]).forEach((x,i)=>items.push({l, i, title:x[0], id:ytIdOf(x[1]), n:items.length})));
+  items.sort((p,q)=> (vidSeen(p.id)-vidSeen(q.id)) || (p.n-q.n));        // not yet watched first
+  return items.map(x=>{
+    const seen = vidSeen(x.id);
+    const flag = (typeof FLAG!=='undefined' && FLAG[VFLAG[x.l]]) || x.l.toUpperCase();
+    return `<button class="vid-link${seen?' seen':''}" data-vid="${x.id}" onclick="playVideo('${src}','${key}','${x.l}',${x.i})">`+
+      `<span class="vl-flag">${flag}</span><span class="vl-play">▶</span><span class="vl-t">${esc(x.title)}</span>`+
+      (seen ? `<span class="vl-ok" title="${t('vidSeen')}">✓</span>` : `<span class="vl-new">${t('vidNew')}</span>`)+`</button>`;
+  }).join('');
+}
 function videoHTML(topic){
   const res = (typeof videosForLesson==='function') ? videosForLesson(topic) : (VIDEOS[topic] ? {key:topic, v:VIDEOS[topic], alias:false} : null);
-  if(!res) return '';
-  const {key, v, alias} = res;
-  const de = v.de||[], ru = v.ru||[];
-  let h = `<div class="video-box"><div class="video-head">🎬 ${t('videos')}</div>`;
-  if(alias) h += `<div class="vid-alias">${t('relatedVideo')}</div>`;
-  de.forEach((x,i)=>{ h += `<button class="vid-link" onclick="playVideo('${key}','de',${i})">🇩🇪 ▶ ${esc(x[0])}</button>`; });
-  ru.forEach((x,i)=>{ h += `<button class="vid-link" onclick="playVideo('${key}','ru',${i})">🇷🇺 ▶ ${esc(x[0])}</button>`; });
-  return h + '</div>';
+  const an = animForLesson(topic);
+  let h = '';
+  if(res){
+    h += `<div class="video-box"><div class="video-head">🎬 ${t('videos')}</div>`;
+    if(res.alias) h += `<div class="vid-alias">${t('relatedVideo')}</div>`;
+    h += vidButtons('v', res.key, res.v) + '</div>';
+  }
+  if(an){
+    h += `<div class="video-box anim-box"><div class="video-head">🎨 ${t('animVideos')}</div>
+      <div class="anim-sub">${t('animSub')}</div>`;
+    if(an.alias) h += `<div class="vid-alias">${t('relatedVideo')}</div>`;
+    h += vidButtons('a', an.key, an.v) + '</div>';
+  }
+  return h;
 }
-/* Plays inside the site only – deliberately no link out to YouTube. */
-function playVideo(topic, lang, i){
-  const entry = (VIDEOS[topic]||{})[lang]?.[i]; if(!entry) return;
+/* Plays inside the site only – deliberately no link out to YouTube.
+   src 'v' = VIDEOS, 'a' = VIDEOS_ANIM (old call form playVideo(topic,lang,i) still works). */
+function playVideo(src, topic, lang, i){
+  if(src!=='v' && src!=='a'){ i = lang; lang = topic; topic = src; src = 'v'; }
+  const map = src==='a' ? VIDEOS_ANIM : VIDEOS;
+  const entry = (map[topic]||{})[lang]?.[i]; if(!entry) return;
   const [title, url] = entry;
   const id = ytIdOf(url);
   if(!id) return;
+  try{
+    if(typeof S!=='undefined' && S){ S.vseen = S.vseen || {}; S.vseen[id] = new Date().toISOString().slice(0,10); save(); }
+    document.querySelectorAll(`.vid-link[data-vid="${id}"]`).forEach(b=>{
+      b.classList.add('seen'); const n = b.querySelector('.vl-new');
+      if(n){ n.className = 'vl-ok'; n.textContent = '✓'; }
+    });
+  }catch(e){}
   showModal(`<button class="close-x" onclick="closeModal()">✕</button>
-    <h3>🎬 ${esc(title)}</h3>
+    <h3>${src==='a'?'🎨':'🎬'} ${esc(title)}</h3>
     <div class="player-16x9"><iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&modestbranding=1&playsinline=1"
       title="${esc(title)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
     <p class="hint" style="margin-top:10px">${t('videoHint')}</p>`, 'video');
 }
+

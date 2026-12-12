@@ -64,21 +64,30 @@ function defaultRoot(){
    failed saves and future format changes. */
 const LS_BACKUP = 'lernportal_backups';   // rolling snapshots
 const LS_RESCUE = 'lernportal_rescue';    // raw copy of anything unreadable
-const MAX_BACKUPS = 6;
+const MAX_BACKUPS = 10;
+const KEEP_UPDATE_SNAPSHOTS = 3;           // the last snapshots taken right before a website update are never rotated out
 
 function readBackups(){
   try { return JSON.parse(localStorage.getItem(LS_BACKUP)) || []; } catch(e){ return []; }
 }
 function writeBackups(list){
-  try { localStorage.setItem(LS_BACKUP, JSON.stringify(list.slice(-MAX_BACKUPS))); }
-  catch(e){ try{ localStorage.setItem(LS_BACKUP, JSON.stringify(list.slice(-2))); }catch(e2){} }
+  /* newest MAX_BACKUPS, but the last KEEP_UPDATE_SNAPSHOTS "before-update" copies always stay */
+  const upd = list.filter(b=>/^before-update/.test(b.r||'')).slice(-KEEP_UPDATE_SNAPSHOTS);
+  const pick = n => { const rest = list.slice(-n); upd.forEach(u=>{ if(!rest.includes(u)) rest.unshift(u); });
+    return rest.sort((x,y)=>(x.t||'')<(y.t||'')?-1:1); };
+  for(const n of [MAX_BACKUPS, 5, 2]){                    // shrink if the browser storage is full
+    try { localStorage.setItem(LS_BACKUP, JSON.stringify(pick(n))); return; } catch(e){}
+  }
 }
 function backupNow(reason){
   if(typeof ROOT==='undefined' || !ROOT || !ROOT.users) return;
   const list = readBackups();
   const stamp = new Date().toISOString();
   const payload = enc(JSON.stringify(ROOT));
-  if(list.length && list[list.length-1].p === payload) return;       // nothing changed
+  if(list.length && list[list.length-1].p === payload){                // nothing changed since the last copy …
+    if(/^before-update/.test(reason||'')){ list[list.length-1].r = reason; writeBackups(list); }   // … but mark it as the protected pre-update copy
+    return;
+  }
   list.push({ t:stamp, r:reason||'auto', p:payload });
   writeBackups(list);
 }
@@ -103,7 +112,7 @@ function restoreFromBackups(){
   return null;
 }
 
-let ROOT, S, LOAD_NOTE = '';
+let ROOT, S, LOAD_NOTE = '', ROOT_PERSISTED = null;
 const RAW = localStorage.getItem(LS_KEY);
 ROOT = parseRoot(RAW);
 if(!ROOT && RAW){                                   // unreadable – never throw it away
@@ -169,6 +178,21 @@ LANG = ROOT.lang || 'de';
   const today = new Date().toISOString().slice(0,10);
   if(!list.length || !list.some(b=>(b.t||'').slice(0,10)===today)) backupNow('daily');
   if(LOAD_NOTE) console.warn('[Lernportal] data load:', LOAD_NOTE);
+})();
+/* WEBSITE UPDATES NEVER TOUCH HIS PROGRESS: it lives in this browser under LS_KEY, which no
+   release may rename. On top of that, the first start of every new release keeps a protected
+   snapshot ("before-update …", see writeBackups) that the admin can restore with one tap. */
+const APP_VER = ((document.querySelector('script[src*="js/app.js"]')||{}).src||'').replace(/.*[?&]v=([\w.-]+).*/,'$1') || 'dev';
+(function updateGuard(){
+  try{
+    if(ROOT.appVer !== APP_VER){
+      if(ROOT.appVer) backupNow('before-update '+APP_VER);
+      ROOT.appVer = APP_VER;
+      save();
+    }
+  }catch(e){}
+  /* ask the browser to keep this site's storage even when space runs low (Chrome, Edge, Firefox, Safari) */
+  try{ if(navigator.storage && navigator.storage.persist) navigator.storage.persist().then(ok=>{ ROOT_PERSISTED = !!ok; }); }catch(e){}
 })();
 
 /* ---------- login / user switching ---------- */
