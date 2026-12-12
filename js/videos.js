@@ -165,6 +165,15 @@ function videoHTML(topic){
   }
   return h;
 }
+/* Player: the normal youtube.com embed (not youtube-nocookie) – it sees the browser's YouTube
+   login, so a signed-in browser passes YouTube's "confirm you're not a bot" check.
+   sandbox WITHOUT allow-popups: no button inside the player can open YouTube in a new tab. */
+function ytFrame(id, title){
+  return `<iframe src="https://www.youtube.com/embed/${id}?autoplay=1&rel=0&modestbranding=1&playsinline=1&origin=${encodeURIComponent(location.origin)}"
+      title="${esc(title)}" referrerpolicy="strict-origin-when-cross-origin"
+      sandbox="allow-scripts allow-same-origin allow-presentation"
+      allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+}
 /* Plays inside the site only – deliberately no link out to YouTube.
    src 'v' = VIDEOS, 'a' = VIDEOS_ANIM (old call form playVideo(topic,lang,i) still works). */
 function playVideo(src, topic, lang, i){
@@ -183,8 +192,8 @@ function playVideo(src, topic, lang, i){
   }catch(e){}
   showModal(`<button class="close-x" onclick="closeModal()">✕</button>
     <h3>${src==='a'?'🎨':'🎬'} ${esc(title)}</h3>
-    <div class="player-16x9"><iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&modestbranding=1&playsinline=1"
-      title="${esc(title)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+    <div class="player-16x9" id="vidBox">${ytFrame(id, title)}</div>
+    <div class="vid-tools"><button class="mini-btn gray" onclick="document.getElementById('vidBox').innerHTML=ytFrame('${id}','video')">🔄 ${t('vidRetry')}</button></div>
     <p class="hint" style="margin-top:10px">${t('videoHint')}</p>`, 'video');
 }
 
