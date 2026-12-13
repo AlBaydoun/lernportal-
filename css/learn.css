@@ -237,3 +237,47 @@
   .lap-lid{transform:rotateX(0)} .lap-scr{opacity:1}
   .portal:active,.tl-card:active,.tk-card:active,.resume:active{transform:none}
 }
+
+/* ============ 🔎 search + 📮 wishes ============ */
+.sr-box{margin:14px 0 18px}
+.sr-field{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.16);
+  border-radius:16px;padding:4px 8px 4px 14px;transition:border-color .2s ease,background-color .2s ease}
+.sr-field:focus-within{border-color:#ffc93c;background:rgba(255,255,255,.12)}
+.sr-field input{flex:1;min-width:0;border:none;background:transparent;color:#fff;font:inherit;font-weight:700;font-size:1rem;padding:10px 0;outline:none}
+.sr-field input::placeholder{color:rgba(255,255,255,.5);font-weight:600}
+.sr-field input::-webkit-search-cancel-button{display:none}
+.sr-x{border:none;background:rgba(255,255,255,.12);color:#fff;border-radius:10px;width:32px;height:32px;cursor:pointer;font-weight:800}
+.sr-scope{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.sr-chip{border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#e9e6ff;border-radius:999px;padding:6px 12px;
+  font:inherit;font-size:.8rem;font-weight:800;cursor:pointer}
+.sr-chip.on{background:#ffc93c;border-color:#ffc93c;color:#231a00}
+.sr-chip.wish{border-color:#f472b6;color:#fbcfe8}
+.sr-count{margin:12px 2px 6px;color:var(--mute);font-weight:700;font-size:.82rem}
+.sr-list{display:flex;flex-direction:column;gap:8px}
+.sr-item{display:flex;align-items:center;gap:12px;text-align:left;border:none;cursor:pointer;color:#fff;border-radius:16px;padding:10px 14px;
+  background:linear-gradient(100deg,color-mix(in srgb,var(--a) 55%,transparent),color-mix(in srgb,var(--b) 30%,transparent));
+  border:1px solid rgba(255,255,255,.12)}
+.sr-ico{font-size:1.4rem;width:34px;text-align:center;flex:none}
+.sr-ico .flag{width:28px;height:auto}
+.sr-txt{display:flex;flex-direction:column;flex:1;min-width:0}
+.sr-txt small{color:rgba(255,255,255,.75);font-weight:700;font-size:.74rem}
+.sr-txt b{font-size:.98rem}
+.sr-end{font-weight:800;font-variant-numeric:tabular-nums;flex:none}
+@media (hover:hover) and (pointer:fine){ .sr-item:hover{border-color:rgba(255,255,255,.4)} }
+.sr-wish{margin-top:12px;padding:12px 14px;border-radius:16px;background:rgba(244,114,182,.10);border:1px dashed rgba(244,114,182,.5)}
+.sr-wish p{margin:0 0 8px;font-weight:800}
+.sr-wish.empty{background:rgba(244,114,182,.16)}
+.sr-wish-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.wish-form{display:flex;flex-direction:column;gap:10px;margin-top:8px}
+.wish-form label{display:flex;flex-direction:column;gap:4px;font-weight:800;font-size:.85rem}
+.wish-form input,.wish-form select,.wish-form textarea{font:inherit;font-weight:600;padding:9px 10px;border-radius:10px;border:1.5px solid #d6d0ff;background:#fff;color:#1d1640}
+.wish-two{display:grid;grid-template-columns:1fr 110px;gap:10px}
+.wish-list{display:flex;flex-direction:column;gap:8px;margin-top:6px}
+.wish-row{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:9px 12px;border-radius:12px;background:#f3f1ff;color:#1d1640}
+.wish-row small{display:block;color:#6b6790;font-weight:600}
+.wish-row.st-done{background:#e7f9ee} .wish-row.st-no{opacity:.6}
+.wish-st{font-weight:800;font-size:.82rem;white-space:nowrap}
+.wish-adm small{display:block}
+.wish-adm.st-done,.wish-adm.st-no{opacity:.65}
+.sr-item.topic{border-color:rgba(255,201,60,.55)}
+.sr-snip{display:block;font-style:normal;font-size:.78rem;color:rgba(255,255,255,.72);margin-top:3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}

@@ -32,7 +32,7 @@ function adminLogout(){ ADMIN_OK=false; if(LOGGED_IN) goHome(); else renderLogin
 
 function renderAdmin(){
   updateChip();
-  const tabs = [['today',t('tab_today')],['rewards',t('tab_rewards')+(pendingCount()?' ('+pendingCount()+')':'')],['arcade',t('tab_arcade')],['content',t('tab_content')],['progress',t('tab_progress')],['days',t('tab_days')],['results',t('tab_results')],['attempts',t('tab_attempts')],['credits',t('tab_gadget')],['solutions',t('tab_solutions')],['users',t('tab_users')],['cloud',t('tab_cloud')],['settings',t('tab_settings')]];
+  const tabs = [['today',t('tab_today')],['rewards',t('tab_rewards')+(pendingCount()?' ('+pendingCount()+')':'')],['wishes',t('tab_wishes')+(openWishCount()?' ('+openWishCount()+')':'')],['arcade',t('tab_arcade')],['content',t('tab_content')],['progress',t('tab_progress')],['days',t('tab_days')],['results',t('tab_results')],['attempts',t('tab_attempts')],['credits',t('tab_gadget')],['solutions',t('tab_solutions')],['users',t('tab_users')],['cloud',t('tab_cloud')],['settings',t('tab_settings')]];
   const pendN = pendingCount(), arc = arcadeState();
   let html = `<button class="back-link" onclick="goHome()">${t('backHome')}</button>
   <div class="admin-wrap">
@@ -41,6 +41,7 @@ function renderAdmin(){
       <div><p class="eyebrow">${t('ad_deck')}</p><h2>${t('adminPanel')}</h2>
         <div class="ah-chips"><span class="ah-chip">👤 ${esc(currentUserName())}</span>
           ${pendN ? `<span class="ah-chip hot">🎁 ${pendN} · ${t('ad_pending')}</span>` : ''}
+          ${openWishCount() ? `<button class="ah-chip hot" onclick="ATAB='wishes';renderAdmin()">📮 ${openWishCount()} · ${t('tab_wishes').replace('📮 ','')}</button>` : ''}
           <span class="ah-chip ${arc.open?'ok':''}">🕹️ ${arc.open ? fmtClock(arc.left) : '🔒'}</span></div></div>
       <button class="ah-out" onclick="adminLogout()">🚪 ${t('logout')}</button>
     </header>
@@ -48,6 +49,7 @@ function renderAdmin(){
     <div class="admin-section">`;
   if(ATAB==='today') html += adminToday();
   else if(ATAB==='rewards') html += adminRewards();
+  else if(ATAB==='wishes') html += adminWishes();
   else if(ATAB==='arcade') html += adminArcade();
   else if(ATAB==='content') html += adminContent();
   else if(ATAB==='cloud') html += adminCloud();

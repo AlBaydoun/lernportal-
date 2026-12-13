@@ -121,6 +121,8 @@ function mergeProgress(a, b){
     const x = ac[k]||{}, y = bc[k]||{};
     out.coach[k] = {best:Math.max(x.best||0, y.best||0), runs:Math.max(x.runs||0, y.runs||0), day:(x.day||'')>(y.day||'') ? x.day : (y.day||x.day)};
   });
+  /* 📮 wishes: the newest status change wins (open → done/declined → reopened) */
+  if(a.requests || b.requests) out.requests = byId(a.requests, b.requests, (p,q)=> (q.upd||0) > (p.upd||0) ? q : p).sort((x,y)=>(x.t||0)-(y.t||0));
   /* 💶 money account: payouts (an undo = void, which wins) and payout requests (open → done → void) */
   if(a.payouts || b.payouts) out.payouts = byId(a.payouts, b.payouts, (p,q)=> (q.void && !p.void) ? q : p).sort((x,y)=>(x.t||0)-(y.t||0));
   const QR = {open:0, done:1, void:2};

@@ -196,6 +196,7 @@ function renderWorlds(){
   const subs = learnSubjects(grade);
   const hint = nextLessonHint(grade);
   let html = `<div class="learn-head"><div><h1 class="page-title">${t('worldsTitle')}</h1><p class="sec-sub" style="margin:4px 0 0">${t('worldsSub')}</p></div>${gradeChip()}</div>`;
+  if(typeof searchBarHTML==='function') html += searchBarHTML();
   if(hint){
     const th = subjTheme(hint.l.subject), p = lessonProgress(hint.l.key).p;
     html += `<button class="resume" style="--a:${th.a};--b:${th.b};--p:${p.toFixed(3)}" onclick="LEARN.subj='${hint.l.subject}';openLesson('${hint.l.key}')">
@@ -374,6 +375,7 @@ function renderWorld(subj){
         <button class="seg-btn ${tab==='training'?'active':''}" onclick="setLearnTab('training')">🎯 ${t('learnTests')}</button>
       </div>${gradeChip()}
     </div>
+    ${typeof searchBarHTML==='function' ? searchBarHTML() : ''}
     ${tab==='lessons' ? renderPath(subj, grade) : renderTestCards(subj, grade)}
   </div>`;
 }

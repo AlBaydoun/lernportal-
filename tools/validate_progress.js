@@ -28,6 +28,7 @@ const DATA = {
   vseen:{XJkc0yMMxBc:'2026-12-02'},
   payouts:[{id:'p1',t:7,day:'2026-12-03',amount:2.5,note:''}],
   payReqs:[{id:'q1',t:6,amount:2.5,status:'done'}],
+  requests:[{id:'w1',t:8,topic:'Der Hund',subject:'german',grade:5,why:'test',status:'open',upd:8}],
   futureFieldFromLaterRelease:{level:7, list:['a','b'], on:true},
 };
 const OLD_ROOT = {v:2, lang:'ru', adminPw:'h1', activeUser:'timur', appVer:'20261101',
@@ -89,6 +90,11 @@ if(!mm.payouts[0].void) fail('undoing a payout on one device is lost when syncin
   if(mr(changed, fresh).adminPw!=='h-changed') fail('a fresh device overwrites the changed admin password');
   const newer = {adminPw:'h-new', adminPwAt:5, users:{}};
   if(mr(changed, newer).adminPw!=='h-new') fail('a newer admin password change does not reach the other device');
+}
+/* wishes: marking one done on the admin device survives a sync with the child's device */
+{
+  const A = {requests:[{id:'w9',t:1,topic:'x',status:'open',upd:1}]}, B = {requests:[{id:'w9',t:1,topic:'x',status:'done',upd:5}]};
+  if(merge(A,B).requests[0].status!=='done' || merge(B,A).requests[0].status!=='done') fail('a finished wish turns back to open after syncing');
 }
 console.log(`progress fields checked: ${Object.keys(DATA).length} · version ${ver} · snapshots: ${snaps.map(b=>b.r).join(', ')}`);
 console.log(errs ? `${errs} errors` : 'OK – progress survives the update and every sync');
